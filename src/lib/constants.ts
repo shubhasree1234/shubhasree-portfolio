@@ -1,0 +1,200 @@
+import type { NavLink, SocialLink, Stat, Project, Experience, EducationItem, Certification, Skill } from './types';
+import { Linkedin, Github, Instagram, LayoutGrid, User, Lightbulb, Briefcase, GraduationCap, Building2, Mail, Bot, BrainCircuit, Database, BarChart, Code, ShieldCheck, FileText } from 'lucide-react';
+
+export const CONTACT_INFO = {
+  email: 'shubhasree.sarkar3103@gmail.com',
+  phone: '+91-7978584688',
+  location: 'Bengaluru, India',
+};
+
+export const SOCIAL_LINKS: SocialLink[] = [
+  { name: 'LinkedIn', url: 'https://www.linkedin.com/in/shubhasree-sarkar-51052178/', icon: Linkedin },
+  { name: 'GitHub', url: 'https://github.com/shubhasree1234', icon: Github },
+  { name: 'Instagram', url: 'https://www.instagram.com/data.product_design/', icon: Instagram },
+];
+
+export const NAV_LINKS: NavLink[] = [
+  { href: '/', label: 'Home' },
+  { href: '/about', label: 'About' },
+  { href: '/projects', label: 'Projects' },
+  { href: '/skills', label: 'Skills' },
+  { href: '/experience', label: 'Experience' },
+  { href: '/education', label: 'Education' },
+  { href: '/augment', label: 'AI Augment'},
+  { href: '/contact', label: 'Contact' },
+];
+
+export const PORTFOLIO_NAV: NavLink[] = [
+    { href: '/projects', label: 'Projects', icon: Briefcase },
+    { href: '/about', label: 'About', icon: User },
+    { href: '/skills', label: 'Skills', icon: Lightbulb },
+    { href: '/contact', label: 'Contact', icon: Mail },
+]
+
+export const HOME_STATS: Stat[] = [
+  { value: '$30M+', label: 'Media Addressed' },
+  { value: '5.5+ Yrs', label: 'Experience' },
+  { value: 'GenAI', label: 'Hackathon Winner' },
+  { value: 'Published', label: 'Research' },
+];
+
+export const PROJECTS_DATA: Project[] = [
+  {
+    slug: 'perplexity-ai-case-study',
+    title: 'Perplexity.ai Case Study',
+    category: 'Academic',
+    duration: '3 weeks',
+    image: 'project-perplexity',
+    featured: true,
+    description: 'A deep dive into Perplexity.ai to identify growth opportunities and enhance user engagement through product improvements.',
+    details: {
+      logo: 'perplexity-logo.svg', // Assuming a logo file in public/
+      subtitle: 'A case study on Perplexity.ai, focusing on user research, problem identification, and solution wireframing to drive product growth.',
+      challenge: 'To analyze Perplexity.ai and propose actionable strategies to improve its market position, user retention, and feature set against competitors like Google.',
+      accordion: [
+        { title: 'Understanding the Landscape', content: 'Conducted a comprehensive analysis of the competitive landscape, including major players like Google and niche AI search tools. Identified market trends and user expectations for AI-powered search engines.' },
+        { title: 'User Research & Personas', content: 'Interviewed target users to understand their search behaviors, pain points with existing tools, and perception of Perplexity.ai. Developed user personas to guide design and feature decisions.' },
+        { title: 'Problem Identification', content: 'Synthesized research findings to pinpoint key problem areas such as user onboarding, clarity of features, and differentiation from competitors. Prioritized problems based on user impact and business goals.' },
+        { title: 'Ideation & Solutions', content: 'Brainstormed and developed a range of solutions, including UI enhancements, new feature concepts like "Deep Dive" mode, and improved onboarding flows to address the identified problems.' },
+        { title: 'Wireframing & Prototyping', content: 'Created low-fidelity and high-fidelity wireframes to visualize the proposed solutions. Developed interactive prototypes to test usability and gather feedback on the new designs.' },
+        { title: 'Defining Success Metrics', content: 'Established a set of key performance indicators (KPIs) to measure the impact of the proposed changes, including user engagement, retention rates, and conversion metrics.' },
+      ],
+      discoveries: [
+        { title: 'User Insights', items: ['Users value concise, accurate answers.', 'Lack of trust in AI is a major hurdle.', 'Onboarding needs to be more intuitive.'] },
+        { title: 'Product Strengths', items: ['High-quality, cited answers.', 'Ad-free, focused experience.', 'Innovative "Focus" feature.'] },
+        { title: 'Growth Opportunities', items: ['Enhance mobile experience.', 'Introduce personalization features.', 'Target academic and research verticals.'] },
+      ],
+      recommendations: [
+        { title: 'Strategy 1: Onboarding Revamp', description: 'Create a guided tour for new users to explain core features and build initial trust.' },
+        { title: 'Strategy 2: Feature Differentiation', description: 'Develop unique features like collaborative search spaces to stand out from competitors.' },
+        { title: 'Strategy 3: Community Building', description: 'Foster a community around the product to encourage user feedback and loyalty.' },
+      ],
+      metrics: {
+        primary: ['Daily Active Users (DAU)', 'User Retention Rate', 'Query Success Rate'],
+        secondary: ['Feature Adoption Rate', 'User Satisfaction (CSAT/NPS)', 'Time to First Query'],
+      },
+      tradeoffs: ['Feature complexity vs. ease of use.', 'Speed of development vs. thoroughness of research.', 'Monetization strategy vs. user experience.', 'Personalization vs. user privacy.'],
+      ctaUrl: 'https://pitch.com/v/final-perplexity-case-study-cohort-28-group-1-gyxttk',
+    }
+  },
+  {
+    slug: 'reachifyme-gtm-strategy',
+    title: 'ReachifyMe GTM Strategy',
+    category: 'Hackathon',
+    duration: '48 hours',
+    image: 'project-reachify',
+    featured: true,
+    description: 'Developed a go-to-market strategy for a new B2B SaaS product in a 48-hour hackathon, resulting in a winning pitch.'
+  },
+  {
+    slug: 'ai-note-taking-app',
+    title: 'AI Note-taking App Concept',
+    category: 'Academic',
+    duration: '4 weeks',
+    image: 'project-ai-notes',
+    description: 'Designed a concept for an AI-powered note-taking application that automatically summarizes and organizes meeting transcripts.'
+  },
+  {
+    slug: 'naukri-com-growth-analysis',
+    title: 'Naukri.com Growth Analysis',
+    category: 'Academic',
+    duration: '2 weeks',
+    image: 'project-naukri',
+    description: 'Analyzed user data for Naukri.com to identify key drivers of growth and proposed strategies to increase user acquisition.'
+  },
+  {
+    slug: 'langys-analytics-dashboard',
+    title: 'Langys Analytics Dashboard',
+    category: 'Academic',
+    duration: '3 weeks',
+    image: 'project-langys',
+    description: 'Designed and prototyped an analytics dashboard for a language learning platform to track user progress and engagement.'
+  },
+  {
+    slug: 'youtube-improvement-proposal',
+    title: 'YouTube Improvement Proposal',
+    category: 'Academic',
+    duration: '2 weeks',
+    image: 'project-youtube',
+    description: 'A product proposal outlining feature enhancements for the YouTube platform to improve content discovery and creator tools.'
+  },
+];
+
+export const EXPERIENCE_DATA: Experience[] = [
+    {
+        company: 'Fractal Analytics',
+        role: 'Decision Scientist',
+        period: '2021 - Present',
+        description: [
+            'Led data-driven strategy for CPG clients, influencing over $30M in media spend.',
+            'Developed and deployed machine learning models to optimize marketing campaigns.',
+            'Collaborated with cross-functional teams to deliver actionable insights.'
+        ]
+    },
+    {
+        company: 'IVY Professional School',
+        role: 'Data Analyst Intern',
+        period: '2020 - 2021',
+        description: [
+            'Performed data cleaning, analysis, and visualization for educational datasets.',
+            'Assisted in developing course content for data science programs.',
+        ]
+    },
+    {
+        company: 'HDFC Mutual Fund',
+        role: 'Sales & Marketing Manager',
+        period: '2018 - 2020',
+        description: [
+            'Managed client portfolios and provided financial advice.',
+            'Executed marketing campaigns to increase Assets Under Management (AUM).',
+        ]
+    }
+];
+
+export const EDUCATION_DATA: EducationItem[] = [
+    { degree: 'MBA in Marketing', institution: 'ICFAI Business School (IBS), Mumbai', period: '2016-2018', description: 'Focused on marketing strategies and brand management.', url: 'https://drive.google.com/file/d/1z_xXgB3LqNRU9ZhYlOMWt_LS6JiZ14Mn/view' },
+    { degree: "Master's in Commerce", institution: 'University of Calcutta, Kolkata', period: '2014-2016', description: 'Specialized in financial markets and accounting.', url: 'https://drive.google.com/file/d/1YPjy9Y3TI5MkxEaWOSQ0U9o9ub1FUwXM/view' },
+    { degree: "Bachelor's in Commerce", institution: 'Shri Shikshayatan College, Kolkata', period: '2011-2014', description: 'Foundation in commerce, economics, and business studies.', url: 'https://drive.google.com/file/d/15HVXW1NXBLA5klytHOUGiqvEK4sGHGMw/view' },
+];
+
+export const CERTIFICATIONS_DATA: Certification[] = [
+    { name: 'Product Management Fellowship', issuer: 'HelloPM', url: 'https://drive.google.com/file/d/1AcuwPQG8V_27TUN1GnQlHVg40yrG6N3Y/view' },
+    { name: 'PG in Data Science', issuer: 'Praxis Business School', url: 'https://drive.google.com/file/d/1XVpMYznyzo-LJla4g7NdjDuqM0wI_3gY/view' },
+];
+
+export const RESEARCH_PUBLICATION = {
+    title: 'A Study on Factors Influencing Online Buying Behavior of Youth in Kolkata',
+    journal: 'Springer',
+    citation: 'Sarkar, S., & Basu, M. (2018). In Marketing By Permission (pp. 53-61). Springer, Singapore.',
+    url: 'https://link.springer.com/chapter/10.1007/978-981-10-7703-4_6'
+}
+
+export const SKILLS_DATA: { category: string; skills: Skill[] }[] = [
+  {
+    category: 'Product & AI',
+    skills: [
+      { name: 'Generative AI', icon: Bot },
+      { name: 'Product Strategy', icon: Lightbulb },
+      { name: 'User Research', icon: User },
+      { name: 'Wireframing', icon: LayoutGrid },
+    ],
+  },
+  {
+    category: 'Data & Analytics',
+    skills: [
+      { name: 'Machine Learning', icon: BrainCircuit },
+      { name: 'SQL & Databases', icon: Database },
+      { name: 'Data Visualization', icon: BarChart },
+      { name: 'Python', icon: Code },
+    ],
+  },
+  {
+    category: 'Professional',
+    skills: [
+      { name: 'Agile Methodologies', icon: ShieldCheck },
+      { name: 'Technical Writing', icon: FileText },
+      { name: 'Stakeholder Management', icon: Briefcase },
+      { name: 'Leadership', icon: GraduationCap },
+    ],
+  },
+];

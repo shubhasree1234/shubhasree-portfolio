@@ -1,3 +1,70 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "profile-image",
+      "description": "A circular profile picture of Shubhasree Sarkar.",
+      "imageUrl": "https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHx3b21hbiUyMHBvcnRyYWl0fGVufDB8fHx8MTc1OTA2NDc1MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman portrait"
+    },
+    {
+      "id": "project-perplexity",
+      "description": "Thumbnail for the Perplexity.ai case study.",
+      "imageUrl": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxhYnN0cmFjdCUyMHRlY2h8ZW58MHx8fHwxNzU5MDk3ODgzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "abstract tech"
+    },
+    {
+      "id": "project-reachify",
+      "description": "Thumbnail for the ReachifyMe GTM project.",
+      "imageUrl": "https://images.unsplash.com/photo-1607703703520-bb638e84caf2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxtYXJrZXRpbmclMjBncm93dGh8ZW58MHx8fHwxNzU5MTU2MDE5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "marketing growth"
+    },
+    {
+      "id": "project-ai-notes",
+      "description": "Thumbnail for the AI Note-taking app project.",
+      "imageUrl": "https://images.unsplash.com/photo-1677170044634-7b373ea20a64?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxub3RlYm9vayUyMGFpfGVufDB8fHx8MTc1OTE1NjAxOXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "notebook ai"
+    },
+    {
+      "id": "project-naukri",
+      "description": "Thumbnail for the Naukri.com Growth project.",
+      "imageUrl": "https://images.unsplash.com/photo-1586281380349-632531db7ed4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxqb2IlMjBzZWFyY2h8ZW58MHx8fHwxNzU5MDY4NzY4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "job search"
+    },
+    {
+      "id": "project-langys",
+      "description": "Thumbnail for the Langys Analytics project.",
+      "imageUrl": "https://images.unsplash.com/photo-1545987796-200677ee1011?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxkYXRhJTIwYW5hbHl0aWNzfGVufDB8fHx8MTc1OTE0MDg3OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "data analytics"
+    },
+    {
+      "id": "project-youtube",
+      "description": "Thumbnail for the YouTube Improvement project.",
+      "imageUrl": "https://images.unsplash.com/photo-1517457452519-3071133d3f0e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx2aWRlbyUyMHBsYXllcnxlbnwwfHx8fDE3NTkxMzQyNDN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "video player"
+    },
+    {
+      "id": "interest-one",
+      "description": "Image representing an interest.",
+      "imageUrl": "https://images.unsplash.com/photo-1526392060635-9d6019884377?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHx0cmF2ZWwlMjBsYW5kc2NhcGV8ZW58MHx8fHwxNzU5MTUyMzg1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "travel landscape"
+    },
+    {
+      "id": "interest-two",
+      "description": "Image representing an interest.",
+      "imageUrl": "https://images.unsplash.com/photo-1703586185066-1214d2faf676?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxwYWludGluZyUyMGFydHxlbnwwfHx8fDE3NTkxNTYwMTl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "painting art"
+    },
+    {
+      "id": "interest-three",
+      "description": "Image representing an interest.",
+      "imageUrl": "https://images.unsplash.com/photo-1514986888952-8cd320577b68?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjb29raW5nJTIwZm9vZHxlbnwwfHx8fDE3NTkwNzU5ODZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cooking food"
+    },
+    {
+      "id": "interest-four",
+      "description": "Image representing an interest.",
+      "imageUrl": "https://images.unsplash.com/photo-1506880018603-83d5b814b5a6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxyZWFkaW5nJTIwYm9va3xlbnwwfHx8fDE3NTkxNTAxNDd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "reading book"
+    }
+  ]
 }

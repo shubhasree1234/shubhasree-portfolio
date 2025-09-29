@@ -1,0 +1,79 @@
+import type { LucideIcon } from 'lucide-react';
+
+export type NavLink = {
+  href: string;
+  label: string;
+  icon?: LucideIcon;
+};
+
+export type SocialLink = {
+  name: string;
+  url: string;
+  icon: LucideIcon;
+};
+
+export type Stat = {
+  value: string;
+  label: string;
+};
+
+export type Project = {
+  slug: string;
+  title: string;
+  category: 'All' | 'Academic' | 'Hackathon';
+  duration: string;
+  image: string;
+  featured?: boolean;
+  description: string;
+  details?: ProjectDetails;
+};
+
+export type ProjectDetails = {
+  logo?: string;
+  subtitle: string;
+  challenge: string;
+  accordion: {
+    title: string;
+    content: string;
+  }[];
+  discoveries: {
+    title: string;
+    items: string[];
+  }[];
+  recommendations: {
+    title: string;
+    description: string;
+  }[];
+  metrics: {
+    primary: string[];
+    secondary: string[];
+  };
+  tradeoffs: string[];
+  ctaUrl: string;
+};
+
+export type Experience = {
+  company: string;
+  role: string;
+  period: string;
+  description: string[];
+};
+
+export type EducationItem = {
+  degree: string;
+  institution: string;
+  period: string;
+  description: string;
+  url: string;
+};
+
+export type Certification = {
+  name: string;
+  issuer: string;
+  url: string;
+};
+
+export type Skill = {
+  name: string;
+  icon: LucideIcon;
+};
