@@ -5,10 +5,11 @@ import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
-import { ArrowLeft, ArrowUpRight, BarChart, CheckCircle, Lightbulb, Search, Target, Users, AlertTriangle, Rocket, DraftingCompass, BarChart3, TrendingUp, Info } from 'lucide-react';
+import { ArrowLeft, ArrowUpRight, BarChart, CheckCircle, Lightbulb, Search, Target, Users, AlertTriangle, Rocket, DraftingCompass, BarChart3, TrendingUp, Info, MapIcon, Trophy } from 'lucide-react';
 import { CtaSection } from '@/components/cta-section';
 import type { AccordionItemData } from '@/lib/types';
 import { cn } from '@/lib/utils';
+import Image from 'next/image';
 
 type ProjectPageProps = {
   params: {
@@ -23,6 +24,8 @@ const iconMap: Record<AccordionItemData['icon'], React.ElementType> = {
   Rocket,
   DraftingCompass,
   BarChart3,
+  Map: MapIcon,
+  Lightbulb,
 };
 
 export async function generateStaticParams() {
@@ -41,6 +44,8 @@ export default function ProjectPage({ params }: ProjectPageProps) {
 
   const { title, category, duration, details } = project;
   const { subtitle, challenge, briefDescription, summary, skillsDemonstrated, toolsUsed, accordion, discoveries, recommendations, metrics, tradeoffs, ctaUrl } = details;
+
+  const isReachify = slug === 'reachifyme-gtm-strategy';
 
   return (
     <>
@@ -63,23 +68,31 @@ export default function ProjectPage({ params }: ProjectPageProps) {
             </Button>
           </div>
           <div className="text-center">
-            
+            {isReachify && (
+              <Badge className='bg-amber-500 text-black mb-4'>
+                <Trophy className='w-4 h-4 mr-2'/> 🏆 WINNER
+              </Badge>
+            )}
             <h1 className="text-4xl md:text-5xl font-bold tracking-tighter mt-4">{title}</h1>
             <p className="mt-2 text-sm text-muted-foreground">{duration}</p>
           </div>
         </div>
       </section>
 
-      {/* Project Logo */}
+      {/* Project Logo/Image */}
       <section className="py-4">
         <div className="container flex justify-center">
-          <Card className="max-w-sm text-center p-8">
-              <div className="mx-auto bg-primary/10 rounded-lg w-16 h-16 flex items-center justify-center mb-4">
-                  <Search className="w-8 h-8 text-primary"/>
-              </div>
-              <h2 className="text-2xl font-bold">Perplexity.ai</h2>
-              <p className="text-muted-foreground">{subtitle}</p>
-          </Card>
+            {isReachify ? (
+                 <Image src="/reachifyme_hero.png" alt="ReachifyMe Screenshot" width={800} height={450} className="rounded-lg shadow-lg border-2 border-border" />
+            ) : (
+                <Card className="max-w-sm text-center p-8">
+                    <div className="mx-auto bg-primary/10 rounded-lg w-16 h-16 flex items-center justify-center mb-4">
+                        <Search className="w-8 h-8 text-primary"/>
+                    </div>
+                    <h2 className="text-2xl font-bold">Perplexity.ai</h2>
+                    <p className="text-muted-foreground">{subtitle}</p>
+                </Card>
+            )}
         </div>
       </section>
 
@@ -88,13 +101,15 @@ export default function ProjectPage({ params }: ProjectPageProps) {
         <div className="container grid grid-cols-1 lg:grid-cols-2 gap-8">
             <Card>
                 <CardHeader className='flex-row items-center gap-4'>
-                    <Search className="w-6 h-6 text-primary"/>
+                    <Target className="w-6 h-6 text-primary"/>
                     <CardTitle>Project Details</CardTitle>
                 </CardHeader>
                 <CardContent className="space-y-6">
                     <div>
                         <h3 className="font-semibold mb-2">Category</h3>
-                        <Badge>{category}</Badge>
+                        <Badge variant={category === 'Hackathon' ? 'default' : 'secondary'} className={cn(isReachify && 'bg-amber-500 text-black')}>
+                           {isReachify && <Trophy className='w-3 h-3 mr-1'/>} {category}
+                        </Badge>
                     </div>
                     <div>
                         <h3 className="font-semibold mb-2">Summary</h3>
@@ -160,7 +175,7 @@ export default function ProjectPage({ params }: ProjectPageProps) {
                         </AccordionTrigger>
                         <AccordionContent className="px-6 pb-6 pt-0">
                           <div className="border-l-2 border-primary pl-6 ml-3">
-                            <p className="text-muted-foreground leading-relaxed">
+                            <p className="text-muted-foreground leading-relaxed whitespace-pre-line">
                                 {item.content}
                             </p>
                           </div>
@@ -189,7 +204,7 @@ export default function ProjectPage({ params }: ProjectPageProps) {
                   {discovery.points.map(point => (
                     <div key={point.title}>
                       <h4 className="font-semibold text-foreground mb-1">{point.title}</h4>
-                      <p className="text-sm text-muted-foreground">{point.description}</p>
+                      <p className="text-sm text-muted-foreground whitespace-pre-line">{point.description}</p>
                     </div>
                   ))}
                 </CardContent>
@@ -216,7 +231,13 @@ export default function ProjectPage({ params }: ProjectPageProps) {
                   </div>
                    <div className="flex gap-2 pt-2">
                     {rec.tags.map(tag => (
-                      <Badge key={tag} variant={tag.includes('High') ? 'default' : 'outline'}>{tag}</Badge>
+                      <Badge key={tag} variant={tag.includes('High') ? 'default' : tag.includes('Medium') ? 'secondary' : 'outline' } 
+                         className={cn({
+                            'bg-green-500/20 text-green-300 border-green-500/50': tag.includes('High Impact'),
+                            'bg-yellow-500/20 text-yellow-300 border-yellow-500/50': tag.includes('Medium') || tag.includes('High Effort'),
+                         })}>
+                        {tag}
+                      </Badge>
                     ))}
                   </div>
                 </CardHeader>
@@ -264,6 +285,7 @@ export default function ProjectPage({ params }: ProjectPageProps) {
                             <Badge variant="secondary">{metric.value}</Badge>
                           </div>
                           <p className='text-sm text-muted-foreground'>{metric.details}</p>
+                           {metric.subValue && <p className='text-xs text-muted-foreground/80'>{metric.subValue}</p>}
                         </div>
                       ))}
                     </CardContent>
@@ -280,6 +302,7 @@ export default function ProjectPage({ params }: ProjectPageProps) {
                             <Badge variant="outline">{metric.value}</Badge>
                           </div>
                           <p className='text-sm text-muted-foreground'>{metric.details}</p>
+                          {metric.subValue && <p className='text-xs text-muted-foreground/80'>{metric.subValue}</p>}
                         </div>
                       ))}
                     </CardContent>
@@ -327,7 +350,7 @@ export default function ProjectPage({ params }: ProjectPageProps) {
           <p className="text-muted-foreground mb-8 max-w-2xl mx-auto">For a complete walkthrough of the process, research, and high-fidelity designs, view the full presentation.</p>
           <Button size="lg" asChild>
             <a href={ctaUrl} target="_blank" rel="noopener noreferrer">
-              View on Pitch.com <ArrowUpRight className="ml-2 h-4 w-4" />
+              View on {isReachify ? 'Canva.com' : 'Pitch.com'} <ArrowUpRight className="ml-2 h-4 w-4" />
             </a>
           </Button>
         </div>
@@ -340,3 +363,5 @@ export default function ProjectPage({ params }: ProjectPageProps) {
     </>
   );
 }
+
+    

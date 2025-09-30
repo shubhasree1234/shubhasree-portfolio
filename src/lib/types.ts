@@ -14,7 +14,7 @@ export type SocialLink = {
 
 export type Stat = {
   value: string;
-  label: string;
+  label:string;
 };
 
 export type Project = {
@@ -33,7 +33,7 @@ export type Project = {
 export type AccordionItemData = {
   title: string;
   subtitle: string;
-  icon: 'Search' | 'Users' | 'AlertTriangle' | 'Rocket' | 'DraftingCompass' | 'BarChart3';
+  icon: 'Search' | 'Users' | 'AlertTriangle' | 'Rocket' | 'DraftingCompass' | 'BarChart3' | 'Map' | 'Lightbulb';
   content: string;
 };
 
@@ -54,6 +54,7 @@ export type Metric = {
   title: string;
   details: string;
   value: string;
+  subValue?: string;
 };
 
 export type Tradeoff = {
@@ -127,3 +128,5 @@ export type Skill = {
   name: string;
   icon: LucideIcon;
 };
+
+    
