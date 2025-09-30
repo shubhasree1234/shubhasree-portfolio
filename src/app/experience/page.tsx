@@ -4,7 +4,7 @@ import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { EXPERIENCE_DATA } from "@/lib/constants";
-import { Award, BrainCircuit, CheckCircle, Lightbulb } from "lucide-react";
+import { Award, BrainCircuit, CheckCircle, Lightbulb, List, Tag } from "lucide-react";
 import Link from "next/link";
 
 const achievements = [
@@ -39,10 +39,27 @@ export default function ExperiencePage() {
                                         </div>
                                     </CardHeader>
                                     <CardContent>
+                                        <div className="flex items-center gap-2 mb-4 text-muted-foreground">
+                                          <List className="w-4 h-4"/>
+                                          <h4 className="font-semibold text-foreground/90">Key Responsibilities</h4>
+                                        </div>
                                         <ul className="space-y-2 list-disc list-inside text-sm text-muted-foreground">
                                             {exp.description.map(d => <li key={d}>{d}</li>)}
                                         </ul>
                                     </CardContent>
+                                    {exp.skills && (
+                                        <CardContent>
+                                          <div className="flex items-center gap-2 mb-4 text-muted-foreground">
+                                            <Tag className="w-4 h-4"/>
+                                            <h4 className="font-semibold text-foreground/90">Skills</h4>
+                                          </div>
+                                          <div className="flex flex-wrap gap-2">
+                                              {exp.skills.map(skill => (
+                                                  <Badge key={skill} variant="secondary">{skill}</Badge>
+                                              ))}
+                                          </div>
+                                        </CardContent>
+                                    )}
                                 </Card>
                             </div>
                         ))}

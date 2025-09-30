@@ -57,6 +57,7 @@ export type Experience = {
   role: string;
   period: string;
   description: string[];
+  skills?: string[];
 };
 
 export type EducationItem = {

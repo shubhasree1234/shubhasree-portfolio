@@ -126,28 +126,36 @@ export const EXPERIENCE_DATA: Experience[] = [
         role: 'Decision Scientist',
         period: '2021 - Present',
         description: [
-            'Led data-driven strategy for CPG clients, influencing over $30M in media spend.',
-            'Developed and deployed machine learning models to optimize marketing campaigns.',
-            'Collaborated with cross-functional teams to deliver actionable insights.'
-        ]
+            'Optimized $30M Media Spend across European markets, resulting in ~10% uplift in incremental media net revenue and enhanced MROI.',
+            'Supported Market Mix Modeling (MMM) for 10 Brands in Europe, reducing model delivery turnaround by 7-10 days.',
+            'Delivered Quarterly Performance Reports, highlighting key metrics like ROI and media effectiveness.',
+            'Presented strategic insights from MMM outputs to address diverse market learning objectives.',
+            'Built interactive Power BI dashboards to visualize complex MMM data, accelerating decision-making.',
+        ],
+        skills: ['Market Mix Modelling', 'Media Spend Optimization', 'Stakeholder Engagement', 'Power BI', 'Performance Reporting']
     },
     {
         company: 'IVY Professional School',
         role: 'Data Analyst Intern',
         period: '2020 - 2021',
         description: [
-            'Performed data cleaning, analysis, and visualization for educational datasets.',
-            'Assisted in developing course content for data science programs.',
-        ]
+            'Developed and implemented Regression and Classification models using Python for data-driven decision-making.',
+            'Conducted in-depth data analysis using SQL and MS Excel for data manipulation and exploration.',
+            'Created dynamic visualizations and reports using Power BI, Google Data Studio, and Tableau.',
+        ],
+        skills: ['Python', 'SQL', 'MS Excel', 'Power BI', 'Tableau', 'Google Data Studio', 'Machine Learning']
     },
     {
         company: 'HDFC Mutual Fund',
         role: 'Sales & Marketing Manager',
         period: '2018 - 2020',
         description: [
-            'Managed client portfolios and provided financial advice.',
-            'Executed marketing campaigns to increase Assets Under Management (AUM).',
-        ]
+            'Achieved ₹15 Cr+ in sales, surpassing targets with a 9% YoY revenue growth.',
+            'Increased Assets Under Management by 10% through new user engagement.',
+            'Boosted investor participation by 40% during COVID via digital onboarding and education programs.',
+            'Expanded bank partnerships by 18% and onboarded 20% more retail agents.',
+        ],
+        skills: ['Sales Growth', 'Digital Marketing', 'Partnership Management', 'Business Development', 'Key Negotiations']
     }
 ];
 
