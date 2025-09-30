@@ -386,7 +386,7 @@ export default function ProjectPage() {
                 <CardHeader>
                   <CardTitle>Anticipated Business Impact</CardTitle>
                 </CardHeader>
-                <CardContent className="space-y-4">
+                <CardContent className="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-6 pt-6">
                   {outcome.deliverables.map((item, index) => (
                     <div key={index}>
                       <h4 className="font-semibold text-primary mb-2">{Object.keys(item)[0]}</h4>
@@ -437,3 +437,4 @@ export default function ProjectPage() {
     </>
   );
 }
+
