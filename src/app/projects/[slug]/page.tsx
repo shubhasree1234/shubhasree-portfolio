@@ -55,11 +55,11 @@ export default function ProjectPage({ params }: ProjectPageProps) {
                 {' / '}
                 <span className="text-foreground">{title}</span>
             </div>
-            <Button variant="ghost" asChild>
-              <a href={ctaUrl} target="_blank" rel="noopener noreferrer">
-                <ArrowUpRight className="mr-2 h-4 w-4" />
-                View Live Project
-              </a>
+             <Button variant="ghost" asChild>
+              <Link href="/projects">
+                <ArrowLeft className="mr-2 h-4 w-4" />
+                Back to Projects
+              </Link>
             </Button>
           </div>
           <div className="text-center">
@@ -322,12 +322,6 @@ export default function ProjectPage({ params }: ProjectPageProps) {
       <section className="py-20 text-center">
         <div className="container">
           <div className="mb-8">
-            <Button variant="ghost" asChild>
-              <Link href="/projects">
-                <ArrowLeft className="mr-2 h-4 w-4" />
-                Back to Projects
-              </Link>
-            </Button>
           </div>
           <h2 className="text-3xl font-bold tracking-tighter mb-4">Explore the Full Case Study</h2>
           <p className="text-muted-foreground mb-8 max-w-2xl mx-auto">For a complete walkthrough of the process, research, and high-fidelity designs, view the full presentation.</p>
