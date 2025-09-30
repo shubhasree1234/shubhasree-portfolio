@@ -25,6 +25,8 @@ export type Project = {
   image: string;
   featured?: boolean;
   description: string;
+  tags?: string[];
+  tools?: string;
   details?: ProjectDetails;
 };
 

@@ -41,12 +41,14 @@ export const HOME_STATS: Stat[] = [
 export const PROJECTS_DATA: Project[] = [
   {
     slug: 'perplexity-ai-case-study',
-    title: 'Perplexity.ai Case Study',
+    title: 'Product Thinking Case Study - Perplexity.ai',
     category: 'Academic',
     duration: '3 weeks',
     image: 'project-perplexity',
     featured: true,
-    description: 'A deep dive into Perplexity.ai to identify growth opportunities and enhance user engagement through product improvements.',
+    description: 'Comprehensive product analysis and strategic recommendations for Perplexity.ai, focusing on market positioning and user experience optimization.',
+    tags: ['Market Research', 'Personas'],
+    tools: 'Pitch, Figma',
     details: {
       logo: 'perplexity-logo.svg', // Assuming a logo file in public/
       subtitle: 'A case study on Perplexity.ai, focusing on user research, problem identification, and solution wireframing to drive product growth.',
@@ -79,44 +81,54 @@ export const PROJECTS_DATA: Project[] = [
   },
   {
     slug: 'reachifyme-gtm-strategy',
-    title: 'ReachifyMe GTM Strategy',
+    title: 'GTM Strategy - ReachifyMe User Acquisition',
     category: 'Hackathon',
     duration: '48 hours',
     image: 'project-reachify',
     featured: true,
-    description: 'Developed a go-to-market strategy for a new B2B SaaS product in a 48-hour hackathon, resulting in a winning pitch.'
+    description: 'Winning GTM strategy for B2B SaaS US market expansion with cost-efficient acquisition plan.',
+    tags: ['GTM Strategy', 'Market Analysis'],
+    tools: 'Figma, Notion, Canva',
   },
   {
     slug: 'ai-note-taking-app',
-    title: 'AI Note-taking App Concept',
+    title: 'User Research & Product Discovery - AI Note-taking App',
     category: 'Academic',
     duration: '4 weeks',
     image: 'project-ai-notes',
-    description: 'Designed a concept for an AI-powered note-taking application that automatically summarizes and organizes meeting transcripts.'
+    description: 'In-depth user research analyzing AI adoption barriers and user behavior patterns in productivity tools.',
+    tags: ['User Research', 'Behavioral Analysis'],
+    tools: 'Pitch, Google Forms',
   },
   {
     slug: 'naukri-com-growth-analysis',
-    title: 'Naukri.com Growth Analysis',
+    title: 'Product Growth Strategy - Naukri.com',
     category: 'Academic',
     duration: '2 weeks',
     image: 'project-naukri',
-    description: 'Analyzed user data for Naukri.com to identify key drivers of growth and proposed strategies to increase user acquisition.'
+    description: 'AARRR framework implementation for revenue optimization and user engagement improvement.',
+    tags: ['Growth Strategy', 'AARRR Framework'],
+    tools: 'Pitch, Google Forms, Figma',
   },
   {
     slug: 'langys-analytics-dashboard',
-    title: 'Langys Analytics Dashboard',
+    title: 'Product Analytics - Langys Intelligent Dashboard',
     category: 'Academic',
     duration: '3 weeks',
     image: 'project-langys',
-    description: 'Designed and prototyped an analytics dashboard for a language learning platform to track user progress and engagement.'
+    description: 'Market entry analysis using Zomato data with real-time dashboard for data-driven decision making.',
+    tags: ['Product Analytics', 'Market Analysis'],
+    tools: 'Pitch, MixPanel',
   },
   {
     slug: 'youtube-improvement-proposal',
-    title: 'YouTube Improvement Proposal',
+    title: 'Product Improvement - YouTube Watch Session Enhancement',
     category: 'Academic',
     duration: '2 weeks',
     image: 'project-youtube',
-    description: 'A product proposal outlining feature enhancements for the YouTube platform to improve content discovery and creator tools.'
+    description: 'Session duration optimization through personalization and user experience enhancements.',
+    tags: ['Product Improvement', 'Personalization'],
+    tools: 'Figma, Notion, Pitch, Google Forms',
   },
 ];
 
@@ -241,6 +253,3 @@ export const SKILLS_DATA: { category: string; skills: Skill[] }[] = [
     ],
   },
 ];
-    
-
-    
