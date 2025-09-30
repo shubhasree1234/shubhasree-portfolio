@@ -807,7 +807,10 @@ export const PROJECTS_DATA: Project[] = [
           icon: 'Search',
           content: "Analyzed Langy's global expansion and strategic priorities, identifying India as a key market.\n\n**Key Questions:**\n- Which cities offer highest potential?\n- What's the optimal pricing strategy?\n- What menu items resonate locally?\n- Who are the target customer segments?"
         },
-        { title: 'Zomato Analytica Division Strategy', subtitle: 'B2B analytics platform and capabilities', icon: 'BarChart3', content: "Positioned Zomato Analytica to leverage Zomato's vast dataset for B2B insights.\n\n**Core Value:**\n- Access to India's largest food ordering data.\n- Real-time market and consumer behavior trends.\n\n**Revenue Model:**\n- Subscription-based dashboard access.\n- Custom analytics projects." },
+        { title: 'Zomato Analytica Division Strategy', 
+          subtitle: 'B2B analytics platform and capabilities', 
+          icon: 'BarChart3', 
+          content: "Positioned Zomato Analytica to leverage Zomato's vast dataset for B2B insights.\n\n**Core Value:**\n- Access to India's largest food ordering data.\n- Real-time market and consumer behavior trends.\n\n**Revenue Model:**\n- Subscription-based dashboard access.\n- Custom analytics projects." },
         {
           title: "Defining Objectives & Scope",
           subtitle: "Project parameters and success criteria",
@@ -966,7 +969,7 @@ export const PROJECTS_DATA: Project[] = [
     slug: 'youtube-improvement-proposal',
     title: 'Product Improvement of YouTube',
     category: 'Hackathon',
-    duration: '3 weeks',
+    duration: '3 Weeks',
     image: 'project-youtube',
     description: 'Session duration optimization through personalization and user experience enhancements.',
     tags: ['Product Improvement', 'Personalization'],
@@ -1063,10 +1066,32 @@ export const PROJECTS_DATA: Project[] = [
         },
       ],
       swot: {
-        strengths: ["Vast Content Library: Unmatched variety spanning all topics, formats, and languages. User-generated content creating constant freshness. Every niche and interest represented.", "Advanced Recommendation Technology: Years of ML development and data collection. Sophisticated algorithms understanding user preferences. Real-time trending detection and viral content identification.", "Creator Ecosystem: Millions of active creators producing content. Strong monetization driving quality content production. Community features and engagement mechanisms.", "Platform Maturity: Established user habits and traffic patterns. Strong SEO and discovery through Google. Cross-demographic appeal from children to seniors."],
-        weaknesses: ["Interface Complexity: Overwhelming number of choices and options. Cluttered interface causing decision fatigue. Inconsistent navigation patterns across platforms.", "Limited Content Curation Control: Users want more influence over recommendations but limited tools. Playlist functionality basic compared to competitors. No easy way to organize personal content library.", "Ad Experience: Frequent interruptions breaking immersion for free users. Increasing ad load driving premium subscription pressure. Ad fatigue causing content abandonment.", "Recommendation Staleness: Algorithms sometimes get stuck in narrow topic ranges. Difficulty discovering genuinely new content types. Over-optimization for engagement vs discovery balance."],
-        opportunities: ["Personalized Experience Demand: Growing user expectation for tailored content. AI/ML advances enabling better personalization. Context-aware recommendations (time, device, activity).", "Technology Advancements: Improved video streaming and compression. Enhanced mobile capabilities for on-go consumption. AR/VR creating immersive viewing opportunities.", "Educational Content Growth: Increasing value placed on online learning. YouTube as primary platform for how-to and tutorials. Opportunity for structured learning paths and courses.", "Premium Features Acceptance: Users willing to pay for enhanced experiences. YouTube Premium shows viable subscription model. Opportunity for tiered feature access.", "Social Viewing Trends: Co-watching and shared experiences gaining popularity. Community-driven content curation opportunities. Integration with social platforms for viral growth."],
-        threats: ["Emerging Competitors: TikTok capturing younger demographics with short-form. Netflix and streaming services for premium content. Twitch for live and interactive content.", "Changing Consumption Habits: Shift toward shorter attention spans favoring brief content. Preference for highly curated, binge-worthy content. Multi-tasking reducing full-attention viewing.", "Creator Platform Competition: Creators exploring alternative platforms for monetization. Platform fragmentation requiring multi-platform presence. Creator burnout affecting content quality and frequency.", "Regulatory Challenges: Content moderation requirements increasing costs. Privacy regulations limiting personalization data. Platform liability for user-generated content.", "Ad Blockers and Premium Migration: Growing ad blocker usage reducing ad revenue. Users increasingly choosing ad-free experiences. Pressure on free tier sustainability."]
+        strengths: [
+          'Vast Content Library: Unmatched variety, constant freshness.',
+          'Advanced Recommendation Technology: Sophisticated algorithms, real-time trending.',
+          'Creator Ecosystem: Millions of creators, strong monetization.',
+          'Platform Maturity: Established habits, strong SEO.'
+        ],
+        weaknesses: [
+          'Interface Complexity: Overwhelming choices, decision fatigue.',
+          'Limited Content Curation Control: Users want more influence, basic playlist features.',
+          'Ad Experience: Frequent interruptions, ad fatigue.',
+          'Recommendation Staleness: Algorithms get stuck, difficulty discovering new content.'
+        ],
+        opportunities: [
+          'Personalized Experience Demand: Growing user expectation for tailored content.',
+          'Technology Advancements: Improved streaming, AR/VR opportunities.',
+          'Educational Content Growth: Opportunity for structured learning paths.',
+          'Premium Features Acceptance: Users willing to pay for enhanced experiences.',
+          'Social Viewing Trends: Co-watching and community curation gaining popularity.'
+        ],
+        threats: [
+          'Emerging Competitors: TikTok, Netflix, Twitch capturing different segments.',
+          'Changing Consumption Habits: Shorter attention spans, preference for curated content.',
+          'Creator Platform Competition: Creators exploring alternative platforms.',
+          'Regulatory Challenges: Content moderation and privacy regulations.',
+          'Ad Blockers & Premium Migration: Growing ad blocker usage, pressure on free tier.'
+        ]
       },
       successMetrics: {
         primary: [
@@ -1087,35 +1112,15 @@ export const PROJECTS_DATA: Project[] = [
       },
       outcome: {
         projectedImpact: [
-          "**Comprehensive Product Roadmap:** User-centric feature prioritization, 18-month phased plan, and resource allocation.",
-          "**Feature Specifications:** Detailed wireframes, user flows, technical requirements, and design system integration.",
-          "**Go-to-Market Strategy:** Phased rollout plan, user education approach, creator partnerships, and marketing timeline."
+          "Comprehensive Product Roadmap: User-centric feature prioritization, 18-month phased plan, and resource allocation.",
+          "Feature Specifications: Detailed wireframes, user flows, technical requirements, and design system integration.",
+          "Go-to-Market Strategy: Phased rollout plan, user education approach, creator partnerships, and marketing timeline."
         ],
         deliverables: [
-            { "Engagement Improvements": [
-                "25% increase in average session duration (40 → 50 minutes)",
-                "18% reduction in between-video drop-offs",
-                "30% improvement in recommendation relevance scores",
-                "65% increase in \"Continue Watching\" feature usage"
-            ]},
-            { "Revenue Implications": [
-                "20% increase in ad impressions per session",
-                "Higher ad revenue without increased user acquisition costs",
-                "Potential Premium conversion uplift through feature gating",
-                "Improved creator satisfaction driving content quality"
-            ]},
-            { "Competitive Positioning": [
-                "Market-leading session duration metrics",
-                "Differentiated through seamless experience and personalization",
-                "Reduced churn to competitors like TikTok",
-                "Enhanced platform moat through switching costs"
-            ]},
-            { "User Experience": [
-                "Reduced frustration and decision fatigue",
-                "Improved content discovery and satisfaction",
-                "Seamless cross-device experience",
-                "Greater control and transparency in recommendations"
-            ]}
+          { "Engagement Improvements": ["25% increase in average session duration (40 → 50 minutes)", "18% reduction in between-video drop-offs", "30% improvement in recommendation relevance scores", "65% increase in \"Continue Watching\" feature usage"]},
+          { "Revenue Implications": ["20% increase in ad impressions per session", "Higher ad revenue without increased user acquisition costs", "Potential Premium conversion uplift through feature gating", "Improved creator satisfaction driving content quality"]},
+          { "Competitive Positioning": ["Market-leading session duration metrics", "Differentiated through seamless experience and personalization", "Reduced churn to competitors like TikTok", "Enhanced platform moat through switching costs"]},
+          { "User Experience": ["Reduced frustration and decision fatigue", "Improved content discovery and satisfaction", "Seamless cross-device experience", "Greater control and transparency in recommendations"]}
         ]
       },
       gtmStrategy: {

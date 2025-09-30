@@ -269,7 +269,9 @@ export default function ProjectPage() {
                               <CardTitle className="text-green-400">Strengths</CardTitle>
                           </CardHeader>
                           <CardContent>
-                              <ReactMarkdown className="text-muted-foreground whitespace-pre-line">{swot.strengths.join('\\n')}</ReactMarkdown>
+                              <ul className="list-disc list-inside text-muted-foreground space-y-2">
+                                {swot.strengths.map(item => <li key={item}><ReactMarkdown components={{p: ({...props}) => <span className="text-sm" {...props} />}}>{item}</ReactMarkdown></li>)}
+                              </ul>
                           </CardContent>
                       </Card>
                        <Card className="border-red-500/50">
@@ -277,7 +279,9 @@ export default function ProjectPage() {
                               <CardTitle className="text-red-400">Weaknesses</CardTitle>
                           </CardHeader>
                           <CardContent>
-                             <ReactMarkdown className="text-muted-foreground whitespace-pre-line">{swot.weaknesses.join('\\n')}</ReactMarkdown>
+                            <ul className="list-disc list-inside text-muted-foreground space-y-2">
+                                {swot.weaknesses.map(item => <li key={item}><ReactMarkdown components={{p: ({...props}) => <span className="text-sm" {...props} />}}>{item}</ReactMarkdown></li>)}
+                              </ul>
                           </CardContent>
                       </Card>
                        <Card className="border-blue-500/50">
@@ -285,7 +289,9 @@ export default function ProjectPage() {
                               <CardTitle className="text-blue-400">Opportunities</CardTitle>
                           </CardHeader>
                           <CardContent>
-                              <ReactMarkdown className="text-muted-foreground whitespace-pre-line">{swot.opportunities.join('\\n')}</ReactMarkdown>
+                              <ul className="list-disc list-inside text-muted-foreground space-y-2">
+                                {swot.opportunities.map(item => <li key={item}><ReactMarkdown components={{p: ({...props}) => <span className="text-sm" {...props} />}}>{item}</ReactMarkdown></li>)}
+                              </ul>
                           </CardContent>
                       </Card>
                        <Card className="border-yellow-500/50">
@@ -293,7 +299,9 @@ export default function ProjectPage() {
                               <CardTitle className="text-yellow-400">Threats</CardTitle>
                           </CardHeader>
                           <CardContent>
-                              <ReactMarkdown className="text-muted-foreground whitespace-pre-line">{swot.threats.join('\\n')}</ReactMarkdown>
+                               <ul className="list-disc list-inside text-muted-foreground space-y-2">
+                                {swot.threats.map(item => <li key={item}><ReactMarkdown components={{p: ({...props}) => <span className="text-sm" {...props} />}}>{item}</ReactMarkdown></li>)}
+                              </ul>
                           </CardContent>
                       </Card>
                   </div>
@@ -437,5 +445,6 @@ export default function ProjectPage() {
     </>
   );
 }
+
 
 
