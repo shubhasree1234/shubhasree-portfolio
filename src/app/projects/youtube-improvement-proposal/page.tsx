@@ -90,7 +90,6 @@ export default function ProjectPage() {
               <h2 className="text-3xl font-bold tracking-tighter">Project Overview</h2>
           </div>
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
-            {/* Left Column */}
             <div className="lg:col-span-2 space-y-8">
               <Card>
                 <CardHeader>
@@ -118,7 +117,6 @@ export default function ProjectPage() {
               </Card>
             </div>
 
-            {/* Right Column */}
             <div className="space-y-8">
               <Card>
                 <CardHeader>
@@ -523,6 +521,7 @@ export default function ProjectPage() {
     </>
   );
 }
+
 
 
 
