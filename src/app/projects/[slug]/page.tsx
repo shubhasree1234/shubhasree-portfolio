@@ -173,7 +173,7 @@ export default function ProjectPage({ params }: ProjectPageProps) {
       </section>
 
       {/* Discoveries */}
-      <section className="py-16 md:py-24 bg-background">
+      <section className="py-12 md:py-16 bg-background">
         <div className="container">
           <div className="flex items-center gap-3 mb-12">
             <TrendingUp className="w-8 h-8 text-primary"/>
@@ -200,7 +200,7 @@ export default function ProjectPage({ params }: ProjectPageProps) {
       </section>
 
       {/* Recommendations */}
-       <section className="py-16 md:py-24">
+       <section className="py-12 md:py-16">
         <div className="container">
           <div className='flex items-center gap-3 mb-12'>
             <Rocket className="w-8 h-8 text-primary"/>
@@ -245,7 +245,7 @@ export default function ProjectPage({ params }: ProjectPageProps) {
       </section>
 
       {/* Metrics */}
-      <section className="py-16 md:py-24 bg-card/50">
+      <section className="py-12 md:py-16 bg-card/50">
         <div className="container">
             <div className='flex items-center gap-3 mb-12'>
               <BarChart3 className="w-8 h-8 text-primary"/>
@@ -289,7 +289,7 @@ export default function ProjectPage({ params }: ProjectPageProps) {
       </section>
 
       {/* Considerations & Trade-offs */}
-      <section className="py-16 md:py-24">
+      <section className="py-12 md:py-16">
         <div className="container">
           <div className="flex items-center gap-3 mb-12">
             <Info className="w-8 h-8 text-primary" />
