@@ -184,8 +184,23 @@ export const EDUCATION_DATA: EducationItem[] = [
 ];
 
 export const CERTIFICATIONS_DATA: Certification[] = [
-    { name: 'Product Management Fellowship', issuer: 'HelloPM', url: 'https://drive.google.com/file/d/1AcuwPQG8V_27TUN1GnQlHVg40yrG6N3Y/view' },
-    { name: 'PG in Data Science', issuer: 'Praxis Business School', url: 'https://drive.google.com/file/d/1XVpMYznyzo-LJla4g7NdjDuqM0wI_3gY/view' },
+    { 
+        name: 'Product Management Bootcamp', 
+        issuer: 'Hello PM', 
+        url: 'https://drive.google.com/file/d/1AcuwPQG8V_27TUN1GnQlHVg40yrG6N3Y/view',
+        period: 'Aug, 2024 → Mar, 2025',
+        description: 'An intensive and immersive live learning program for product management and growth concepts coached by product mentors across industries.',
+        topics: ['Product Thinking', 'User & Market Research', 'Product Growth', 'User Acquisition & Product Marketing', 'Product Roadmap & Execution', 'Technology for PMs and Product Analytics', 'GTM strategy']
+    },
+    { 
+        name: 'Post Graduate Program in Data Science and Business Analytics', 
+        issuer: 'Issued by Texas McCombs School of Business, Great Lakes Executive Learning',
+        url: 'https://drive.google.com/file/d/1XVpMYznyzo-LJla4g7NdjDuqM0wI_3gY/view',
+        period: 'Jul, 2021 → Aug, 2022',
+        topics: ['Statistics', 'Probability', 'EDA', 'Data Mining', 'ML algorithms- Clustering', 'CART', 'Random Forest', 'ANN', 'Decision Tree', 'Predictive modelling- LDA', 'Linear Regression', 'Logistic Regression', 'Time Series forecasting', 'Data Analytics', 'Data Visualisation', 'Marketing & Retail Analytics', 'Finance & Risk Analytics'],
+        programmingLanguages: ['Python', 'SQL', 'R'],
+        visualizationTools: ['Power BI', 'Tableau']
+    },
 ];
 
 export const RESEARCH_PUBLICATION = {

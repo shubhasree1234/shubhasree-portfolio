@@ -4,7 +4,7 @@ import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { CERTIFICATIONS_DATA, EDUCATION_DATA, RESEARCH_PUBLICATION } from "@/lib/constants";
-import { ArrowUpRight, BookOpen, Check, GraduationCap, LinkIcon } from "lucide-react";
+import { ArrowUpRight, BookOpen, Check, GraduationCap, LinkIcon, Calendar, Code, Laptop } from "lucide-react";
 import Link from "next/link";
 
 export default function EducationPage() {
@@ -30,9 +30,9 @@ export default function EducationPage() {
                                 </CardHeader>
                                 <CardContent className="flex-grow">
                                     <h4 className="font-semibold text-sm mb-3">Topics Covered:</h4>
-                                    <div className="grid grid-cols-2 gap-2">
+                                    <div className="flex flex-wrap gap-2">
                                         {edu.description.split(' | ').filter(topic => topic).map(topic => (
-                                            <Badge key={topic} variant="secondary" className="text-center justify-center">{topic.trim()}</Badge>
+                                            <Badge key={topic} variant="secondary">{topic.trim()}</Badge>
                                         ))}
                                     </div>
                                 </CardContent>
@@ -53,17 +53,51 @@ export default function EducationPage() {
              <section className="py-16 md:py-24 bg-card/50">
                 <div className="container">
                     <h2 className="text-3xl md:text-4xl font-bold tracking-tighter mb-12 text-center">Certifications & Fellowships</h2>
-                    <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+                    <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 max-w-6xl mx-auto">
                         {CERTIFICATIONS_DATA.map(cert => (
-                            <Card key={cert.name}>
+                            <Card key={cert.name} className="flex flex-col">
                                 <CardHeader>
-                                    <div className="flex items-center gap-2 mb-2">
-                                        <Check className="w-5 h-5 text-green-500" />
-                                        <Badge variant="secondary">Verified</Badge>
+                                    <div className="flex items-center justify-between mb-2">
+                                        <div className="flex items-center gap-2">
+                                          <Check className="w-5 h-5 text-green-500" />
+                                          <Badge variant="secondary">Verified</Badge>
+                                        </div>
+                                        <div className="flex items-center gap-2 text-xs text-muted-foreground">
+                                          <Calendar className="w-4 h-4"/>
+                                          <span>{cert.period}</span>
+                                        </div>
                                     </div>
-                                    <CardTitle>{cert.name}</CardTitle>
-                                    <CardDescription>Issued by {cert.issuer}</CardDescription>
+                                    <CardTitle className="text-xl pt-2">{cert.name}</CardTitle>
+                                    <CardDescription>{cert.issuer}</CardDescription>
                                 </CardHeader>
+                                <CardContent className="flex-grow space-y-4">
+                                    <p className='text-sm text-muted-foreground'>{cert.description}</p>
+                                    
+                                    {cert.topics && cert.topics.length > 0 && (
+                                      <div>
+                                        <h4 className="font-semibold text-sm mb-2">Topics Covered:</h4>
+                                        <div className="flex flex-wrap gap-2">
+                                          {cert.topics.map(topic => <Badge key={topic} variant="secondary">{topic}</Badge>)}
+                                        </div>
+                                      </div>
+                                    )}
+                                    {cert.programmingLanguages && cert.programmingLanguages.length > 0 && (
+                                      <div>
+                                        <h4 className="font-semibold text-sm mb-2 flex items-center gap-2"><Code className="w-4 h-4"/>Programming Languages:</h4>
+                                        <div className="flex flex-wrap gap-2">
+                                          {cert.programmingLanguages.map(lang => <Badge key={lang} variant="outline">{lang}</Badge>)}
+                                        </div>
+                                      </div>
+                                    )}
+                                    {cert.visualizationTools && cert.visualizationTools.length > 0 && (
+                                      <div>
+                                        <h4 className="font-semibold text-sm mb-2 flex items-center gap-2"><Laptop className="w-4 h-4"/>Visualization Tools:</h4>
+                                        <div className="flex flex-wrap gap-2">
+                                          {cert.visualizationTools.map(tool => <Badge key={tool} variant="outline">{tool}</Badge>)}
+                                        </div>
+                                      </div>
+                                    )}
+                                </CardContent>
                                 <CardContent>
                                      <Button variant="default" size="sm" asChild>
                                         <a href={cert.url} target="_blank" rel="noopener noreferrer">

@@ -72,6 +72,11 @@ export type Certification = {
   name: string;
   issuer: string;
   url: string;
+  period?: string;
+  description?: string;
+  topics?: string[];
+  programmingLanguages?: string[];
+  visualizationTools?: string[];
 };
 
 export type Skill = {
