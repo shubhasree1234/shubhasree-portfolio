@@ -60,7 +60,7 @@ export default function EducationPage() {
                     <h2 className="text-3xl md:text-4xl font-bold tracking-tighter mb-12 text-center">Certifications & Fellowships</h2>
                     <div className="space-y-8 max-w-6xl mx-auto">
                         {CERTIFICATIONS_DATA.map(cert => (
-                            <Card key={cert.name} className="flex flex-col border">
+                            <Card key={cert.name} className="border">
                                 <CardHeader>
                                     <div className="flex items-center justify-between mb-2">
                                         <div className="flex items-center gap-2">
@@ -86,22 +86,24 @@ export default function EducationPage() {
                                         </div>
                                       </div>
                                     )}
-                                    {cert.programmingLanguages && cert.programmingLanguages.length > 0 && (
-                                      <div>
-                                        <h4 className="font-semibold text-sm mb-2 flex items-center gap-2"><Code className="w-4 h-4"/>Programming Languages:</h4>
-                                        <div className="flex flex-wrap gap-2">
-                                          {cert.programmingLanguages.map(lang => <Badge key={lang} variant="outline">{lang}</Badge>)}
+                                    <div className="grid grid-cols-1 md:grid-cols-2 gap-4 pt-4">
+                                      {cert.programmingLanguages && cert.programmingLanguages.length > 0 && (
+                                        <div>
+                                          <h4 className="font-semibold text-sm mb-2 flex items-center gap-2"><Code className="w-4 h-4"/>Programming Languages:</h4>
+                                          <div className="flex flex-wrap gap-2">
+                                            {cert.programmingLanguages.map(lang => <Badge key={lang} variant="outline">{lang}</Badge>)}
+                                          </div>
                                         </div>
-                                      </div>
-                                    )}
-                                    {cert.visualizationTools && cert.visualizationTools.length > 0 && (
-                                      <div>
-                                        <h4 className="font-semibold text-sm mb-2 flex items-center gap-2"><Laptop className="w-4 h-4"/>Visualization Tools:</h4>
-                                        <div className="flex flex-wrap gap-2">
-                                          {cert.visualizationTools.map(tool => <Badge key={tool} variant="outline">{tool}</Badge>)}
+                                      )}
+                                      {cert.visualizationTools && cert.visualizationTools.length > 0 && (
+                                        <div>
+                                          <h4 className="font-semibold text-sm mb-2 flex items-center gap-2"><Laptop className="w-4 h-4"/>Visualization Tools:</h4>
+                                          <div className="flex flex-wrap gap-2">
+                                            {cert.visualizationTools.map(tool => <Badge key={tool} variant="outline">{tool}</Badge>)}
+                                          </div>
                                         </div>
-                                      </div>
-                                    )}
+                                      )}
+                                    </div>
                                 </CardContent>
                                 <CardContent>
                                      <Button variant="default" size="sm" asChild>
