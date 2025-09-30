@@ -58,9 +58,9 @@ export default function EducationPage() {
              <section className="py-16 md:py-24 bg-card/50">
                 <div className="container">
                     <h2 className="text-3xl md:text-4xl font-bold tracking-tighter mb-12 text-center">Certifications & Fellowships</h2>
-                    <div className="flex flex-col lg:flex-row gap-8 max-w-6xl mx-auto">
+                    <div className="space-y-8 max-w-6xl mx-auto">
                         {CERTIFICATIONS_DATA.map(cert => (
-                            <Card key={cert.name} className="flex flex-col border w-full lg:w-1/2">
+                            <Card key={cert.name} className="flex flex-col border">
                                 <CardHeader>
                                     <div className="flex items-center justify-between mb-2">
                                         <div className="flex items-center gap-2">
