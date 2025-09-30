@@ -314,7 +314,7 @@ export default function ProjectPage() {
                 <Card key={metric.title}>
                   <CardHeader><CardTitle>{metric.title}</CardTitle></CardHeader>
                   <CardContent className="space-y-4">
-                    <p className="text-3xl font-bold text-primary">{metric.target}</p>
+                    <p className="text-xl font-bold text-primary">{metric.target}</p>
                     <p className="text-sm text-muted-foreground">{metric.measurement}</p>
                     <p className="text-xs text-muted-foreground/80">{metric.why}</p>
                     {metric.current && <p className="text-xs text-muted-foreground/80">Baseline: {metric.current}</p>}
@@ -437,4 +437,5 @@ export default function ProjectPage() {
     </>
   );
 }
+
 
