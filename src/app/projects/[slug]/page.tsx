@@ -45,7 +45,7 @@ export default function ProjectPage({ params }: ProjectPageProps) {
   return (
     <>
       {/* Breadcrumb and Header */}
-      <section className="pt-16 md:pt-24">
+      <section className="pt-8">
         <div className="container">
           <div className="mb-8 flex justify-between items-center">
             <div className="text-sm text-muted-foreground">
