@@ -34,7 +34,7 @@ export function Header() {
               </Link>
             ))}
             <a
-              href="/Shubhasree_Sarkar_Resume.pdf"
+              href="https://drive.google.com/file/d/1mmVPWqlDcpKV84SFTg4xGeGkTbIJXCCU/view?usp=drive_link"
               target="_blank"
               rel="noopener noreferrer"
               className="transition-colors hover:text-primary text-muted-foreground"
@@ -82,7 +82,7 @@ export function Header() {
                         </Link>
                       ))}
                       <a
-                          href="/Shubhasree_Sarkar_Resume.pdf"
+                          href="https://drive.google.com/file/d/1mmVPWqlDcpKV84SFTg4xGeGkTbIJXCCU/view?usp=drive_link"
                           target="_blank"
                           rel="noopener noreferrer"
                           className="text-lg font-medium transition-colors hover:text-primary text-muted-foreground"

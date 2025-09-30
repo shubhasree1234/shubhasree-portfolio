@@ -84,7 +84,7 @@ export default function ProjectsPage() {
         description="Every project is a journey of discovery. If you're curious about my process or want to discuss a potential collaboration, I'd love to chat."
         primaryButtonText="Let's Talk"
         secondaryButtonText="View My Resume"
-        secondaryButtonLink="/Shubhasree_Sarkar_Resume.pdf"
+        secondaryButtonLink="https://drive.google.com/file/d/1mmVPWqlDcpKV84SFTg4xGeGkTbIJXCCU/view?usp=drive_link"
       />
     </>
   );

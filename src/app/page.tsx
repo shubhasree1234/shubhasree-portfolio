@@ -32,7 +32,7 @@ export default function Home() {
                 </Link>
               </Button>
               <Button size="lg" variant="outline" asChild>
-                <a href="/Shubhasree_Sarkar_Resume.pdf" target="_blank" rel="noopener noreferrer">
+                <a href="https://drive.google.com/file/d/1mmVPWqlDcpKV84SFTg4xGeGkTbIJXCCU/view?usp=drive_link" target="_blank" rel="noopener noreferrer">
                   Download Resume <Download className="ml-2 h-4 w-4" />
                 </a>
               </Button>
