@@ -51,8 +51,12 @@ export const PROJECTS_DATA: Project[] = [
     tools: 'Pitch, Figma',
     details: {
       logo: 'perplexity-logo.svg', // Assuming a logo file in public/
-      subtitle: 'A case study on Perplexity.ai, focusing on user research, problem identification, and solution wireframing to drive product growth.',
-      challenge: 'To analyze Perplexity.ai and propose actionable strategies to improve its market position, user retention, and feature set against competitors like Google.',
+      subtitle: 'AI-Powered Search & Research Platform',
+      challenge: 'How would you apply product thinking frameworks to improve Perplexity.ai?',
+      briefDescription: 'Comprehensive product analysis and strategic recommendations for Perplexity.ai, focusing on market positioning and user experience optimization through structured product thinking methodology.',
+      summary: 'Improving Perplexity.ai using Product Thinking steps',
+      skillsDemonstrated: ['Market Research', 'Personas', 'Problem Solving', 'Product Thinking', 'Solution Matrix', 'Success Metrics', 'User Categorisation', 'User Problems', 'User Research'],
+      toolsUsed: ['Pitch', 'Figma'],
       accordion: [
         { title: 'Understanding the Landscape', content: 'Conducted a comprehensive analysis of the competitive landscape, including major players like Google and niche AI search tools. Identified market trends and user expectations for AI-powered search engines.' },
         { title: 'User Research & Personas', content: 'Interviewed target users to understand their search behaviors, pain points with existing tools, and perception of Perplexity.ai. Developed user personas to guide design and feature decisions.' },

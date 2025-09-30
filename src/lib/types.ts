@@ -34,6 +34,10 @@ export type ProjectDetails = {
   logo?: string;
   subtitle: string;
   challenge: string;
+  briefDescription: string;
+  summary: string;
+  skillsDemonstrated: string[];
+  toolsUsed: string[];
   accordion: {
     title: string;
     content: string;

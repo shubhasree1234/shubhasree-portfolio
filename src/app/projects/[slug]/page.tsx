@@ -5,7 +5,7 @@ import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
-import { ArrowLeft, ArrowUpRight, BarChart, CheckCircle, Lightbulb, Target, Users } from 'lucide-react';
+import { ArrowLeft, ArrowUpRight, BarChart, CheckCircle, Lightbulb, Search, Target, Users } from 'lucide-react';
 import { CtaSection } from '@/components/cta-section';
 
 type ProjectPageProps = {
@@ -29,48 +29,102 @@ export default function ProjectPage({ params }: ProjectPageProps) {
   }
 
   const { title, category, duration, details } = project;
-  const { subtitle, challenge, accordion, discoveries, recommendations, metrics, tradeoffs, ctaUrl } = details;
+  const { subtitle, challenge, briefDescription, summary, skillsDemonstrated, toolsUsed, accordion, discoveries, recommendations, metrics, tradeoffs, ctaUrl } = details;
 
   return (
     <>
       {/* Breadcrumb and Header */}
       <section className="pt-16 md:pt-24">
         <div className="container">
-          <div className="mb-8">
+          <div className="mb-8 flex justify-between items-center">
+            <div className="text-sm text-muted-foreground">
+                <Link href="/" className="hover:text-primary">Home</Link>
+                {' / '}
+                <Link href="/projects" className="hover:text-primary">Projects</Link>
+                {' / '}
+                <span className="text-foreground">{title}</span>
+            </div>
             <Button variant="ghost" asChild>
-              <Link href="/projects">
-                <ArrowLeft className="mr-2 h-4 w-4" />
-                Back to Projects
-              </Link>
+              <a href={ctaUrl} target="_blank" rel="noopener noreferrer">
+                <ArrowUpRight className="mr-2 h-4 w-4" />
+                View Live Project
+              </a>
             </Button>
           </div>
-          <div className="flex flex-col md:flex-row justify-between md:items-center gap-4">
-            <div>
-              <div className="flex items-center gap-4 mb-2">
-                <Badge>{category}</Badge>
-                <span className="text-sm text-muted-foreground">{duration}</span>
-              </div>
-              <h1 className="text-4xl md:text-5xl font-bold tracking-tighter">{title}</h1>
-            </div>
+          <div className="text-center">
+            <Badge>{category}</Badge>
+            <h1 className="text-4xl md:text-5xl font-bold tracking-tighter mt-4">{title}</h1>
+            <p className="mt-2 text-sm text-muted-foreground">{duration}</p>
           </div>
-          <p className="mt-4 max-w-3xl text-lg text-muted-foreground">{subtitle}</p>
         </div>
       </section>
 
-      {/* Challenge Section */}
+      {/* Project Logo */}
+      <section className="py-8">
+        <div className="container flex justify-center">
+          <Card className="max-w-sm text-center p-8">
+              <div className="mx-auto bg-primary/10 rounded-lg w-16 h-16 flex items-center justify-center mb-4">
+                  <Search className="w-8 h-8 text-primary"/>
+              </div>
+              <h2 className="text-2xl font-bold">Perplexity.ai</h2>
+              <p className="text-muted-foreground">{subtitle}</p>
+          </Card>
+        </div>
+      </section>
+
+      {/* Project Details & Challenge */}
       <section className="py-12">
-        <div className="container">
-            <Card className="bg-card/50">
-                <CardHeader>
-                    <CardTitle>The Challenge</CardTitle>
+        <div className="container grid grid-cols-1 lg:grid-cols-2 gap-8">
+            <Card>
+                <CardHeader className='flex-row items-center gap-4'>
+                    <Search className="w-6 h-6 text-primary"/>
+                    <CardTitle>Project Details</CardTitle>
                 </CardHeader>
-                <CardContent>
-                    <p className="text-muted-foreground">{challenge}</p>
+                <CardContent className="space-y-6">
+                    <div>
+                        <h3 className="font-semibold mb-2">Category</h3>
+                        <Badge>{category}</Badge>
+                    </div>
+                    <div>
+                        <h3 className="font-semibold mb-2">Summary</h3>
+                        <p className="text-sm text-muted-foreground">{summary}</p>
+                    </div>
+                    <div>
+                        <h3 className="font-semibold mb-2">Duration</h3>
+                        <p className="text-sm text-muted-foreground">{duration}</p>
+                    </div>
+                     <div>
+                        <h3 className="font-semibold mb-2">Skills Demonstrated</h3>
+                        <div className="flex flex-wrap gap-2">
+                            {skillsDemonstrated.map(skill => <Badge key={skill} variant="outline">{skill}</Badge>)}
+                        </div>
+                    </div>
+                     <div>
+                        <h3 className="font-semibold mb-2">Tools Used</h3>
+                        <div className="flex flex-wrap gap-2">
+                            {toolsUsed.map(tool => <Badge key={tool} variant="outline">{tool}</Badge>)}
+                        </div>
+                    </div>
+                </CardContent>
+            </Card>
+            <Card>
+                <CardHeader className='flex-row items-center gap-4'>
+                    <Lightbulb className="w-6 h-6 text-primary"/>
+                    <CardTitle>Project Challenge</CardTitle>
+                </CardHeader>
+                <CardContent className="space-y-6">
+                     <div>
+                        <h3 className="font-semibold text-primary mb-2">Main Question</h3>
+                        <p className="text-sm text-foreground">{challenge}</p>
+                    </div>
+                    <div>
+                        <h3 className="font-semibold text-primary mb-2">Brief Description</h3>
+                        <p className="text-sm text-muted-foreground">{briefDescription}</p>
+                    </div>
                 </CardContent>
             </Card>
         </div>
       </section>
-
 
       {/* Accordion Details */}
       <section className="py-12">
@@ -167,6 +221,14 @@ export default function ProjectPage({ params }: ProjectPageProps) {
       {/* Full Case Study CTA */}
       <section className="py-20 text-center">
         <div className="container">
+          <div className="mb-8">
+            <Button variant="ghost" asChild>
+              <Link href="/projects">
+                <ArrowLeft className="mr-2 h-4 w-4" />
+                Back to Projects
+              </Link>
+            </Button>
+          </div>
           <h2 className="text-3xl font-bold tracking-tighter mb-4">Explore the Full Case Study</h2>
           <p className="text-muted-foreground mb-8 max-w-2xl mx-auto">For a complete walkthrough of the process, research, and high-fidelity designs, view the full presentation.</p>
           <Button size="lg" asChild>
