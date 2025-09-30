@@ -37,6 +37,25 @@ export type AccordionItemData = {
   content: string;
 };
 
+export type Recommendation = {
+  title: string;
+  type: string;
+  tags: string[];
+  problem: string;
+  solution: string;
+  impact: string;
+  extra: {
+    type: string;
+    value: string;
+  }
+};
+
+export type Metric = {
+  title: string;
+  details: string;
+  value: string;
+};
+
 export type ProjectDetails = {
   logo?: string;
   subtitle: string;
@@ -53,13 +72,10 @@ export type ProjectDetails = {
       description: string;
     }[];
   }[];
-  recommendations: {
-    title:string;
-    description: string;
-  }[];
+  recommendations: Recommendation[];
   metrics: {
-    primary: string[];
-    secondary: string[];
+    primary: Metric[];
+    secondary: Metric[];
   };
   tradeoffs: string[];
   ctaUrl: string;

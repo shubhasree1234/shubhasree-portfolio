@@ -202,15 +202,41 @@ export default function ProjectPage({ params }: ProjectPageProps) {
       {/* Recommendations */}
        <section className="py-16 md:py-24">
         <div className="container">
-          <h2 className="text-3xl font-bold tracking-tighter mb-12 text-center">Strategic Recommendations</h2>
+          <div className='flex items-center gap-3 mb-12'>
+            <Rocket className="w-8 h-8 text-primary"/>
+            <h2 className="text-3xl font-bold tracking-tighter">Strategic Recommendations</h2>
+          </div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {recommendations.map(rec => (
-              <Card key={rec.title}>
+              <Card key={rec.title} className="flex flex-col">
                 <CardHeader>
-                  <CardTitle>{rec.title}</CardTitle>
+                  <p className="text-sm text-muted-foreground">{rec.type}</p>
+                  <div className="flex justify-between items-center">
+                    <CardTitle className="text-xl pt-2">{rec.title}</CardTitle>
+                  </div>
+                   <div className="flex gap-2 pt-2">
+                    {rec.tags.map(tag => (
+                      <Badge key={tag} variant={tag.includes('High') ? 'default' : 'outline'}>{tag}</Badge>
+                    ))}
+                  </div>
                 </CardHeader>
-                <CardContent>
-                  <p className="text-muted-foreground">{rec.description}</p>
+                <CardContent className="flex-grow space-y-4">
+                    <div>
+                        <h4 className='font-semibold text-primary'>Problem Addressed</h4>
+                        <p className='text-sm text-muted-foreground'>{rec.problem}</p>
+                    </div>
+                    <div>
+                        <h4 className='font-semibold text-primary'>Proposed Solution</h4>
+                        <p className='text-sm text-muted-foreground'>{rec.solution}</p>
+                    </div>
+                    <div>
+                        <h4 className='font-semibold text-primary'>Expected Impact</h4>
+                        <p className='text-sm text-muted-foreground'>{rec.impact}</p>
+                    </div>
+                    <div>
+                        <h4 className='font-semibold text-primary'>{rec.extra.type}</h4>
+                        <p className='text-sm text-muted-foreground'>{rec.extra.value}</p>
+                    </div>
                 </CardContent>
               </Card>
             ))}
@@ -218,32 +244,44 @@ export default function ProjectPage({ params }: ProjectPageProps) {
         </div>
       </section>
 
-
       {/* Metrics */}
       <section className="py-16 md:py-24 bg-card/50">
         <div className="container">
-            <h2 className="text-3xl font-bold tracking-tighter mb-12 text-center">Measuring Impact</h2>
+            <div className='flex items-center gap-3 mb-12'>
+              <BarChart3 className="w-8 h-8 text-primary"/>
+              <h2 className="text-3xl font-bold tracking-tighter">Measuring Impact</h2>
+            </div>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
                 <Card>
-                    <CardHeader className="flex-row items-center gap-4">
-                        <Target className="w-8 h-8 text-primary" />
+                    <CardHeader>
                         <CardTitle>Primary Metrics</CardTitle>
                     </CardHeader>
-                    <CardContent>
-                        <ul className="space-y-2 list-disc list-inside text-muted-foreground">
-                            {metrics.primary.map(metric => <li key={metric}>{metric}</li>)}
-                        </ul>
+                    <CardContent className="space-y-4">
+                      {metrics.primary.map(metric => (
+                        <div key={metric.title} className='space-y-2'>
+                          <div className='flex justify-between items-center'>
+                            <h4 className='font-semibold'>{metric.title}</h4>
+                            <Badge variant="secondary">{metric.value}</Badge>
+                          </div>
+                          <p className='text-sm text-muted-foreground'>{metric.details}</p>
+                        </div>
+                      ))}
                     </CardContent>
                 </Card>
                 <Card>
-                    <CardHeader className="flex-row items-center gap-4">
-                        <BarChart className="w-8 h-8 text-primary" />
+                    <CardHeader>
                         <CardTitle>Secondary Metrics</CardTitle>
                     </CardHeader>
-                    <CardContent>
-                        <ul className="space-y-2 list-disc list-inside text-muted-foreground">
-                            {metrics.secondary.map(metric => <li key={metric}>{metric}</li>)}
-                        </ul>
+                    <CardContent className="space-y-4">
+                      {metrics.secondary.map(metric => (
+                        <div key={metric.title} className='space-y-2'>
+                          <div className='flex justify-between items-center'>
+                            <h4 className='font-semibold'>{metric.title}</h4>
+                            <Badge variant="outline">{metric.value}</Badge>
+                          </div>
+                          <p className='text-sm text-muted-foreground'>{metric.details}</p>
+                        </div>
+                      ))}
                     </CardContent>
                 </Card>
             </div>

@@ -92,13 +92,45 @@ export const PROJECTS_DATA: Project[] = [
         },
       ],
       recommendations: [
-        { title: 'Strategy 1: Onboarding Revamp', description: 'Create a guided tour for new users to explain core features and build initial trust.' },
-        { title: 'Strategy 2: Feature Differentiation', description: 'Develop unique features like collaborative search spaces to stand out from competitors.' },
-        { title: 'Strategy 3: Community Building', description: 'Foster a community around the product to encourage user feedback and loyalty.' },
+        { 
+          title: 'Enhanced Personalization Engine', 
+          type: 'High Impact - Quick Win',
+          tags: ['High Impact', 'Medium Effort'],
+          problem: 'Users struggle with irrelevant search results',
+          solution: 'Implement ML-driven personalization based on search history and preferences',
+          impact: '35% increase in user satisfaction, 20% boost in session duration',
+          extra: { type: 'Implementation Complexity', value: 'Medium - requires ML model training and integration' }
+        },
+        { 
+          title: 'Collaborative Search Features', 
+          type: 'Medium Impact - Strategic',
+          tags: ['Medium Impact', 'High Effort'],
+          problem: 'Power users need to share and collaborate on research',
+          solution: 'Add team workspaces, shared collections, and collaborative annotations',
+          impact: '15% increase in premium conversions, improved user retention',
+          extra: { type: 'Implementation Timeline', value: '6-8 months for full implementation' }
+        },
+        { 
+          title: 'AI-Powered Research Assistant', 
+          type: 'Long-term - Transformative',
+          tags: ['High Impact', 'High Effort'],
+          problem: 'Users need deeper research capabilities beyond simple queries',
+          solution: 'Develop comprehensive research assistant with document analysis and synthesis',
+          impact: 'Market differentiation, 50% increase in user engagement',
+          extra: { type: 'Resource Requirements', value: 'Significant ML/AI team expansion required' }
+        },
       ],
       metrics: {
-        primary: ['Daily Active Users (DAU)', 'User Retention Rate', 'Query Success Rate'],
-        secondary: ['Feature Adoption Rate', 'User Satisfaction (CSAT/NPS)', 'Time to First Query'],
+        primary: [
+          { title: 'User Acquisition', details: 'MAU growth rate • user retention', value: '25% monthly growth' },
+          { title: 'Engagement', details: 'Session duration • queries per session • feature adoption', value: '40% increase' },
+          { title: 'Satisfaction', details: 'NPS score • user feedback ratings', value: 'NPS > 50' },
+        ],
+        secondary: [
+            { title: 'Conversion', details: 'Free to paid conversion rate', value: '8% conversion' },
+            { title: 'Efficiency', details: 'Query resolution time • search accuracy', value: '<2s response' },
+            { title: 'Growth', details: 'Referral rate • organic growth metrics', value: '15% referral rate' },
+        ],
       },
       tradeoffs: ['Feature complexity vs. ease of use.', 'Speed of development vs. thoroughness of research.', 'Monetization strategy vs. user experience.', 'Personalization vs. user privacy.'],
       ctaUrl: 'https://pitch.com/v/final-perplexity-case-study-cohort-28-group-1-gyxttk',
