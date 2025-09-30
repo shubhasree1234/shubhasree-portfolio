@@ -5,13 +5,24 @@ import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
-import { ArrowLeft, ArrowUpRight, BarChart, CheckCircle, Lightbulb, Search, Target, Users } from 'lucide-react';
+import { ArrowLeft, ArrowUpRight, BarChart, CheckCircle, Lightbulb, Search, Target, Users, AlertTriangle, Rocket, DraftingCompass, BarChart3 } from 'lucide-react';
 import { CtaSection } from '@/components/cta-section';
+import type { AccordionItemData } from '@/lib/types';
+import { cn } from '@/lib/utils';
 
 type ProjectPageProps = {
   params: {
     slug: string;
   };
+};
+
+const iconMap: Record<AccordionItemData['icon'], React.ElementType> = {
+  Search,
+  Users,
+  AlertTriangle,
+  Rocket,
+  DraftingCompass,
+  BarChart3,
 };
 
 export async function generateStaticParams() {
@@ -129,16 +140,34 @@ export default function ProjectPage({ params }: ProjectPageProps) {
       {/* Accordion Details */}
       <section className="py-12">
         <div className="container max-w-4xl mx-auto">
-          <h2 className="text-3xl font-bold tracking-tighter mb-8 text-center">Project Breakdown</h2>
-          <Accordion type="single" collapsible className="w-full" defaultValue={accordion[0].title}>
-            {accordion.map(item => (
-              <AccordionItem value={item.title} key={item.title}>
-                <AccordionTrigger className="text-lg">{item.title}</AccordionTrigger>
-                <AccordionContent className="text-muted-foreground leading-relaxed">
-                  {item.content}
-                </AccordionContent>
-              </AccordionItem>
-            ))}
+          <div className='flex items-center gap-3 mb-8'>
+            <Rocket className="w-6 h-6 text-primary"/>
+            <h2 className="text-3xl font-bold tracking-tighter">My Approach</h2>
+          </div>
+          <Accordion type="single" collapsible className="w-full space-y-4" defaultValue={accordion[0].title}>
+            {accordion.map(item => {
+                const Icon = iconMap[item.icon];
+                return (
+                    <AccordionItem value={item.title} key={item.title} className="bg-card border-none rounded-lg">
+                        <AccordionTrigger className="p-6 text-left hover:no-underline">
+                          <div className="flex items-center gap-4">
+                            <Icon className="w-6 h-6 text-primary" />
+                            <div>
+                                <h4 className="font-semibold text-lg text-card-foreground">{item.title}</h4>
+                                <p className="text-sm text-muted-foreground font-normal">{item.subtitle}</p>
+                            </div>
+                          </div>
+                        </AccordionTrigger>
+                        <AccordionContent className="px-6 pb-6 pt-0">
+                          <div className="border-l-2 border-primary pl-6 ml-3">
+                            <p className="text-muted-foreground leading-relaxed">
+                                {item.content}
+                            </p>
+                          </div>
+                        </AccordionContent>
+                    </AccordionItem>
+                )
+            })}
           </Accordion>
         </div>
       </section>

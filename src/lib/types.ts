@@ -30,6 +30,13 @@ export type Project = {
   details?: ProjectDetails;
 };
 
+export type AccordionItemData = {
+  title: string;
+  subtitle: string;
+  icon: 'Search' | 'Users' | 'AlertTriangle' | 'Rocket' | 'DraftingCompass' | 'BarChart3';
+  content: string;
+};
+
 export type ProjectDetails = {
   logo?: string;
   subtitle: string;
@@ -38,10 +45,7 @@ export type ProjectDetails = {
   summary: string;
   skillsDemonstrated: string[];
   toolsUsed: string[];
-  accordion: {
-    title: string;
-    content: string;
-  }[];
+  accordion: AccordionItemData[];
   discoveries: {
     title: string;
     items: string[];
