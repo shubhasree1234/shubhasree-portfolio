@@ -269,7 +269,7 @@ export default function ProjectPage() {
                               <CardTitle className="text-green-400">Strengths</CardTitle>
                           </CardHeader>
                           <CardContent>
-                              <ReactMarkdown className="text-muted-foreground whitespace-pre-line">{swot.strengths.join('\n')}</ReactMarkdown>
+                              <ReactMarkdown className="text-muted-foreground whitespace-pre-line">{swot.strengths.join('\\n')}</ReactMarkdown>
                           </CardContent>
                       </Card>
                        <Card className="border-red-500/50">
@@ -277,7 +277,7 @@ export default function ProjectPage() {
                               <CardTitle className="text-red-400">Weaknesses</CardTitle>
                           </CardHeader>
                           <CardContent>
-                             <ReactMarkdown className="text-muted-foreground whitespace-pre-line">{swot.weaknesses.join('\n')}</ReactMarkdown>
+                             <ReactMarkdown className="text-muted-foreground whitespace-pre-line">{swot.weaknesses.join('\\n')}</ReactMarkdown>
                           </CardContent>
                       </Card>
                        <Card className="border-blue-500/50">
@@ -285,7 +285,7 @@ export default function ProjectPage() {
                               <CardTitle className="text-blue-400">Opportunities</CardTitle>
                           </CardHeader>
                           <CardContent>
-                              <ReactMarkdown className="text-muted-foreground whitespace-pre-line">{swot.opportunities.join('\n')}</ReactMarkdown>
+                              <ReactMarkdown className="text-muted-foreground whitespace-pre-line">{swot.opportunities.join('\\n')}</ReactMarkdown>
                           </CardContent>
                       </Card>
                        <Card className="border-yellow-500/50">
@@ -293,7 +293,7 @@ export default function ProjectPage() {
                               <CardTitle className="text-yellow-400">Threats</CardTitle>
                           </CardHeader>
                           <CardContent>
-                              <ReactMarkdown className="text-muted-foreground whitespace-pre-line">{swot.threats.join('\n')}</ReactMarkdown>
+                              <ReactMarkdown className="text-muted-foreground whitespace-pre-line">{swot.threats.join('\\n')}</ReactMarkdown>
                           </CardContent>
                       </Card>
                   </div>
@@ -361,18 +361,18 @@ export default function ProjectPage() {
               <Trophy className="w-8 h-8 text-primary" />
               <h2 className="text-3xl font-bold tracking-tighter">Outcome & Impact</h2>
             </div>
-            <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-start">
+            <div className="space-y-8">
               <Card>
                 <CardHeader>
                   <CardTitle>Strategic Deliverables</CardTitle>
                 </CardHeader>
                 <CardContent>
-                  <ul className="list-disc list-inside space-y-4 text-muted-foreground">
+                  <ul className="list-disc list-inside space-y-2 text-muted-foreground">
                     {outcome.projectedImpact.map((item, index) => (
                       <li key={index}>
                         <ReactMarkdown
                           components={{
-                            p: ({...props}) => <span className="text-sm" {...props} />,
+                            p: ({ ...props }) => <span className="text-sm" {...props} />,
                           }}
                         >
                           {item}
@@ -386,14 +386,14 @@ export default function ProjectPage() {
                 <CardHeader>
                   <CardTitle>Anticipated Business Impact</CardTitle>
                 </CardHeader>
-                <CardContent className="space-y-6">
+                <CardContent className="space-y-4">
                   {outcome.deliverables.map((item, index) => (
-                     <div key={index}>
-                        <h4 className="font-semibold text-primary mb-2">{Object.keys(item)[0]}</h4>
-                        <ul className="list-disc list-inside text-sm text-muted-foreground space-y-2">
-                           {Object.values(item)[0].map((point: string, pIndex: number) => <li key={pIndex}>{point}</li>)}
-                        </ul>
-                     </div>
+                    <div key={index}>
+                      <h4 className="font-semibold text-primary mb-2">{Object.keys(item)[0]}</h4>
+                      <ul className="list-disc list-inside text-sm text-muted-foreground space-y-1">
+                        {Object.values(item)[0].map((point: string, pIndex: number) => <li key={pIndex}>{point}</li>)}
+                      </ul>
+                    </div>
                   ))}
                 </CardContent>
               </Card>
