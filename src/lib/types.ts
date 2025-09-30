@@ -33,7 +33,7 @@ export type Project = {
 export type AccordionItemData = {
   title: string;
   subtitle: string;
-  icon: 'Search' | 'Users' | 'AlertTriangle' | 'Rocket' | 'DraftingCompass' | 'BarChart3' | 'Map' | 'Lightbulb';
+  icon: 'Search' | 'Users' | 'AlertTriangle' | 'Rocket' | 'DraftingCompass' | 'BarChart3' | 'Map' | 'Lightbulb' | 'Target';
   content: string;
 };
 
@@ -191,7 +191,7 @@ export type ProjectDetails = {
   };
   methodologyOverview?: {
     process: string;
-    rigor: string[];
+    rigor?: string[];
     researchMethods?: string[];
     frameworkApplication?: string[];
   };
@@ -223,6 +223,36 @@ export type ProjectDetails = {
   };
   solutionImpactAnalysis?: { title: string; problem: string; solution: string; revenueImpact: string; implementation: string}[];
   wireframes?: { title: string; description: string}[];
+  clientContext?: string;
+  productContext?: string;
+  whenBrandsApproach?: string;
+  projectDeliverables?: string;
+  keyMetricsDefined?: {
+    geographic: { title: string; metrics: { title: string; items: string[] }[] };
+    consumer: { title: string; metrics: { title: string; items: string[] }[] };
+    menu: { title: string; metrics: { title: string; items: string[] }[] };
+    pricing: { title: string; metrics: { title: string; items: string[] }[] };
+    success: { title: string; metrics: { title: string; items: string[] }[] };
+  };
+  dashboardDeliverables?: {
+      title: string;
+      kpis: string[];
+      visuals: string[];
+  }[];
+  analyticalFramework?: {
+      title: string;
+      points: {
+          title: string;
+          items: string[];
+      }[];
+  };
+  toolsAndTech?: {
+      title: string;
+      tools: {
+          name: string;
+          description: string;
+      }[];
+  };
 };
 
 export type Experience = {

@@ -789,6 +789,183 @@ export const PROJECTS_DATA: Project[] = [
     description: 'Market entry analysis using Zomato data with real-time dashboard for data-driven decision making.',
     tags: ['Product Analytics', 'Market Analysis'],
     tools: 'Pitch, MixPanel',
+    details: {
+        subtitle: "Enabling Data-Driven Market Expansion for an International QSR Chain",
+        challenge: "How can we identify the key metrics to support Langy's entry into the Indian market through Zomato's Analytica platform?",
+        briefDescription: "Designed a comprehensive analytics dashboard leveraging Zomato's vast data ecosystem to power strategic market expansion decisions for Langy's, a major international QSR chain. Created a real-time insight framework covering city selection, pricing optimization, menu localization, and customer segmentation for a successful India entry.",
+        summary: "Leveraged Zomato's extensive consumer, order, and location intelligence data to define and deliver a comprehensive set of actionable insights via a real-time dashboard, enabling Langy's to make data-driven decisions for their India market entry — including ideal launch cities, pricing strategy, menu preferences, and customer segmentation. As Product Manager for Zomato Analytica, I created a robust insight framework helping an international QSR chain make informed decisions about market entry, location strategy, pricing, and competition in the Indian food service market.",
+        skillsDemonstrated: ["Funnel Analytics", "Market Research", "Personas", "Problem Solving", "Product Analytics", "Success Metrics", "User Problems"],
+        toolsUsed: ["Pitch", "MixPanel"],
+        clientContext: "Thriving quick-service restaurant chain with:\n- 1000+ stores in Europe\n- 500+ stores in North America\n- Goal: Expand to 5000 stores by 2030\n- Next Target: India market entry\n\nLangy's validated the Indian market potential and partnered with Zomato Analytica for data-driven expansion insights.",
+        productContext: "Strategic B2B analytics division launched to:\n- Provide rich, actionable insights to food chains\n- Build deeper B2B relationships beyond restaurant partnerships\n- Open new revenue streams for Zomato\n- Empower brands with market intelligence for expansion and optimization.",
+        whenBrandsApproach: "- To understand the FoodTech market and emerging trends\n- When expanding into new geographies\n- For India market entry strategies\n- To revamp pricing, menus, or introduce new SKUs.",
+        projectDeliverables: "Real-time dashboards tailored for diverse stakeholders from CEOs to Marketing Heads, enabling data-driven strategic decisions at every organizational level.",
+        accordion: [
+            {
+                title: "Understanding Langy's Expansion Goals",
+                subtitle: "Client context and strategic objectives",
+                icon: "Search",
+                content: "Analyzed Langy's global expansion trajectory and strategic priorities. The company successfully established 1500+ stores across Europe and North America, targeting aggressive growth to 5000 stores by 2030. India was identified as a high-priority expansion market based on market size, demographic trends, and QSR growth potential.\n\nKey questions Langy's needed answered:\n- Which Indian cities offer the highest potential for QSR success?\n- What pricing strategy aligns with local willingness-to-pay?\n- Which menu items resonate with Indian consumers?\n- Who are the target customer segments by demographics and behavior?\n- What's the competitive landscape and positioning opportunity?\n\nThis understanding revealed the need for a comprehensive, data-driven market entry strategy, not just surface-level market research."
+            },
+            {
+                title: "Zomato Analytica Division Strategy",
+                subtitle: "B2B analytics platform and capabilities",
+                icon: "BarChart3",
+                content: "Examined Zomato Analytica's positioning as a strategic analytics division serving food industry brands. Unlike the consumer-facing Zomato app, Analytica focuses on B2B insights enabling restaurant chains, QSRs, and food brands to make informed strategic decisions.\n\nAnalytica's Core Value Proposition:\n- Access to India's largest food ordering and delivery dataset\n- Consumer behavior insights across 500+ cities\n- Order patterns, preferences, and spending analytics\n- Real-time market trends and competitive intelligence\n- Geographic and demographic segmentation capabilities\n\nRevenue Model:\n- Subscription-based dashboard access for different stakeholder levels\n- Custom analytics projects for specific business questions\n- Ongoing consulting and market intelligence services\n- Integration with brands' business intelligence systems.\n\nThis B2B model creates a win-win: brands get unparalleled market insights while Zomato monetizes its data assets beyond transaction fees."
+            },
+            {
+                title: "Defining Objectives & Scope",
+                subtitle: "Project parameters and success criteria",
+                icon: "Target",
+                content: "Defined clear objectives for Langy's India Expansion Dashboard:\n\nPrimary Objectives:\n- Identify top 10 cities for initial launch based on market potential\n- Recommend optimal pricing strategy for different city tiers\n- Determine menu items with the highest demand potential\n- Define target customer personas for marketing and operations\n- Benchmark against competitors in a similar QSR category\n\nScope Boundaries:\n- Focus on Tier 1, 2, and select Tier 3 cities (covering 80% of market potential)\n- Analyze QSR category specifically (burgers, fast food, similar positioning)\n- Provide 18-month forward-looking insights based on trends\n- Create a dashboard accessible to C-suite, Marketing, and Operations teams\n\nSuccess Metrics:\n- Dashboard adoption by Langy's leadership team\n- Confidence in city selection decisions\n- Pricing strategy validation through competitive benchmarking\n- Menu localization recommendations based on demand data."
+            },
+            {
+                title: "Data Sources & User Categorization",
+                subtitle: "Understanding available data and target audiences",
+                icon: "Users",
+                content: "Categorized comprehensive data sources available through the Zomato ecosystem:\n\nCustomer Data:\n- Demographics (age, gender, location, income proxy)\n- Order history and frequency patterns\n- Cuisine preferences and dish-level choices\n- Spending behavior and price sensitivity\n- Peak ordering times and occasions\n- Device usage and app engagement\n\nInteraction Data:\n- Search behavior and discovery patterns\n- Restaurant browsing and consideration sets\n- Menu exploration and item popularity\n- Review and rating patterns\n- Promotional response and discount sensitivity\n- Geographic movement and location patterns\n\nTechnical Data:\n- Order fulfillment metrics and delivery times\n- Restaurant performance and capacity data\n- Seasonal trends and event-driven spikes\n- Competitive restaurant density by location\n- New restaurant opening trends\n\nTarget Audience Segments for Dashboard:\n- CEO/Leadership: High-level market entry decisions and city prioritization\n- Marketing Team: Customer personas, messaging, promotional strategies\n- Operations Team: Store location planning, capacity, supply chain\n- Finance Team: Pricing models, revenue projections, investment allocation\n- Menu Development: Localization opportunities, test items, preferences."
+            },
+            {
+                title: "Funnel Analysis & Metrics Framework",
+                subtitle: "Defining measurement approach",
+                icon: "Rocket",
+                content: "Developed a comprehensive funnel analysis from both Langy's and Zomato perspectives:\n\nLangy's Business Funnel:\nMarket Entry Decision → City Selection → Location Scouting → Store Opening → Customer Acquisition → Order Frequency → Revenue Growth\n\nKey Metrics at Each Stage:\n- Market sizing and TAM analysis\n- Order density and frequency by city\n- Competitive restaurant count and saturation\n- Average order values and basket composition\n- Customer acquisition cost proxies\n- Repeat order rates for similar QSRs\n\nZomato's Lens on Langy's Opportunity:\n- Search volume for burger/fast food categories\n- Current QSR market share distribution\n- Unmet demand signals (searches without orders)\n- Price point gaps in the market\n- Geographic whitespace analysis\n- Customer complaints about existing options\n\nMetric Categories Defined:\nGeographic, Consumer Behavior, Menu Intelligence, Pricing Metrics."
+            }
+        ],
+        discoveries: [
+            {
+                title: "Market Intelligence",
+                points: [
+                    { title: "High-Potential Cities Identified", description: "Tier 1 cities (Delhi NCR, Mumbai, Bangalore, Pune, Hyderabad) show the highest order volumes but also intense competition. Tier 2 cities (Chandigarh, Lucknow, Jaipur, Indore) offer rapid growth with lower competition. Sweet spot: established Tier 2 cities with growing delivery adoption." },
+                    { title: "Order Density Patterns", description: "Metro cities show 3-5x higher order density than Tier 2, but customer acquisition costs are also 2-3x higher. Tier 2 cities are experiencing 40-60% YoY growth in food delivery. Suburban areas in metros are under-served compared to central business districts." },
+                    { title: "Competitive Landscape", description: "McDonald's, KFC, Burger King dominate Tier 1 cities. Local and regional QSR chains are strong in Tier 2 cities. Price point clustering at ₹150-250 for burger meals. Opportunity for premium positioning (₹300-400) or value positioning (₹99-149) exists." }
+                ]
+            },
+            {
+                title: "Consumer Insights",
+                points: [
+                    { title: "Target Persona Characteristics", description: "Primary segment: Urban millennials (25-35 years) ordering 3-4 times monthly. Secondary segment: Young families ordering weekend meals. Tertiary segment: Office workers ordering lunch." },
+                    { title: "Behavioral Patterns", description: "Peak ordering: Lunch (12-2pm) and dinner (7-9pm). Weekend orders 30% higher than weekdays. Premium pricing accepted for convenience and quality. Search keywords: 'burger near me', 'american food', 'fast food delivery'." },
+                    { title: "Food Preferences", description: "Chicken burgers outsell beef 3:1 (dietary preferences). Vegetarian options are critical for market penetration. Spicy variants perform well (local taste adaptation). Combo meals with sides and drinks drive higher order values. French fries, nuggets, and beverages are the most common additions." }
+                ]
+            },
+            {
+                title: "Strategic Opportunities",
+                points: [
+                    { title: "Menu Localization Potential", description: "Introduce India-specific flavors (tandoori, paneer burgers). Offer spice level customization matching local preferences. Create a vegetarian-forward menu (40-50% veg options). Partner with local flavors while maintaining brand identity." },
+                    { title: "Pricing Strategy Recommendations", description: "Tier 1: Position as a premium international QSR (₹250-350 per meal). Tier 2: Value positioning with a quality emphasis (₹150-250). Introduce smaller portion sizes at lower price points. Combo deals are essential for competitiveness." },
+                    { title: "Geographic Expansion Priority", description: "Phase 1: Bangalore, Pune (high growth, lower competition, international population). Phase 2: Delhi NCR, Mumbai (largest markets, accept premium positioning). Phase 3: Hyderabad, Chennai, Tier 2 cities (scaling phase)." }
+                ]
+            }
+        ],
+        keyMetricsDefined: {
+            geographic: {
+                title: "Geographic Intelligence Metrics",
+                metrics: [
+                    { title: "City-Level Analysis", items: ["Total food delivery orders per month", "QSR category market size and growth rate", "Average order value for burger/fast food category", "Competition density (stores per 100k population)", "Delivery infrastructure maturity score", "Target demographic concentration"] },
+                    { title: "Neighborhood Insights", items: ["Order density heatmaps within cities", "Peak hour demand patterns by area", "Income levels and spending capacity", "Office vs residential vs mixed zones", "Existing restaurant saturation levels", "Delivery radius coverage and times"] }
+                ]
+            },
+            consumer: {
+                title: "Consumer Segmentation Metrics",
+                metrics: [
+                    { title: "Demographic Profiles", items: ["Age distribution of QSR orderers", "Gender preferences in menu choices", "Income bracket proxies from order values", "Family vs individual order patterns", "New vs repeat customer ratios", "Cross-category ordering behavior"] },
+                    { title: "Behavioral Segments", items: ["Frequency-based: Daily, weekly, monthly, occasional", "Value-based: Premium, mid-range, value seekers", "Time-based: Lunch crowd, dinner orders, late night", "Occasion-based: Convenience, celebration, comfort food"] }
+                ]
+            },
+            menu: {
+                title: "Menu Intelligence Metrics",
+                metrics: [
+                    { title: "Demand Analysis", items: ["Top 20 ordered items in QSR category", "Rising food trends and viral items", "Seasonal variations in preferences", "Customization and add-on patterns", "Vegetarian vs non-vegetarian split", "Local flavor adoption in international cuisines"] },
+                    { title: "Performance Benchmarks", items: ["Average rating for burger restaurants", "Most common customer complaints", "Repeat order rates by item type", "Item-level profitability proxies", "Cross-sell and upsell patterns"] }
+                ]
+            },
+            pricing: {
+                title: "Pricing Intelligence Metrics",
+                metrics: [
+                    { title: "Competitive Benchmarking", items: ["Price range for burger meals by brand", "Discount frequency and depth", "Delivery fee strategies", "Combo pricing effectiveness", "Premium item acceptance rates"] },
+                    { title: "Willingness-to-Pay Analysis", items: ["Order value distribution curves", "Price elasticity indicators", "Abandonment at checkout by price point", "Comparison of similar items across price ranges", "Promotional effectiveness by discount level"] }
+                ]
+            },
+            success: {
+                title: "Success Metrics for Dashboard",
+                metrics: [
+                    { title: "Adoption Metrics", items: ["Daily active users by stakeholder role", "Time spent in dashboard per session", "Most viewed metrics and reports", "Export and sharing frequency", "Custom report creation"] },
+                    { title: "Business Impact Metrics", items: ["Confidence scores in decision-making", "Number of data-backed decisions", "Alignment between recommendations and actions", "Speed of strategic decision-making", "ROI of Analytica subscription"] }
+                ]
+            }
+        },
+        dashboardDeliverables: [
+            {
+                title: "Executive Summary Dashboard (CEO/Leadership)",
+                kpis: ["India QSR market size and growth trajectory", "Top 10 recommended cities with market potential scores", "Estimated revenue opportunity by city tier", "Competitive positioning recommendation", "3-year expansion roadmap timeline"],
+                visuals: ["India heat map with order density and competition", "City comparison matrix (opportunity vs competition)", "Market sizing waterfall charts", "Growth trend projections", "Executive recommendation summary"]
+            },
+            {
+                title: "Marketing Intelligence Dashboard",
+                kpis: ["Detailed demographic and psychographic profiles", "Order behavior and frequency patterns", "Channel preferences and media consumption", "Price sensitivity and promotional response", "Preferred messaging and brand attributes"],
+                visuals: ["Launch market selection and sequencing", "Target audience size by city", "Media spend recommendations by channel", "Promotional calendar aligned with demand", "Localization requirements by region"]
+            },
+            {
+                title: "Operations Planning Dashboard",
+                kpis: ["Recommended neighborhoods for store opening", "Expected order volumes by location", "Delivery radius and coverage analysis", "Competitor proximity mapping", "Site selection scoring model"],
+                visuals: ["Peak hour demand forecasts", "Staffing requirement estimates", "Inventory turnover expectations", "Kitchen capacity recommendations", "Delivery fleet sizing"]
+            }
+        ],
+        outcomeAndBusinessImpact: {
+            deliverables: [
+                "Provided detailed specifications to BI team for building interactive Tableau dashboard.",
+                "Defined 50+ key metrics across geographic, consumer, menu, and pricing dimensions.",
+                "Created data dictionary with metric definitions, calculations, and refresh frequencies.",
+                "Developed wireframes and user flows for different stakeholder dashboards.",
+                "Specified interactivity requirements (filters, drill-downs, exports).",
+                "Integrated real-time data feeds from Zomato's data warehouse.",
+                "Created mobile-responsive views for on-the-go decision making."
+            ],
+            impact: {
+                langys: {
+                    title: "Business Impact for Langy's",
+                    points: [
+                        { title: "Informed Market Entry", description: "Empowered leadership to choose optimal cities for launch with confidence. Data-backed decisions reducing risk in new market entry. Clear understanding of competitive landscape and positioning. Realistic revenue projections and growth expectations." },
+                        { title: "Operational Efficiency", description: "Fine-tuned product offerings for Indian consumers before launch. Set region-specific pricing strategies optimizing margin and volume. Identified high-potential locations within cities reducing real estate mistakes. Optimized staffing and inventory based on demand forecasts." },
+                        { title: "Strategic Advantage", description: "Access to insights competitors don't have. First-mover advantage in under-served markets. Menu localization creating differentiation. Pricing strategy aligned with willingness-to-pay." }
+                    ]
+                },
+                zomato: {
+                    title: "Impact for Zomato Analytica",
+                    points: [
+                        { title: "Product Validation", description: "Successful case study for B2B analytics platform. Demonstrated value of data monetization beyond transactions. Created replicable framework for similar projects. Established credibility with international brands." },
+                        { title: "Revenue Growth", description: "New revenue stream from analytics subscriptions. Upsell opportunities for custom analysis. Long-term partnership potential with Langy's. Showcase for attracting other QSR and food brands." }
+                    ]
+                }
+            }
+        },
+        methodologyOverview: {
+            process: "Introduction to Langy's Expansion Goals → Understanding Problem Statement from Zomato POV → Understanding Zomato Analytica Division → How Analytica Works → Analyzing User Personas → Defining Objectives & Scopes → Categorizing Data Sources & Target Users → Understanding Different Datapoints (Customer Data, Interaction Data, Technical Data) → Funnel Analysis & Metrics Framework → Langy's Funnel Analysis in Detail → Zomato's Funnel Analysis from Langy's POV → Metrics for Each Audience Segment → Dashboard Design & Specifications",
+            analyticalFramework: {
+                title: "Analytical Framework",
+                points: [
+                    { title: "Data Analysis Approach", items: ["Segmentation analysis across multiple dimensions", "Trend analysis for forward-looking insights", "Competitive benchmarking for positioning", "Geographic clustering for city selection", "Predictive modeling for demand forecasting"] },
+                    { title: "Validation Methods", items: ["Cross-referencing multiple data sources", "Statistical significance testing", "Outlier identification and handling", "Seasonal adjustment and normalization", "Sensitivity analysis on recommendations"] }
+                ]
+            },
+            toolsAndTech: {
+                title: "Tools & Technologies",
+                tools: [
+                    { name: "MixPanel for Analytics", description: "Funnel analysis and user flow visualization, Cohort analysis for behavior patterns, Retention metrics and engagement tracking, Segmentation and filtering capabilities, Custom dashboard creation" },
+                    { name: "Pitch for Presentation", description: "Stakeholder communication materials, Visual storytelling of insights, Interactive presentation for client reviews, Documentation of methodology and findings" }
+                ]
+            }
+        },
+        externalLinks: {
+            title: "View Full Analytics Framework",
+            description: "Access the complete product analytics presentation with detailed metric definitions, dashboard mockups, market insights, and strategic recommendations.",
+            url: "https://pitch.com/v/zomato-analytica-langys-india-expansion-ww74ks",
+            includes: ["Comprehensive metric framework", "Dashboard wireframes and user flows", "Market intelligence insights", "Competitive analysis", "Strategic recommendations"],
+            feedbackEmail: "shubhasree.sarkar3103@gmail.com"
+        },
+        ctaUrl: "https://pitch.com/v/zomato-analytica-langys-india-expansion-ww74ks"
+      }
   },
   {
     slug: 'youtube-improvement-proposal',
