@@ -1,4 +1,4 @@
-import type { NavLink, SocialLink, Stat, Project, Experience, EducationItem, Certification, Skill } from './types';
+import type { NavLink, SocialLink, Stat, Project, Experience, EducationItem, Certification, Skill, ResearchPublication } from './types';
 import { Linkedin, Github, Instagram, LayoutGrid, User, Lightbulb, Briefcase, GraduationCap, Building2, Mail, Bot, BrainCircuit, Database, BarChart, Code, ShieldCheck, FileText } from 'lucide-react';
 
 export const CONTACT_INFO = {
@@ -197,18 +197,20 @@ export const CERTIFICATIONS_DATA: Certification[] = [
         issuer: 'Issued by Texas McCombs School of Business, Great Lakes Executive Learning',
         url: 'https://drive.google.com/file/d/1XVpMYznyzo-LJla4g7NdjDuqM0wI_3gY/view',
         period: 'Jul, 2021 → Aug, 2022',
-        topics: ['Statistics', 'Probability', 'EDA', 'Data Mining', 'ML algorithms- Clustering', 'CART', 'Random Forest', 'ANN', 'Decision Tree', 'Predictive modelling- LDA', 'Linear Regression', 'Logistic Regression', 'Time Series forecasting', 'Data Analytics', 'Data Visualisation', 'Marketing & Retail Analytics', 'Finance & Risk Analytics'],
+        description: 'Topics covered: Statistics| Probability | EDA | Data Mining | ML algorithms- Clustering | CART | Random Forest | ANN | Decision Tree | Predictive modelling- LDA | Linear Regression | Logistic Regression | Time Series forecasting | Data Analytics | Data Visualisation | Marketing & Retail Analytics | Finance & Risk Analytics.',
         programmingLanguages: ['Python', 'SQL', 'R'],
         visualizationTools: ['Power BI', 'Tableau']
     },
 ];
 
-export const RESEARCH_PUBLICATION = {
-    title: 'A Study on Factors Influencing Online Buying Behavior of Youth in Kolkata',
-    journal: 'Springer',
-    citation: 'Sarkar, S., & Basu, M. (2018). In Marketing By Permission (pp. 53-61). Springer, Singapore.',
-    url: 'https://link.springer.com/chapter/10.1007/978-981-10-7703-4_6'
-}
+export const RESEARCH_PUBLICATION: ResearchPublication = {
+    title: 'Study of Machine Learning Techniques to Mitigate Fraudulent Transactions in Credit Cards',
+    journal: 'Advanced Machine Intelligence and Signal Processing • Springer • June 2022',
+    description: 'Research paper focusing on machine learning approaches for credit card fraud detection, published in Springer Advanced Machine Intelligence and Signal Processing series.',
+    citation: 'Sarkar, S. et al. (2022). Study of Machine Learning Techniques to Mitigate Fraudulent Transactions in Credit Cards. Springer.',
+    url: 'https://link.springer.com/chapter/10.1007/978-981-19-0840-8_42',
+    peerReviewed: true,
+};
 
 export const SKILLS_DATA: { category: string; skills: Skill[] }[] = [
   {

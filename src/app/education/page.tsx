@@ -122,21 +122,25 @@ export default function EducationPage() {
                     <h2 className="text-3xl md:text-4xl font-bold tracking-tighter mb-12 text-center">Research Publication</h2>
                     <Card>
                         <CardHeader>
-                            <BookOpen className="w-8 h-8 text-primary mb-4" />
                             <CardTitle>{RESEARCH_PUBLICATION.title}</CardTitle>
-                            <CardDescription>Published in {RESEARCH_PUBLICATION.journal}</CardDescription>
+                            <CardDescription className="text-primary pt-2">{RESEARCH_PUBLICATION.journal}</CardDescription>
                         </CardHeader>
                         <CardContent>
+                           <p className="text-muted-foreground mb-4">{RESEARCH_PUBLICATION.description}</p>
+                           <h3 className="font-semibold mb-2">Citation</h3>
                             <blockquote className="border-l-2 pl-4 italic text-muted-foreground">
                                 {RESEARCH_PUBLICATION.citation}
                             </blockquote>
                         </CardContent>
-                        <CardContent>
-                            <Button variant="link" asChild>
+                        <CardContent className="flex items-center gap-4">
+                            <Button variant="default" asChild>
                                 <a href={RESEARCH_PUBLICATION.url} target="_blank" rel="noopener noreferrer">
-                                    Read Paper <LinkIcon className="ml-2 h-4 w-4" />
+                                    Read Publication <ArrowUpRight className="ml-2 h-4 w-4" />
                                 </a>
                             </Button>
+                             {RESEARCH_PUBLICATION.peerReviewed && (
+                                <Badge variant="outline">Peer Reviewed</Badge>
+                            )}
                         </CardContent>
                     </Card>
                 </div>

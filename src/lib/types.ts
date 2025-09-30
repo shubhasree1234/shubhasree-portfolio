@@ -41,7 +41,7 @@ export type ProjectDetails = {
     items: string[];
   }[];
   recommendations: {
-    title: string;
+    title:string;
     description: string;
   }[];
   metrics: {
@@ -77,6 +77,15 @@ export type Certification = {
   topics?: string[];
   programmingLanguages?: string[];
   visualizationTools?: string[];
+};
+
+export type ResearchPublication = {
+  title: string;
+  journal: string;
+  description: string;
+  citation: string;
+  url: string;
+  peerReviewed: boolean;
 };
 
 export type Skill = {
