@@ -33,7 +33,7 @@ export const PORTFOLIO_NAV: NavLink[] = [
 
 export const HOME_STATS: Stat[] = [
   { value: '$30M+', label: 'Media Addressed' },
-  { value: '5.5+ Yrs', label: 'Experience' },
+  { value: '6+ Yrs', label: 'Experience' },
   { value: 'GenAI', label: 'Hackathon Winner' },
   { value: 'Published', label: 'Research' },
 ];

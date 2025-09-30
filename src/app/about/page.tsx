@@ -9,7 +9,7 @@ import Image from "next/image";
 import Link from "next/link";
 
 const quickStats = [
-  { label: "Experience", value: "5.5+ Years" },
+  { label: "Experience", value: "6+ Years" },
   { label: "Based In", value: "Bengaluru, India" },
   { label: "Focus", value: "Product & Data" },
   { label: "Passion", value: "Generative AI" },
