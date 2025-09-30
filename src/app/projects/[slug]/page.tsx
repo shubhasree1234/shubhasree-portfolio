@@ -63,7 +63,7 @@ export default function ProjectPage({ params }: ProjectPageProps) {
             </Button>
           </div>
           <div className="text-center">
-            <Badge>{category}</Badge>
+            
             <h1 className="text-4xl md:text-5xl font-bold tracking-tighter mt-4">{title}</h1>
             <p className="mt-2 text-sm text-muted-foreground">{duration}</p>
           </div>
