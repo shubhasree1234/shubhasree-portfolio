@@ -459,6 +459,326 @@ export const PROJECTS_DATA: Project[] = [
     description: 'AARRR framework implementation for revenue optimization and user engagement improvement.',
     tags: ['Growth Strategy', 'AARRR Framework'],
     tools: 'Pitch, Google Forms, Figma',
+    details: {
+      subtitle: 'Revenue Optimization & User Engagement Improvement',
+      challenge: 'How can we develop a comprehensive growth strategy for Naukri.com that enhances revenue across all user segments while improving the overall user experience?',
+      briefDescription: 'Product Growth Sprint focused on scaling revenue for India\'s leading job portal. Analyzed both B2B (recruiters) and B2C (job seekers) user segments to identify growth opportunities across the entire AARRR funnel. Created actionable strategy combining product-led growth levers, deep user segmentation, and real-time analytics for a revenue-first, user-friendly roadmap.',
+      summary: 'Created comprehensive growth strategy to boost Naukri.com\'s revenue using the AARRR framework. Analyzed the complete product journey from acquisition to monetization, identifying tactical improvements at each stage to increase total revenue both directly and indirectly.',
+      skillsDemonstrated: ['AARRR framework', 'Customer Journey Map', 'Jobs To Be Done', 'Market Research', 'Personas', 'Problem Prioritisation Matrix', 'Problem Solving', 'Product Growth', 'Research Methodology', 'Solution Matrix', 'User Insights', 'User Interviews', 'User Problems', 'User Research', 'Wireframing'],
+      toolsUsed: ['Pitch', 'Google Forms', 'Figma'],
+      context: "Naukri.com serves two distinct user segments with different needs and monetization opportunities:\n- Recruiters (Startups, SMEs, Enterprises) seeking quality candidates\n- Job Seekers (Freshers, Experienced, Freelancers) looking for opportunities\n\nChallenge was optimizing growth across both segments while maintaining platform quality and user satisfaction.",
+      keyGrowthGoals: [
+        'Increase conversion to paid plans for recruiters',
+        'Boost job listings and resume database monetization',
+        'Improve user lifetime value through retention loops',
+        'Create sustainable revenue streams from both segments'
+      ],
+      accordion: [
+        {
+          title: "Understanding Naukri & Market Position",
+          subtitle: "Platform analysis and competitive landscape",
+          icon: 'Search',
+          content: "Conducted comprehensive analysis of Naukri.com's market position as India's leading job portal. Examined demographics of both recruiter and job seeker segments. Analyzed competitive landscape including LinkedIn, Indeed, Monster, and emerging players.\n\nIdentified Naukri's key strengths: extensive resume database, strong brand recognition in India, established recruiter relationships. Recognized challenges: increasing competition, evolving user expectations, need for better conversion optimization.\n\nUnderstanding revealed dual-sided marketplace dynamics requiring balanced growth strategy serving both supply (job seekers) and demand (recruiters) sides effectively."
+        },
+        {
+          title: "User Segmentation Analysis",
+          subtitle: "Deep dive into B2B and B2C personas",
+          icon: 'Users',
+          content: "Segmented users into detailed personas across both sides of marketplace:\n\nB2B Segment - Recruiters:\n- Startup Recruiters: Small teams, budget-conscious, need quick hiring\n- SME Recruiters: Growing companies, moderate budgets, volume hiring\n- Enterprise Recruiters: Large organizations, complex needs, employer branding focus\n\nB2C Segment - Job Seekers:\n- Freshers: Recent graduates, entry-level positions, high volume applications\n- Experienced Professionals: 3-10 years experience, selective applications, quality focus\n- Freelancers/Consultants: Project-based work, portfolio showcase needs\n\nFor each persona, mapped specific pain points, workflows, device preferences, and monetization potential."
+        },
+        {
+          title: "Jobs To Be Done & Journey Mapping",
+          subtitle: "Understanding core user needs and journey friction",
+          icon: 'Map',
+          content: "Identified core JTBD for each segment:\n\nRecruiters' JTBD:\n\"When I need to hire quality candidates quickly, I want to access relevant resumes and post visible job listings, so I can fill positions efficiently without wasting time or budget.\"\n\nJob Seekers' JTBD:\n\"When I'm looking for career opportunities, I want to discover relevant jobs and showcase my profile effectively, so I can land interviews and advance my career.\"\n\nMapped complete user journey for both segments identifying friction points:\n- Acquisition: Discovery and first visit challenges\n- Activation: Onboarding and first value perception\n- Retention: Reasons users return or abandon platform\n- Referral: What drives word-of-mouth and sharing\n- Revenue: Payment friction and perceived value gaps"
+        },
+        {
+            title: "Current AARRR Analysis & Challenges",
+            subtitle: "Identifying gaps in existing growth funnel",
+            icon: 'AlertTriangle',
+            content: "Analyzed current AARRR framework performance revealing several challenges:\n\nAcquisition Challenges:\n- High organic traffic but low conversion to registration\n- Paid acquisition costs increasing with competition\n- Limited partnerships for co-marketing opportunities\n\nActivation Challenges:\n- Complex onboarding for recruiters causing drop-offs\n- Job seekers not completing profiles reducing match quality\n- Unclear value proposition in first experience\n\nRetention Challenges:\n- Low return visit rate after initial job application\n- Recruiters posting once then abandoning platform\n- No compelling reason to return daily or weekly\n\nReferral Challenges:\n- Minimal viral mechanisms built into product\n- No incentives for users to share or refer others\n- Limited social proof and community features\n\nRevenue Challenges:\n- Flat pricing limiting addressable market\n- Under-monetization of job seeker segment\n- Missed cross-sell and upsell opportunities"
+        },
+        {
+          title: "Proposed AARRR Framework & Solutions",
+          subtitle: "Comprehensive growth strategy across funnel",
+          icon: 'Rocket',
+          content: "Developed enhanced AARRR framework with specific tactics for each stage, detailed in subsequent sections. Prioritized solutions using problem prioritization matrix based on impact vs effort analysis.\n\nCreated wireframes for key improvements including redesigned onboarding, notification systems, referral mechanisms, and new revenue features. Estimated revenue impact and implementation timeline for each initiative."
+        }
+      ],
+      discoveries: [
+        {
+          title: "User Insights",
+          points: [
+            { title: "Recruiter Behaviors", description: "Most recruiters judge platform quality by first 10 resumes viewed. They abandon if candidates don't match requirements. Pricing decisions based on cost-per-hire calculations, not absolute price. Urgent hiring needs create willingness to pay premium for visibility." },
+            { title: "Job Seeker Behaviors", description: "Active job seekers visit multiple times daily during search phase. Once employed, engagement drops dramatically until next job search. Profile completion strongly correlates with interview success. Users trust platform more when seeing recruiter views and interest signals." },
+            { title: "Pain Point Patterns", description: "Both segments frustrated by poor matching quality. Recruiters overwhelmed by unqualified applications. Job seekers annoyed by irrelevant job recommendations. Privacy concerns around profile visibility. Trust issues around job posting legitimacy." }
+          ]
+        },
+        {
+          title: "Competitive Insights",
+          points: [
+            { title: "LinkedIn Strengths", description: "Professional network effects creating engagement beyond job search. Strong employer branding capabilities. Premium features well-monetized. Weakness: expensive for SMEs, focused on experienced professionals." },
+            { title: "Indeed/Monster Approach", description: "Aggregation model with broad coverage. Strong SEO and traffic. Weakness: quality and relevance issues, commoditized platform." },
+            { title: "Naukri's Unique Position", description: "Deep India market penetration and brand trust. Extensive resume database built over decades. Strong relationships with Indian enterprises. Weakness: traditional UI/UX, limited social features, under-monetized job seeker segment." }
+          ]
+        },
+        {
+          title: "Growth Opportunities",
+          points: [
+            { title: "Product-Led Growth Potential", description: "Freemium model for SME recruiters reducing friction. Self-serve onboarding eliminating sales dependency. Viral features driving organic acquisition. Data network effects improving match quality." },
+            { title: "Revenue Expansion", description: "Job seeker segment largely un-monetized presenting huge opportunity. Resume services and career coaching natural adjacencies. Skill assessments and certifications adding value. Enterprise pricing not capturing full value provided." },
+            { title: "Market Expansion", description: "Remote work enabling pan-India job market growth. Gig economy creating freelancer segment opportunity. Tier 2/3 cities under-penetrated with growing demand. International hiring for Indian talent emerging trend." }
+          ]
+        }
+      ],
+      aarrrFramework: {
+        acquisition: {
+          title: "Acquisition - Bring the Right Users In",
+          tactics: [
+            { title: "SEO Optimization", description: "Rank high on job-specific long-tail keywords. Optimize job listings for search engine visibility. Create content hub for career advice and industry insights. Target \"jobs in [city]\" and \"[role] jobs\" search terms." },
+            { title: "Strategic Partnerships", description: "Partner with educational platforms for fresher recruitment. Collaborate with certification providers for co-marketing. Integrate with university career services. Work with industry associations for specialized hiring." },
+            { title: "Paid Acquisition", description: "Targeted LinkedIn ads for recruiter acquisition. Google ads for job seeker acquisition by role and location. Retargeting campaigns for abandoned registrations. Influencer partnerships with career coaches." }
+          ],
+          expectedImpact: "- 25% increase in organic traffic through SEO\n- 15% reduction in paid acquisition costs through partnerships\n- 30% improvement in acquisition conversion rate"
+        },
+        activation: {
+          title: "Activation - Deliver \"Aha!\" Moments",
+          recruiterTactics: [
+            { title: "Recruiter Activation", description: "Redesigned onboarding to post first job in under 3 minutes. Guided walkthrough showing resume database quality. Immediate access to relevant candidate profiles. Quick success: show interested candidates within 24 hours." }
+          ],
+          jobSeekerTactics: [
+            { title: "Job Seeker Activation", description: "Progressive profile completion with milestone rewards. Guided walkthrough highlighting key features. Personalized job recommendations from first login. One-click application for relevant opportunities." }
+          ],
+          personalization: {
+            title: "Personalization Engine",
+            description: "Behavioral data tracking for relevant job matching. Skill-based algorithms for better candidate-job fit. Industry and experience level considerations. Location and salary preference matching."
+          },
+          expectedImpact: "- 15% increase in activation rate (completing key first action)\n- 40% improvement in profile completion rates\n- 25% increase in first-week engagement"
+        },
+        retention: {
+          title: "Retention - Keep Them Coming Back",
+          jobSeekerTactics: [
+            { title: "Job Seeker Retention", description: "Smart job alerts based on profile and behavior. Notification nudges for relevant new postings. Weekly digest of matched opportunities. Profile view notifications showing recruiter interest." }
+          ],
+          recruiterTactics: [
+            { title: "Recruiter Retention", description: "Weekly insights dashboard (views, click-through rate, applicant quality). Competitive intelligence on similar job postings. Recommendations for improving job visibility. Alerts when qualified candidates join platform." }
+          ],
+          gamification: {
+            title: "Gamification Elements",
+            description: "Profile completion badges for job seekers. Activity streaks rewarding consistent engagement. Employer brand score for recruiters. Achievement system for both segments."
+          },
+          expectedImpact: "- 20% increase in weekly active users\n- 35% improvement in 30-day retention rate\n- 50% increase in push notification engagement"
+        },
+        referral: {
+          title: "Referral - Turn Users into Advocates",
+          jobSeekerProgram: {
+            title: "Job Seeker Referral Program",
+            description: "Credits for premium features when referring friends. One-click resume sharing with network. Social proof showing friends' success stories. Community features for peer recommendations."
+          },
+          recruiterProgram: {
+            title: "Recruiter Referral Program",
+            description: "\"Refer & Hire\" campaigns with visibility boost credits. Incentives for referring other hiring managers. Co-branded job postings for sharing. Testimonials and case studies program."
+          },
+          viralMechanisms: {
+            title: "Viral Mechanisms",
+            description: "Easy sharing of interesting job listings. Public profiles for personal branding. Success stories and placement announcements. Company review and rating system."
+          },
+          expectedImpact: "- 10% of new users from referrals (from current 3%)\n- 25% increase in job listing shares\n- Viral coefficient improvement from 0.15 to 0.35"
+        },
+        revenue: {
+          title: "Revenue - Monetize the Value",
+          recruiterMonetization: {
+            title: "Recruiter Monetization",
+            newTiers: [
+              { title: "Basic", description: "Free job posting with limited visibility" },
+              { title: "Standard", description: "₹15,000/month - enhanced visibility and 50 resume views" },
+              { title: "Professional", description: "₹35,000/month - priority listing and 150 resume views" },
+              { title: "Enterprise", description: "Custom pricing - dedicated support and unlimited access" }
+            ],
+            valueFeatures: [
+                "Premium job listings with highlighted placement",
+                "Featured employer branding on candidate pages",
+                "Access to resume database search",
+                "Advanced analytics and reporting",
+                "Applicant tracking system integration"
+            ]
+          },
+          jobSeekerMonetization: {
+            title: "Job Seeker Monetization",
+            freemium: [
+              { title: "Free", description: "Basic profile and job applications" },
+              { title: "Premium (₹999/month)", description: "Profile boost, priority applications, recruiter insights" },
+              { title: "Premium Plus (₹1,999/month)", description: "Resume services, career coaching, skill assessments" }
+            ],
+            additionalStreams: [
+              "Resume writing and optimization services (₹2,500-5,000)",
+              "Career coaching and interview preparation (₹5,000-10,000 per session)",
+              "Skill assessment and certification programs (₹1,000-3,000)",
+              "Online workshops and webinars (₹500-2,000)"
+            ]
+          },
+          crossSelling: {
+            title: "Cross-Selling Opportunities",
+            description: "Offer ad slots to education companies. Visibility boosts for urgent hiring. Background verification services. Skill training partnerships with revenue share."
+          },
+          expectedImpact: "- 20% revenue uplift through upselling and resume services\n- 30% of free users converting to some paid feature\n- 50% increase in average revenue per recruiter"
+        }
+      },
+      growthStrategySnapshot: {
+        userSegmentation: {
+          recruiters: [
+            "Startups: Price-sensitive, need quick results, volume < 10 hires/year",
+            "SMEs: Moderate budgets, 10-50 hires/year, growing employer brand needs",
+            "Enterprises: Large budgets, 100+ hires/year, complex requirements, long-term partnerships"
+          ],
+          jobSeekers: [
+            "Freshers: High volume, entry-level, education-based matching",
+            "Experienced: Quality-focused, 3-15 years, skills and projects matter",
+            "Freelancers: Project-based, portfolio showcase, flexible arrangements"
+          ]
+        },
+        keyGoals: {
+          conversion: "Increase free-to-paid conversion for recruiters from current 12% to 20%. Improve job seeker profile completion from 35% to 65%. Drive premium feature adoption through value demonstration.",
+          listing: "Boost monthly job postings by 40% through easier posting and better value. Increase resume database by 25% through better activation. Improve match quality driving more applications per listing.",
+          ltv: "Improve 12-month retention from 45% to 60% through retention loops. Increase frequency of recruiter returns through insights and alerts. Drive repeat purchases through subscription models."
+        },
+        businessImpact: {
+          revenue: "+20% from upselling and cross-selling resume services\n+15% from improved activation converting free users\n+10% from referral program reducing acquisition costs\n+25% from new job seeker monetization streams\nTotal estimated revenue uplift: 40-50% within 12 months",
+          userMetrics: "+15% in activation rates through improved onboarding\n+20% in retention through engagement loops\n+10% in referrals through incentive programs\n+30% in paid conversion through value-based pricing"
+        },
+        strategicPillars: [
+          { title: "Product-Led Growth", description: "Self-serve models reducing sales dependency. Freemium tiers expanding addressable market. Viral mechanisms driving organic acquisition. Data network effects improving over time." },
+          { title: "User Segmentation", description: "Tailored experiences for each persona. Pricing aligned with segment willingness-to-pay. Features prioritized by segment value. Marketing targeted by segment channels." },
+          { title: "Real-Time Analytics", description: "Performance dashboards for decision-making. A/B testing culture for optimization. Cohort analysis tracking retention. Funnel metrics identifying drop-off points." }
+        ]
+      },
+      problemPrioritizationMatrix: {
+        quickWins: [
+          { title: "Improved Onboarding Flow", description: "Current drop-off at 60% during registration. Redesigned flow can improve activation by 15% with 2-week dev effort. Immediate revenue impact through better conversion." },
+          { title: "Job Alert Optimization", description: "Current alerts have 5% open rate. Personalized, timely alerts can improve to 25% open rate. Low technical complexity, high retention impact." },
+          { title: "Profile Completion Nudges", description: "Only 35% complete profiles reducing match quality. Gamified completion can improve to 65%. Simple feature, significant platform quality improvement." }
+        ],
+        strategicBets: [
+          { title: "AI-Powered Matching Engine", description: "Current keyword matching misses context. ML-based matching improves quality significantly. Requires 3-month development but transforms core value proposition." },
+          { title: "Resume Services Platform", description: "New revenue stream targeting 50M job seekers. Requires operations setup, partner management. Potential ₹500Cr revenue opportunity annually." },
+          { title: "Integrated ATS for Recruiters", description: "Reduce need for external tools creating stickiness. Significant development effort but strong moat. Enterprise pricing uplift of 50-100%." }
+        ],
+        fillIns: [
+            "UI refresh and mobile optimization",
+            "Basic profile customization options",
+            "Email template improvements",
+            "Minor feature enhancements"
+        ],
+        avoid: [
+            "Complex social networking features",
+            "Video interviewing platform",
+            "Full HRMS suite expansion",
+            "Geographic expansion without product-market fit"
+        ]
+      },
+      solutionImpactAnalysis: [
+        {
+          title: "Tiered Pricing for Recruiters",
+          problem: "Flat pricing excludes SMEs and startups due to high cost.",
+          solution: "Three-tier model (₹15K/35K/Custom) with feature differentiation.",
+          revenueImpact: "SME segment (currently 20% of market): +₹150Cr annually\nStartup segment (currently 10% of market): +₹50Cr annually\nEnterprise upsells: +₹100Cr annually\nTotal: +₹300Cr revenue opportunity",
+          implementation: "4 weeks (pricing updates, payment gateway, migration)"
+        },
+        {
+          title: "Job Seeker Premium Subscriptions",
+          problem: "Job seeker segment completely un-monetized except resume services.",
+          solution: "Freemium model with premium tiers at ₹999 and ₹1,999/month.",
+          revenueImpact: "Target 2% of 50M active users converting to premium\n1M paid users × ₹999 average = ₹1,000Cr annually\nResume services additional ₹200Cr annually\nTotal: +₹1,200Cr revenue opportunity",
+          implementation: "8 weeks (feature development, payment flow, support setup)"
+        },
+        {
+          title: "Retention & Engagement Loops",
+          problem: "Low return visit rate after initial activity.",
+          solution: "Smart alerts, insights dashboards, gamification, weekly digests.",
+          revenueImpact: "20% improvement in retention = 15% increase in lifetime value\nHigher engagement = better matches = more conversions\nEstimated +₹400Cr through improved retention economics",
+          implementation: "6 weeks (notification system, analytics dashboard, gamification)"
+        },
+        {
+          title: "Referral Programs",
+          problem: "Minimal organic growth, high paid acquisition costs.",
+          solution: "Incentivized referral programs for both segments with credits/rewards.",
+          revenueImpact: "10% of new users from referrals vs current 3%\nCAC reduction of 30% = ₹100Cr annual savings\nNetwork effects improving match quality and stickiness",
+          implementation: "4 weeks (referral system, credit mechanism, tracking)"
+        }
+      ],
+      wireframes: [
+        { title: "Redesigned Recruiter Onboarding", description: "Simplified 3-step flow: Company details → Job posting → Resume preview. Progressive disclosure avoiding overwhelming new users. Immediate value demonstration with sample candidate profiles. Expected improvement: 40% reduction in drop-offs." },
+        { title: "Job Seeker Profile Completion", description: "Milestone-based completion with rewards at 25%, 50%, 75%, 100%. Visual progress indicator creating completion motivation. Contextual tips showing how completion improves job matches. Expected improvement: Profile completion from 35% to 65%." },
+        { title: "Smart Notification System", description: "Personalized job alerts with \"Why this matches\" explanations. Digest format reducing notification fatigue. Action-oriented CTAs for immediate response. Expected improvement: Open rates from 5% to 25%." },
+        { title: "Premium Feature Showcase", description: "Clear value proposition for paid tiers. Success stories from premium users. Free trial with one-click upgrade path. Expected improvement: 30% increase in conversion." }
+      ],
+      methodologyOverview: {
+        process: "About Naukri → Understanding Demographics → Competitive Analysis → User Segment Analysis (B2B & B2C) → Analyzing User Personas → User Journey Mapping → Jobs To Be Done Framework → Current AARRR Analysis & Challenges → Proposed AARRR Framework → Problem Prioritization Matrix → Solutions & Impact Analysis → Revenue Impact Projections → Wireframe Development",
+        researchMethods: [
+          "Competitive benchmarking against LinkedIn, Indeed, Monster",
+          "User interviews with 20 recruiters and 30 job seekers",
+          "Survey analysis from 500+ respondents via Google Forms",
+          "Behavioral data analysis from platform analytics",
+          "Market sizing and revenue opportunity assessment"
+        ],
+        frameworkApplication: [
+            "AARRR funnel for growth strategy structure",
+            "Jobs To Be Done for understanding user motivations",
+            "Problem prioritization matrix for solution selection",
+            "Impact vs Effort analysis for roadmap prioritization"
+        ]
+      },
+      outcome: {
+        recommendations: [
+          {
+            phase: "Phase 1 (0-3 months)",
+            tasks: [
+              "Implement tiered pricing for recruiters",
+              "Launch improved onboarding flows",
+              "Deploy smart notification system",
+              "Start basic referral program"
+            ]
+          },
+          {
+            phase: "Phase 2 (3-6 months)",
+            tasks: [
+              "Introduce job seeker premium subscriptions",
+              "Build retention loops and gamification",
+              "Develop insights dashboards",
+              "Enhance matching algorithm"
+            ]
+          },
+          {
+            phase: "Phase 3 (6-12 months)",
+            tasks: [
+              "Launch resume services platform",
+              "Expand to adjacent revenue streams",
+              "Build integrated ATS features",
+              "Scale referral and viral mechanisms"
+            ]
+          }
+        ],
+        expectedImpact: {
+          title: "Expected Cumulative Impact",
+          projections: "Year 1 Projections:\n- Revenue growth: +40-50% (₹2,000Cr+ incremental)\n- User growth: +35% active users\n- Retention improvement: +25%\n- Paid conversion: +60%\n- CAC reduction: -30%",
+          longTermValue: "Stronger two-sided marketplace with better liquidity\nMultiple revenue streams reducing dependency\nProduct-led growth reducing sales costs\nData network effects creating moat\nPlatform stickiness through integrated workflows"
+        }
+      },
+      externalLinks: {
+        title: "View Full Strategy & Prototype",
+        description: "Access the complete growth strategy presentation with detailed analysis, AARRR breakdown, wireframes, and financial projections.",
+        url: 'https://pitch.com/v/naukri-product-growth-assignment-jbkmju/c672848a-53d6-40db-b81d-85615e03eeff',
+        includes: [
+          "Interactive wireframe prototypes",
+          "Video walkthrough of proposed changes",
+          "Detailed user journey maps",
+          "Revenue model calculations",
+          "Implementation roadmap"
+        ],
+        feedbackEmail: 'shubhasree.sarkar3103@gmail.com'
+      },
+      ctaUrl: 'https://pitch.com/v/naukri-product-growth-assignment-jbkmju/c672848a-53d6-40db-b81d-85615e03eeff',
+    }
   },
   {
     slug: 'langys-analytics-dashboard',

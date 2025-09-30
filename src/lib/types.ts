@@ -121,9 +121,15 @@ export type ProjectDetails = {
     keyMetrics: string[];
   };
   outcome?: {
-    achievement: string;
+    achievement?: string;
     deliverables: string[];
     projectedImpact: string[];
+    recommendations?: { phase: string; tasks: string[] }[];
+    expectedImpact?: {
+      title: string;
+      projections: string;
+      longTermValue: string;
+    };
   };
   methodology?: string;
   externalLinks?: {
@@ -131,6 +137,7 @@ export type ProjectDetails = {
     description: string;
     url: string;
     feedbackEmail?: string;
+    includes?: string[];
   };
   researchContext?: string;
   coreJTBD?: string;
@@ -185,7 +192,37 @@ export type ProjectDetails = {
   methodologyOverview?: {
     process: string;
     rigor: string[];
+    researchMethods?: string[];
+    frameworkApplication?: string[];
   };
+  keyGrowthGoals?: string[];
+  aarrrFramework?: {
+    acquisition: { title: string; tactics: { title: string; description: string}[]; expectedImpact: string};
+    activation: { title: string; recruiterTactics: { title: string; description: string}[]; jobSeekerTactics: { title: string; description: string}[]; personalization: { title: string; description: string}; expectedImpact: string};
+    retention: { title: string; jobSeekerTactics: { title: string; description: string}[]; recruiterTactics: { title: string; description: string}[]; gamification: { title: string; description: string}; expectedImpact: string};
+    referral: { title: string; jobSeekerProgram: { title: string; description: string}; recruiterProgram: { title: string; description: string}; viralMechanisms: { title: string; description: string}; expectedImpact: string};
+    revenue: { 
+      title: string;
+      recruiterMonetization: { title: string; newTiers: { title: string; description: string}[]; valueFeatures: string[]};
+      jobSeekerMonetization: { title: string; freemium: { title: string; description: string}[]; additionalStreams: string[]};
+      crossSelling: { title: string; description: string};
+      expectedImpact: string
+    };
+  };
+  growthStrategySnapshot?: {
+    userSegmentation: { recruiters: string[]; jobSeekers: string[]};
+    keyGoals: { conversion: string; listing: string; ltv: string };
+    businessImpact: { revenue: string; userMetrics: string };
+    strategicPillars: { title: string; description: string}[];
+  };
+  problemPrioritizationMatrix?: {
+    quickWins: { title: string; description: string}[];
+    strategicBets: { title: string; description: string}[];
+    fillIns: string[];
+    avoid: string[];
+  };
+  solutionImpactAnalysis?: { title: string; problem: string; solution: string; revenueImpact: string; implementation: string}[];
+  wireframes?: { title: string; description: string}[];
 };
 
 export type Experience = {
