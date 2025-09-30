@@ -94,8 +94,8 @@ export default function ExperiencePage() {
             <section className="py-16 md:py-24">
                 <div className="container">
                     <h2 className="text-3xl md:text-4xl font-bold tracking-tighter mb-12 text-center">Current Focus & Interests</h2>
-                    <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
-                        <div className="space-y-4">
+                    <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                        <div className="lg:col-span-2 space-y-4">
                             <p className="text-muted-foreground leading-relaxed">I am committed to lifelong learning and staying at the forefront of technology and product innovation. My current efforts are concentrated on bridging the gap between advanced AI capabilities and user-friendly product experiences.</p>
                             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                                 <Card>
@@ -130,12 +130,14 @@ export default function ExperiencePage() {
                                 <Button variant="outline" asChild><Link href="/contact">Let's Connect</Link></Button>
                             </div>
                         </div>
-                        <div>
-                            <div className="p-8 bg-primary/10 rounded-lg text-center">
-                                <CheckCircle className="w-16 h-16 text-primary mx-auto mb-4"/>
-                                <h3 className="text-2xl font-bold mb-2">Open to Collaboration</h3>
-                                <p className="text-muted-foreground">Actively seeking new challenges and opportunities where I can apply my skills in data science and product management to create meaningful impact.</p>
-                            </div>
+                        <div className="h-full">
+                            <Card className="bg-primary/10 text-center h-full flex flex-col justify-center">
+                                <CardContent className="pt-6">
+                                    <CheckCircle className="w-16 h-16 text-primary mx-auto mb-4"/>
+                                    <h3 className="text-2xl font-bold mb-2">Open to Collaboration</h3>
+                                    <p className="text-muted-foreground">Actively seeking new challenges and opportunities where I can apply my skills in data science and product management to create meaningful impact.</p>
+                                </CardContent>
+                            </Card>
                         </div>
                     </div>
                 </div>
