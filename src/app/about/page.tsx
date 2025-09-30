@@ -3,8 +3,7 @@ import { PageHeaderSection } from "@/components/page-header-section";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
-import { HOME_STATS } from "@/lib/constants";
-import { ArrowRight, Award, Briefcase } from "lucide-react";
+import { ArrowRight, Award, Backpack, Briefcase, Heart, TrendingUp, Users } from "lucide-react";
 import Link from "next/link";
 
 const industries = [
@@ -17,7 +16,16 @@ const industries = [
 const approaches = [
     { title: "Design Thinking", description: "User-centric approach to problem-solving and product development" },
     { title: "First Principles", description: "Breaking down complex problems to fundamental truths" },
+    { title: "Data-Driven Decisions", description: "Leveraging analytics and insights to guide strategy" },
+    { title: "Scalable Processes", description: "Building systems that grow with business needs" },
 ];
+
+const interests = [
+    { title: "Brand Analysis", description: "Success/failure analysis of brands and market dynamics", icon: TrendingUp },
+    { title: "Market Movements", description: "Macroeconomics and market trend analysis", icon: Users },
+    { title: "Sports & Music", description: "Cricket, badminton, and guitar playing", icon: Heart },
+    { title: "Adventure", description: "Travel and adventure sports enthusiast", icon: Backpack },
+]
 
 export default function AboutPage() {
   return (
@@ -106,6 +114,29 @@ export default function AboutPage() {
                 </Button>
               </CardContent>
             </Card>
+          </div>
+        </div>
+      </section>
+
+      {/* Outside Work Section */}
+      <section className="py-16 md:py-24 bg-background">
+        <div className="container">
+          <div className="flex justify-center items-center gap-3 mb-12">
+            <Heart className="w-8 h-8 text-primary" />
+            <h2 className="text-3xl md:text-4xl font-bold tracking-tighter text-center">Outside Work</h2>
+          </div>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+            {interests.map((interest) => (
+              <Card key={interest.title} className="text-center">
+                <CardContent className="pt-6">
+                  <div className="mb-4 bg-primary/10 border border-primary/20 rounded-full w-16 h-16 flex items-center justify-center mx-auto">
+                    <interest.icon className="w-8 h-8 text-primary" />
+                  </div>
+                  <h3 className="text-lg font-semibold">{interest.title}</h3>
+                  <p className="text-sm text-muted-foreground mt-2">{interest.description}</p>
+                </CardContent>
+              </Card>
+            ))}
           </div>
         </div>
       </section>
