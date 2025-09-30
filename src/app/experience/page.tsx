@@ -30,12 +30,12 @@ export default function ExperiencePage() {
                                 <div className="absolute top-0 left-1/2 -translate-x-1/2 -mt-1 h-3 w-3 rounded-full bg-primary"></div>
                                 <Card className="md:w-[calc(50%-2rem)]" style={{ marginLeft: index % 2 === 0 ? 'auto' : '0', marginRight: index % 2 === 1 ? 'auto' : '0' }}>
                                     <CardHeader>
-                                        <div className="flex justify-between items-start">
+                                        <div className="flex justify-between items-start gap-4">
                                             <div>
                                                 <CardTitle>{exp.role}</CardTitle>
                                                 <p className="text-sm text-primary font-medium">{exp.company}</p>
                                             </div>
-                                            <Badge variant="outline">{exp.period}</Badge>
+                                            <Badge variant="outline" className="whitespace-nowrap">{exp.period}</Badge>
                                         </div>
                                     </CardHeader>
                                     <CardContent>
