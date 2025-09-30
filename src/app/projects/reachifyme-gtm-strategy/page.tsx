@@ -182,7 +182,7 @@ export default function ProjectPage() {
             <h2 className="text-3xl font-bold tracking-tighter">My strategic GTM framework</h2>
           </div>
           <p className="text-muted-foreground mb-8">Research & Analysis Phase</p>
-          <Accordion type="single" collapsible className="w-full space-y-4" defaultValue={accordion[0].title}>
+          <Accordion type="single" collapsible className="w-full space-y-4">
             {accordion.map(item => {
                 const Icon = iconMap[item.icon];
                 return (
@@ -546,3 +546,4 @@ export default function ProjectPage() {
     </>
   );
 }
+
