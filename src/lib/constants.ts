@@ -807,12 +807,7 @@ export const PROJECTS_DATA: Project[] = [
           icon: 'Search',
           content: "Analyzed Langy's global expansion and strategic priorities, identifying India as a key market.\n\n**Key Questions:**\n- Which cities offer highest potential?\n- What's the optimal pricing strategy?\n- What menu items resonate locally?\n- Who are the target customer segments?"
         },
-        {
-          title: "Zomato Analytica Division Strategy",
-          subtitle: "B2B analytics platform and capabilities",
-          icon: 'BarChart3',
-          content: "Positioned Zomato Analytica to leverage Zomato's vast dataset for B2B insights.\n\n**Core Value:**\n- Access to India's largest food ordering data.\n- Real-time market and consumer behavior trends.\n\n**Revenue Model:**\n- Subscription-based dashboard access.\n- Custom analytics projects."
-        },
+        { title: 'Zomato Analytica Division Strategy', subtitle: 'B2B analytics platform and capabilities', icon: 'BarChart3', content: "Positioned Zomato Analytica to leverage Zomato's vast dataset for B2B insights.\n\n**Core Value:**\n- Access to India's largest food ordering data.\n- Real-time market and consumer behavior trends.\n\n**Revenue Model:**\n- Subscription-based dashboard access.\n- Custom analytics projects." },
         {
           title: "Defining Objectives & Scope",
           subtitle: "Project parameters and success criteria",
@@ -1075,7 +1070,7 @@ export const PROJECTS_DATA: Project[] = [
       },
       successMetrics: {
         primary: [
-          { title: "Average Session Duration", current: "40 minutes", target: "50 minutes (+25% improvement)", measurement: "Average time from session start to last video end", why: "Primary indicator of engagement increase directly impacting ad revenue" },
+          { title: "Average Session Duration", current: "40 minutes", target: "50 minutes (+25%)", measurement: "Average time from session start to last video end", why: "Primary indicator of engagement increase directly impacting ad revenue" },
           { title: "Feature Adoption Rate", target: '60% "Continue Watching" usage', measurement: "Auto-play acceptance: Target 75% (up from current ~60%). Interactive playlist engagement: Target 40% of users", why: "Validates effectiveness of new implementations" },
           { title: "Drop-off Rate Reduction", target: "<15% between-video (from ~22%)", measurement: "15-minute mark retention: Target >85%. 40-minute mark retention: Target >60%", why: "Identifies friction points and improvement areas" }
         ],
@@ -1092,15 +1087,35 @@ export const PROJECTS_DATA: Project[] = [
       },
       outcome: {
         projectedImpact: [
-          "Comprehensive Product Roadmap: User-centric feature prioritization. Phased implementation plan spanning 18 months. Clear success metrics and measurement framework. Resource requirements and team allocation.",
-          "Feature Specifications: Detailed wireframes and user flows. Technical requirements documentation. Design system integration guidelines. Implementation complexity assessment.",
-          "Go-to-Market Strategy: Phased rollout plan minimizing risk. User education and communication strategy. Creator partnership programs. Marketing and PR timeline."
+          "**Comprehensive Product Roadmap:** User-centric feature prioritization, 18-month phased plan, and resource allocation.",
+          "**Feature Specifications:** Detailed wireframes, user flows, technical requirements, and design system integration.",
+          "**Go-to-Market Strategy:** Phased rollout plan, user education approach, creator partnerships, and marketing timeline."
         ],
         deliverables: [
-          "Engagement Improvements: 25% increase in average session duration (40 → 50 minutes). 18% reduction in between-video drop-offs. 30% improvement in recommendation relevance scores. 65% increase in \"Continue Watching\" feature usage.",
-          "Revenue Implications: 20% increase in ad impressions per session. Higher ad revenue without increased user acquisition costs. Potential Premium conversion uplift through feature gating. Improved creator satisfaction driving content quality.",
-          "Competitive Positioning: Market-leading session duration metrics. Differentiated through seamless experience and personalization. Reduced churn to competitors like TikTok. Enhanced platform moat through switching costs.",
-          "User Experience: Reduced frustration and decision fatigue. Improved content discovery and satisfaction. Seamless cross-device experience. Greater control and transparency in recommendations."
+            { "Engagement Improvements": [
+                "25% increase in average session duration (40 → 50 minutes)",
+                "18% reduction in between-video drop-offs",
+                "30% improvement in recommendation relevance scores",
+                "65% increase in \"Continue Watching\" feature usage"
+            ]},
+            { "Revenue Implications": [
+                "20% increase in ad impressions per session",
+                "Higher ad revenue without increased user acquisition costs",
+                "Potential Premium conversion uplift through feature gating",
+                "Improved creator satisfaction driving content quality"
+            ]},
+            { "Competitive Positioning": [
+                "Market-leading session duration metrics",
+                "Differentiated through seamless experience and personalization",
+                "Reduced churn to competitors like TikTok",
+                "Enhanced platform moat through switching costs"
+            ]},
+            { "User Experience": [
+                "Reduced frustration and decision fatigue",
+                "Improved content discovery and satisfaction",
+                "Seamless cross-device experience",
+                "Greater control and transparency in recommendations"
+            ]}
         ]
       },
       gtmStrategy: {

@@ -66,6 +66,9 @@ export type Metric = {
   target?: string;
   measures?: string;
   successIndicator?: string;
+  current?: string;
+  measurement?: string;
+  why?: string;
 };
 
 export type Tradeoff = {
@@ -126,7 +129,7 @@ export type ProjectDetails = {
   };
   outcome?: {
     achievement?: string;
-    deliverables: string[];
+    deliverables: (string | Record<string, string[]>)[];
     projectedImpact: string[];
     recommendations?: { phase: string; tasks: string[] }[];
     expectedImpact?: {
@@ -273,8 +276,8 @@ export type ProjectDetails = {
     revenueStreams: string[];
   };
   successMetrics?: {
-    primary: { title: string; current?: string; target: string; measurement: string; why: string }[];
-    secondary: { title: string; target: string; why: string }[];
+    primary: Metric[];
+    secondary: Metric[];
     timeline: { title: string; tasks: string[] }[];
   }
 };
