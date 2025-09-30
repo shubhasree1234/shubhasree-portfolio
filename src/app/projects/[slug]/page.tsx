@@ -5,7 +5,7 @@ import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
-import { ArrowLeft, ArrowUpRight, BarChart, CheckCircle, Lightbulb, Search, Target, Users, AlertTriangle, Rocket, DraftingCompass, BarChart3, TrendingUp } from 'lucide-react';
+import { ArrowLeft, ArrowUpRight, BarChart, CheckCircle, Lightbulb, Search, Target, Users, AlertTriangle, Rocket, DraftingCompass, BarChart3, TrendingUp, Info } from 'lucide-react';
 import { CtaSection } from '@/components/cta-section';
 import type { AccordionItemData } from '@/lib/types';
 import { cn } from '@/lib/utils';
@@ -285,6 +285,36 @@ export default function ProjectPage({ params }: ProjectPageProps) {
                     </CardContent>
                 </Card>
             </div>
+        </div>
+      </section>
+
+      {/* Considerations & Trade-offs */}
+      <section className="py-16 md:py-24">
+        <div className="container">
+          <div className="flex items-center gap-3 mb-12">
+            <Info className="w-8 h-8 text-primary" />
+            <h2 className="text-3xl font-bold tracking-tighter">Considerations &amp; Trade-offs</h2>
+          </div>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+            {tradeoffs.map(tradeoff => (
+              <Card key={tradeoff.title}>
+                <CardHeader className="flex-row items-center gap-3">
+                  <AlertTriangle className="w-6 h-6 text-primary" />
+                  <CardTitle className="text-xl">{tradeoff.title}</CardTitle>
+                </CardHeader>
+                <CardContent className="space-y-4">
+                  <div>
+                    <h4 className="font-semibold text-primary mb-2">Potential Pitfall</h4>
+                    <p className="text-sm text-muted-foreground">{tradeoff.pitfall}</p>
+                  </div>
+                  <div>
+                    <h4 className="font-semibold text-primary mb-2">Mitigation Strategy</h4>
+                    <p className="text-sm text-muted-foreground">{tradeoff.mitigation}</p>
+                  </div>
+                </CardContent>
+              </Card>
+            ))}
+          </div>
         </div>
       </section>
       

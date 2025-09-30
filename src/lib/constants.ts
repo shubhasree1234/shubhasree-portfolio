@@ -132,7 +132,28 @@ export const PROJECTS_DATA: Project[] = [
             { title: 'Growth', details: 'Referral rate • organic growth metrics', value: '15% referral rate' },
         ],
       },
-      tradeoffs: ['Feature complexity vs. ease of use.', 'Speed of development vs. thoroughness of research.', 'Monetization strategy vs. user experience.', 'Personalization vs. user privacy.'],
+      tradeoffs: [
+        {
+          title: 'Technical Constraints',
+          pitfall: 'Implementation challenges with AI model training and real-time processing',
+          mitigation: 'Phased rollout with A/B testing and gradual feature deployment',
+        },
+        {
+          title: 'User Adoption',
+          pitfall: 'Change management considerations for new features',
+          mitigation: 'Comprehensive onboarding and user education campaigns',
+        },
+        {
+          title: 'Resource Limitations',
+          pitfall: 'Development and design requirements for complex features',
+          mitigation: 'Prioritization matrix and resource allocation optimization',
+        },
+        {
+          title: 'Market Risks',
+          pitfall: 'Competitive response and market changes',
+          mitigation: 'Continuous market monitoring and agile strategy adjustments',
+        },
+      ],
       ctaUrl: 'https://pitch.com/v/final-perplexity-case-study-cohort-28-group-1-gyxttk',
     }
   },

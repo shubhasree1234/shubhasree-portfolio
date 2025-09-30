@@ -56,6 +56,12 @@ export type Metric = {
   value: string;
 };
 
+export type Tradeoff = {
+  title: string;
+  pitfall: string;
+  mitigation: string;
+};
+
 export type ProjectDetails = {
   logo?: string;
   subtitle: string;
@@ -77,7 +83,7 @@ export type ProjectDetails = {
     primary: Metric[];
     secondary: Metric[];
   };
-  tradeoffs: string[];
+  tradeoffs: Tradeoff[];
   ctaUrl: string;
 };
 
