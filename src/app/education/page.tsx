@@ -19,32 +19,36 @@ export default function EducationPage() {
             <section className="pb-16 md:pb-24">
                 <div className="container">
                     <h2 className="text-3xl md:text-4xl font-bold tracking-tighter mb-12 text-center">Formal Education</h2>
-                    <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-                        {EDUCATION_DATA.map(edu => (
-                            <Card key={edu.degree} className="flex flex-col">
-                                <CardHeader>
-                                    <GraduationCap className="w-8 h-8 text-primary mb-4" />
-                                    <CardTitle>{edu.degree}</CardTitle>
-                                    <CardDescription>{edu.institution}</CardDescription>
-                                    <p className="text-xs text-muted-foreground pt-1">{edu.period}</p>
-                                </CardHeader>
-                                <CardContent className="flex-grow">
-                                    <h4 className="font-semibold text-sm mb-3">Topics Covered:</h4>
-                                    <div className="grid grid-cols-3 gap-2">
-                                        {edu.description.split(' | ').filter(topic => topic).map(topic => (
-                                            <Badge key={topic} variant="secondary" className="text-center justify-center">{topic.trim()}</Badge>
-                                        ))}
+                    <div className="space-y-8 max-w-4xl mx-auto">
+                        {EDUCATION_DATA.map(edu => {
+                            const [degree, specialization] = edu.degree.split(' in ');
+                            return (
+                                <Card key={edu.degree}>
+                                    <div className="p-6">
+                                        <div className="flex justify-between items-start gap-4">
+                                            <div>
+                                                <h3 className="text-xl font-bold">{degree}</h3>
+                                                {specialization && <p className="text-primary font-semibold">{specialization}</p>}
+                                                <p className="text-muted-foreground mt-1">{edu.institution}</p>
+                                            </div>
+                                            <Badge variant="outline">{edu.period}</Badge>
+                                        </div>
+                                        <div className="mt-4">
+                                            <p className="text-sm text-muted-foreground">
+                                                <span className="font-semibold text-foreground/90">Topics covered:</span> {edu.description}
+                                            </p>
+                                        </div>
+                                        <div className="mt-6">
+                                            <Button variant="outline" size="sm" asChild>
+                                                <a href={edu.url} target="_blank" rel="noopener noreferrer">
+                                                    <LinkIcon className="mr-2 h-4 w-4" /> View Certificate
+                                                </a>
+                                            </Button>
+                                        </div>
                                     </div>
-                                </CardContent>
-                                <CardContent>
-                                    <Button variant="outline" size="sm" asChild>
-                                        <a href={edu.url} target="_blank" rel="noopener noreferrer">
-                                            View Certificate <ArrowUpRight className="ml-2 h-4 w-4" />
-                                        </a>
-                                    </Button>
-                                </CardContent>
-                            </Card>
-                        ))}
+                                </Card>
+                            )
+                        })}
                     </div>
                 </div>
             </section>
