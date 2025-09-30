@@ -811,7 +811,7 @@ export const PROJECTS_DATA: Project[] = [
                 title: "Zomato Analytica Division Strategy",
                 subtitle: "B2B analytics platform and capabilities",
                 icon: "BarChart3",
-                content: "Positioned Zomato Analytica as a B2B insights platform, leveraging Zomato's vast data assets. The model provides brands with unparalleled market intelligence while opening new revenue streams for Zomato beyond consumer transactions."
+                content: "Positioned Zomato Analytica as a B2B insights platform, leveraging Zomato's vast data assets.\n\n**Core Value Proposition:**\n- Access to India's largest food ordering dataset\n- Real-time market trends\n- Geographic & demographic segmentation\n\n**Revenue Model:**\n- Subscription-based dashboard access\n- Custom analytics projects\n- Ongoing consulting services"
             },
             {
                 title: "Defining Objectives & Scope",
@@ -969,13 +969,80 @@ export const PROJECTS_DATA: Project[] = [
   },
   {
     slug: 'youtube-improvement-proposal',
-    title: 'Product Improvement - YouTube Watch Session Enhancement',
-    category: 'Academic',
-    duration: '2 weeks',
+    title: 'Product Improvement of YouTube - Enhancing Watch Session Duration Through Strategic Product Interventions',
+    category: 'Hackathon',
+    duration: '3 weeks',
     image: 'project-youtube',
     description: 'Session duration optimization through personalization and user experience enhancements.',
     tags: ['Product Improvement', 'Personalization'],
     tools: 'Figma, Notion, Pitch, Google Forms',
+    details: {
+      subtitle: 'Enhancing Watch Session Duration Through Strategic Product Interventions',
+      challenge: 'How can YouTube increase average watch session duration to boost user engagement and platform retention through strategic product interventions?',
+      briefDescription: 'Developed product-led strategy to enhance YouTube\'s watch session time by focusing on three core pillars: advanced personalization algorithms, seamless content discovery mechanisms, and improved content continuity features. Created comprehensive roadmap addressing user pain points while leveraging competitive insights from Netflix and TikTok\'s binge-watching success.',
+      summary: 'Boost user engagement on YouTube by increasing average watch session time through a product-led strategy focused on personalization, seamless content discovery, and improved content continuity.\n\nAs Product Strategist, devised comprehensive strategy combining feature enhancements, user research insights, and competitive analysis to increase watch session duration, thereby boosting user engagement and platform retention while driving higher ad revenues.',
+      skillsDemonstrated: ['Competitor Analysis', 'Customer Journey Map', 'GTM Strategies', 'Jobs To Be Done', 'Market Analysis', 'Market Research', 'Personas', 'Problem Prioritisation Matrix', 'Product Launch', 'Product Roadmap', 'SWOT Analysis', 'Solution Matrix', 'Success Metrics', 'User Segmentation', 'Wireframing'],
+      toolsUsed: ['Figma', 'Notion', 'Pitch', 'Google Forms'],
+      accordion: [
+        {
+          title: "Understanding the Challenge & Platform",
+          subtitle: "YouTube's position and engagement dynamics",
+          icon: 'Search',
+          content: "Analyzed YouTube's unique position as world's largest video platform with diverse content spanning education, entertainment, music, and more. Unlike Netflix's curated catalog or TikTok's infinite scroll, YouTube balances intentional search behavior with discovery-driven consumption.\n\nCurrent State Assessment:\n- Average session: 40 minutes (industry benchmark)\n- Users often have specific intent when arriving (search-driven)\n- Drop-off occurs between videos when recommendation relevance declines\n- Interface complexity sometimes creates decision fatigue\n- Cross-device usage patterns fragmenting watch sessions\n\nKey Insight: YouTube's challenge differs from pure entertainment platforms - must balance intentional viewing with serendipitous discovery while maintaining content quality standards."
+        },
+        {
+          title: "Market Research & Competitive Analysis",
+          subtitle: "Learning from competitors and market trends",
+          icon: 'BarChart3',
+          content: "Conducted comprehensive competitive analysis studying engagement strategies from leading platforms:\n\nNetflix Insights:\n- Auto-play next episode creates seamless continuation\n- \"Continue Watching\" prominent placement reduces friction\n- Episode cliffhangers and series structure encourage binging\n\nTikTok Insights:\n- Infinite scroll eliminating decision points\n- Powerful personalization algorithm learning rapidly\n\nMarket Trends Identified:\n- Users increasingly prefer personalized, seamless experiences\n- Decision fatigue major cause of session abandonment\n- Cross-platform syncing expected as standard"
+        },
+        {
+          title: "User Segmentation & Persona Development",
+          subtitle: "Understanding different viewer behaviors",
+          icon: 'Users',
+          content: "Segmented YouTube users into three primary personas based on viewing behavior:\n\n- Casual Viewers (35%): Watch sporadically, high drop-off. Pain points: Decision fatigue, unclear next video.\n- Binge Watchers (40%): Consume multiple videos, frustrated by interruptions. Pain points: Losing place, irrelevant suggestions.\n- Niche Enthusiasts (25%): Deeply interested in specific topics, want more curation. Pain points: Limited curation tools, missing new content."
+        },
+        {
+          title: "Jobs To Be Done & Journey Mapping",
+          subtitle: "Understanding user motivations and experience",
+          icon: 'Map',
+          content: "Identified core JTBD for different contexts:\n\n- Entertainment: Discover engaging content without constant decision-making.\n- Education: Find comprehensive content in logical sequence.\n- Background Content: Enjoy passive consumption without constant interaction.\n\nMapped journey stages (Discovery → Engagement → Transition → Retention/Exit) and identified critical pain points, especially in the transition phase where recommendation relevance drops and friction increases."
+        },
+        {
+          title: "Problem Prioritization & Solution Development",
+          subtitle: "Framework-based prioritization and solutions",
+          icon: 'Rocket',
+          content: "Used problem prioritization matrix evaluating issues by impact on watch session, feasibility, user segment, and competitive differentiation.\n\nHigh Priority Problems:\n- Transition Friction: Solved with enhanced auto-play and transparent personalization.\n- Content Continuity: Addressed with 'Continue Watching' feature and playlist intelligence.\n- Discovery Overwhelming: Mitigated with mood-based content curation and simplified UI."
+        }
+      ],
+      discoveries: [
+        {
+          title: "User Behavior Insights",
+          points: [
+            { title: "Session Patterns", description: "Users arrive with intent but can be converted to exploratory browsing. Successful long sessions have smooth transitions. Drop-offs cluster at 15 and 40-minute marks." },
+            { title: "Decision Fatigue", description: "Occurs after 3-4 manual video selections. Automatic, trusted recommendations are essential for session extension. Paradox of choice is a real issue." },
+            { title: "Cross-Device Behavior", description: "43% of users switch devices during extended sessions. Lack of sync causes 67% to abandon session rather than re-find content." }
+          ]
+        },
+        {
+          title: "Competitive Intelligence",
+          points: [
+            { title: "What Works Elsewhere", description: "Netflix's 'Continue Watching' reduces re-engagement friction by 40%. TikTok's seamless transitions achieve a 52-minute average session. Spotify's daily mixes create habit-forming playlists." },
+            { title: "YouTube Advantages", description: "Unmatched content diversity and volume. Strong creator ecosystem. Superior search and SEO. Established cross-demographic user base." },
+            { title: "Differentiation Opportunities", description: "Uniquely blend intentional and serendipitous discovery. Leverage educational content for natural series. Use community features as an engagement layer." }
+          ]
+        },
+        {
+          title: "Product Opportunities",
+          points: [
+            { title: "Quick Wins (0-3 months)", description: "Enhanced 'Continue Watching', optimized auto-play, mood-based filtering, and cross-device sync." },
+            { title: "Strategic Bets (3-9 months)", description: "Interactive playlists, series detection, transparent personalization, and background mode optimization." },
+            { title: "Transformative Features (9-18 months)", description: "AI-powered content curation, social co-watching, and enhanced creator tools for series." }
+          ]
+        }
+      ],
+      ctaUrl: "https://pitch.com/v/youtube-kkisyi"
+    }
   },
 ];
 

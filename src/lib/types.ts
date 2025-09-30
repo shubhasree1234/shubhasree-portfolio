@@ -51,6 +51,10 @@ export type Recommendation = {
   };
   implementationComplexity?: string;
   timeline?: string;
+  currentProblem?: string;
+  proposedSolution?: string;
+  implementationApproach?: string;
+  expectedImpact?: string;
 };
 
 export type Metric = {
@@ -253,6 +257,26 @@ export type ProjectDetails = {
           description: string;
       }[];
   };
+  platformContext?: string;
+  coreChallenge?: string;
+  strategicImportance?: string;
+  gtmStrategy?: {
+    internalRollout: { title: string; items: string[] }[];
+    phasedPublicLaunch: { title: string; items: string[] }[];
+    marketingAndEducation: { title: string; items: string[] }[];
+    successMonitoring: { title: string; items: string[] }[];
+  };
+  businessModelImplications?: {
+    keyActivities: string[];
+    valueProposition: string[];
+    channels: string[];
+    revenueStreams: string[];
+  };
+  successMetrics?: {
+    primary: { title: string; current?: string; target: string; measurement: string; why: string }[];
+    secondary: { title: string; target: string; why: string }[];
+    timeline: { title: string; tasks: string[] }[];
+  }
 };
 
 export type Experience = {

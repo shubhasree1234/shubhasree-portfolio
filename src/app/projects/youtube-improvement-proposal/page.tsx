@@ -1,0 +1,429 @@
+import { notFound } from 'next/navigation';
+import Link from 'next/link';
+import { PROJECTS_DATA } from '@/lib/constants';
+import { Badge } from '@/components/ui/badge';
+import { Button } from '@/components/ui/button';
+import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
+import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
+import { ArrowLeft, ArrowUpRight, Lightbulb, Search, Target, Users, AlertTriangle, Rocket, DraftingCompass, BarChart3, TrendingUp, Info, MapIcon, Trophy, CheckCircle, FileText, BarChart2, Check, Circle, UserCheck, Video, Figma } from 'lucide-react';
+import { CtaSection } from '@/components/cta-section';
+import type { AccordionItemData, Persona, Recommendation } from '@/lib/types';
+import { cn } from '@/lib/utils';
+import Image from 'next/image';
+import ReactMarkdown from 'react-markdown';
+
+const iconMap: Record<string, React.ElementType> = {
+  Search,
+  Users,
+  AlertTriangle,
+  Rocket,
+  DraftingCompass,
+  BarChart3,
+  Map: MapIcon,
+  Lightbulb,
+};
+
+export default function ProjectPage() {
+  const slug = 'youtube-improvement-proposal';
+  const project = PROJECTS_DATA.find(p => p.slug === slug);
+
+  if (!project || !project.details) {
+    notFound();
+  }
+
+  const { title, category, duration, details } = project;
+  const {
+    subtitle,
+    challenge,
+    briefDescription,
+    summary,
+    skillsDemonstrated,
+    toolsUsed,
+    accordion,
+    discoveries,
+    recommendations,
+    swot,
+    successMetrics,
+    outcome,
+    gtmStrategy,
+    methodologyOverview,
+    businessModelImplications,
+    platformContext,
+    coreChallenge,
+    strategicImportance,
+    externalLinks,
+    ctaUrl,
+  } = details;
+
+  return (
+    <>
+      {/* Breadcrumb and Header */}
+      <section className="pt-8">
+        <div className="container">
+          <div className="mb-8 flex justify-between items-center">
+            <div className="text-sm text-muted-foreground">
+                <Link href="/" className="hover:text-primary">Home</Link>
+                {' / '}
+                <Link href="/projects" className="hover:text-primary">Projects</Link>
+                {' / '}
+                <span className="text-foreground">{title}</span>
+            </div>
+             <Button variant="ghost" asChild>
+              <Link href="/projects">
+                <ArrowLeft className="mr-2 h-4 w-4" />
+                Back to Projects
+              </Link>
+            </Button>
+          </div>
+          <div className="text-center">
+            <h1 className="text-4xl md:text-5xl font-bold tracking-tighter mt-4">{title}</h1>
+            <p className="mt-2 text-sm text-muted-foreground">{subtitle}</p>
+          </div>
+        </div>
+      </section>
+
+      {/* Project Details & Challenge */}
+      <section className="py-16">
+        <div className="container grid grid-cols-1 lg:grid-cols-2 gap-8">
+            <Card>
+                <CardHeader className='flex-row items-center gap-4'>
+                    <Target className="w-6 h-6 text-primary"/>
+                    <CardTitle>Project Details</CardTitle>
+                </CardHeader>
+                <CardContent className="pt-6 space-y-6">
+                    <div>
+                        <h3 className="font-semibold mb-2">Category</h3>
+                        <Badge variant={category === 'Hackathon' ? 'default' : 'secondary'}>{category}</Badge>
+                    </div>
+                    <div>
+                        <h3 className="font-semibold mb-2">Summary</h3>
+                        <ReactMarkdown className="text-sm text-muted-foreground whitespace-pre-line">{summary}</ReactMarkdown>
+                    </div>
+                     <div>
+                        <h3 className="font-semibold mb-2">Duration</h3>
+                        <p className="text-sm text-muted-foreground">{duration}</p>
+                    </div>
+                     <div>
+                        <h3 className="font-semibold mb-2">Skills Demonstrated</h3>
+                        <div className="flex flex-wrap gap-2">
+                            {skillsDemonstrated.map(skill => <Badge key={skill} variant="outline">{skill}</Badge>)}
+                        </div>
+                    </div>
+                     <div>
+                        <h3 className="font-semibold mb-2">Tools Used</h3>
+                        <div className="flex flex-wrap gap-2">
+                            {toolsUsed.map(tool => <Badge key={tool} variant="outline">{tool}</Badge>)}
+                        </div>
+                    </div>
+                </CardContent>
+            </Card>
+            <Card>
+                <CardHeader className='flex-row items-center gap-4'>
+                    <Lightbulb className="w-6 h-6 text-primary"/>
+                    <CardTitle>Project Challenge</CardTitle>
+                </CardHeader>
+                <CardContent className="pt-6 space-y-6">
+                     <div>
+                        <h3 className="font-semibold text-primary mb-2">Main Question</h3>
+                        <p className="text-sm text-foreground">{challenge}</p>
+                    </div>
+                    <div>
+                        <h3 className="font-semibold text-primary mb-2">Brief Description</h3>
+                        <ReactMarkdown className="text-sm text-muted-foreground whitespace-pre-line">{briefDescription}</ReactMarkdown>
+                    </div>
+                    {platformContext && (
+                        <div>
+                            <h3 className="font-semibold text-primary mb-2">Platform Context</h3>
+                            <ReactMarkdown className="text-sm text-muted-foreground whitespace-pre-line">{platformContext}</ReactMarkdown>
+                        </div>
+                    )}
+                    {coreChallenge && (
+                        <div>
+                            <h3 className="font-semibold text-primary mb-2">Core Challenge</h3>
+                             <ReactMarkdown className="text-sm text-muted-foreground whitespace-pre-line">{coreChallenge}</ReactMarkdown>
+                        </div>
+                    )}
+                    {strategicImportance && (
+                        <div>
+                            <h3 className="font-semibold text-primary mb-2">Strategic Importance</h3>
+                             <ReactMarkdown className="text-sm text-muted-foreground whitespace-pre-line">{strategicImportance}</ReactMarkdown>
+                        </div>
+                    )}
+                </CardContent>
+            </Card>
+        </div>
+      </section>
+      
+      {/* Accordion Details */}
+      <section className="py-16 bg-card/50">
+        <div className="container max-w-5xl mx-auto">
+          <div className='flex items-center gap-3 mb-8'>
+            <Rocket className="w-6 h-6 text-primary"/>
+            <h2 className="text-3xl font-bold tracking-tighter">My Approach</h2>
+          </div>
+          <Accordion type="single" collapsible className="w-full space-y-4">
+            {accordion.map(item => {
+                const Icon = iconMap[item.icon];
+                return (
+                    <AccordionItem value={item.title} key={item.title} className="bg-background border-none rounded-lg">
+                        <AccordionTrigger className="p-6 text-left hover:no-underline">
+                          <div className="flex items-center gap-4">
+                            {Icon && <Icon className="w-6 h-6 text-primary" />}
+                            <div>
+                                <h4 className="font-semibold text-lg text-card-foreground">{item.title}</h4>
+                                <p className="text-sm text-muted-foreground font-normal">{item.subtitle}</p>
+                            </div>
+                          </div>
+                        </AccordionTrigger>
+                        <AccordionContent className="px-6 pb-6 pt-0">
+                          <div className="border-l-2 border-primary pl-6 ml-3">
+                            <ReactMarkdown className="text-muted-foreground leading-relaxed whitespace-pre-line">
+                                {item.content}
+                            </ReactMarkdown>
+                          </div>
+                        </AccordionContent>
+                    </AccordionItem>
+                )
+            })}
+          </Accordion>
+        </div>
+      </section>
+
+      {/* Discoveries */}
+      <section className="py-16">
+        <div className="container">
+          <div className="flex items-center gap-3 mb-12">
+            <TrendingUp className="w-8 h-8 text-primary"/>
+            <h2 className="text-3xl font-bold tracking-tighter">What I Discovered</h2>
+          </div>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+            {discoveries.map(discovery => (
+              <Card key={discovery.title} className="bg-card/50">
+                <CardHeader>
+                    <CardTitle>{discovery.title}</CardTitle>
+                </CardHeader>
+                <CardContent className="space-y-4">
+                  {discovery.points.map(point => (
+                    <div key={point.title}>
+                      <h4 className="font-semibold text-foreground mb-1">{point.title}</h4>
+                      <p className="text-sm text-muted-foreground whitespace-pre-line">{point.description}</p>
+                    </div>
+                  ))}
+                </CardContent>
+              </Card>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Recommendations */}
+      {recommendations && (
+        <section className="py-16 bg-card/50">
+          <div className="container">
+            <div className='flex items-center gap-3 mb-12'>
+              <Rocket className="w-8 h-8 text-primary"/>
+              <h2 className="text-3xl font-bold tracking-tighter">Strategic Recommendations</h2>
+            </div>
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+              {recommendations.map((rec: Recommendation) => (
+                <Card key={rec.title} className="flex flex-col">
+                  <CardHeader>
+                    <CardTitle className="text-xl">{rec.title}</CardTitle>
+                  </CardHeader>
+                  <CardContent className="flex-grow space-y-4">
+                      <div>
+                          <h4 className='font-semibold text-primary'>Current Problem</h4>
+                          <p className='text-sm text-muted-foreground'>{rec.currentProblem}</p>
+                      </div>
+                      <div>
+                          <h4 className='font-semibold text-primary'>Proposed Solution</h4>
+                           <ReactMarkdown className="text-sm text-muted-foreground whitespace-pre-line">{rec.proposedSolution}</ReactMarkdown>
+                      </div>
+                      <div>
+                          <h4 className='font-semibold text-primary'>Implementation Approach</h4>
+                           <ReactMarkdown className="text-sm text-muted-foreground whitespace-pre-line">{rec.implementationApproach}</ReactMarkdown>
+                      </div>
+                      <div>
+                          <h4 className='font-semibold text-primary'>Expected Impact</h4>
+                           <ReactMarkdown className="text-sm text-muted-foreground whitespace-pre-line">{rec.expectedImpact}</ReactMarkdown>
+                      </div>
+                  </CardContent>
+                </Card>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
+
+      {/* SWOT Analysis */}
+      {swot && (
+          <section className="py-16">
+              <div className="container">
+                  <div className='flex items-center gap-3 mb-12'>
+                      <Search className="w-8 h-8 text-primary"/>
+                      <h2 className="text-3xl font-bold tracking-tighter">SWOT Analysis</h2>
+                  </div>
+                  <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+                      <Card className="border-green-500/50">
+                          <CardHeader>
+                              <CardTitle className="text-green-400">Strengths</CardTitle>
+                          </CardHeader>
+                          <CardContent>
+                              <ReactMarkdown className="text-muted-foreground whitespace-pre-line">{swot.strengths.join('\n')}</ReactMarkdown>
+                          </CardContent>
+                      </Card>
+                       <Card className="border-red-500/50">
+                          <CardHeader>
+                              <CardTitle className="text-red-400">Weaknesses</CardTitle>
+                          </CardHeader>
+                          <CardContent>
+                             <ReactMarkdown className="text-muted-foreground whitespace-pre-line">{swot.weaknesses.join('\n')}</ReactMarkdown>
+                          </CardContent>
+                      </Card>
+                       <Card className="border-blue-500/50">
+                          <CardHeader>
+                              <CardTitle className="text-blue-400">Opportunities</CardTitle>
+                          </CardHeader>
+                          <CardContent>
+                              <ReactMarkdown className="text-muted-foreground whitespace-pre-line">{swot.opportunities.join('\n')}</ReactMarkdown>
+                          </CardContent>
+                      </Card>
+                       <Card className="border-yellow-500/50">
+                          <CardHeader>
+                              <CardTitle className="text-yellow-400">Threats</CardTitle>
+                          </CardHeader>
+                          <CardContent>
+                              <ReactMarkdown className="text-muted-foreground whitespace-pre-line">{swot.threats.join('\n')}</ReactMarkdown>
+                          </CardContent>
+                      </Card>
+                  </div>
+              </div>
+          </section>
+      )}
+
+      {/* Success Metrics */}
+      {successMetrics && (
+        <section className="py-16 bg-card/50">
+          <div className="container">
+            <div className='flex items-center gap-3 mb-12'>
+              <BarChart2 className="w-8 h-8 text-primary"/>
+              <h2 className="text-3xl font-bold tracking-tighter">Success Metrics</h2>
+            </div>
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+              {successMetrics.primary.map(metric => (
+                <Card key={metric.title}>
+                  <CardHeader><CardTitle>{metric.title}</CardTitle></CardHeader>
+                  <CardContent className="space-y-4">
+                    <p className="text-3xl font-bold text-primary">{metric.target}</p>
+                    <p className="text-sm text-muted-foreground">{metric.measurement}</p>
+                    <p className="text-xs text-muted-foreground/80">{metric.why}</p>
+                    {metric.current && <p className="text-xs text-muted-foreground/80">Baseline: {metric.current}</p>}
+                  </CardContent>
+                </Card>
+              ))}
+            </div>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mt-8">
+              <Card>
+                <CardHeader><CardTitle>Secondary Metrics</CardTitle></CardHeader>
+                <CardContent className="space-y-4">
+                  {successMetrics.secondary.map(metric => (
+                    <div key={metric.title}>
+                      <h4 className="font-semibold">{metric.title}</h4>
+                      <p className="text-sm text-muted-foreground">Target: {metric.target}</p>
+                      <p className="text-xs text-muted-foreground/80">{metric.why}</p>
+                    </div>
+                  ))}
+                </CardContent>
+              </Card>
+              <Card>
+                <CardHeader><CardTitle>Success Criteria Timeline</CardTitle></CardHeader>
+                <CardContent className="space-y-4">
+                  {successMetrics.timeline.map(item => (
+                     <div key={item.title}>
+                      <h4 className="font-semibold">{item.title}</h4>
+                      <ul className="list-disc list-inside text-sm text-muted-foreground">
+                        {item.tasks.map(task => <li key={task}>{task}</li>)}
+                      </ul>
+                    </div>
+                  ))}
+                </CardContent>
+              </Card>
+            </div>
+          </div>
+        </section>
+      )}
+
+      {/* Outcome & Impact */}
+      {outcome && (
+        <section className="py-16">
+          <div className="container">
+            <div className='flex items-center gap-3 mb-12'>
+              <Trophy className="w-8 h-8 text-primary"/>
+              <h2 className="text-3xl font-bold tracking-tighter">Outcome & Impact</h2>
+            </div>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+              <Card>
+                <CardHeader><CardTitle>Strategic Deliverables</CardTitle></CardHeader>
+                <CardContent>
+                  <ul className="list-disc list-inside text-sm text-muted-foreground space-y-2">
+                    {outcome.projectedImpact.map(item => <li key={item}>{item}</li>)}
+                  </ul>
+                </CardContent>
+              </Card>
+              <Card>
+                <CardHeader><CardTitle>Anticipated Business Impact</CardTitle></CardHeader>
+                <CardContent className="space-y-4">
+                  <div>
+                    <h4 className="font-semibold text-primary">Engagement Improvements</h4>
+                    <ul className="list-disc list-inside text-sm text-muted-foreground">
+                      {outcome.deliverables.map(item => <li key={item}>{item}</li>)}
+                    </ul>
+                  </div>
+                  <div>
+                    <h4 className="font-semibold text-primary">Revenue Implications</h4>
+                    <ul className="list-disc list-inside text-sm text-muted-foreground">
+                      {outcome.projectedImpact.slice(0, 3).map(item => <li key={item}>{item}</li>)}
+                    </ul>
+                  </div>
+                </CardContent>
+              </Card>
+            </div>
+          </div>
+        </section>
+      )}
+
+      {/* External Links */}
+      {externalLinks && (
+        <section className="py-20 text-center">
+            <div className="container">
+            <h2 className="text-3xl font-bold tracking-tighter mb-4">{externalLinks.title}</h2>
+            <p className="text-muted-foreground mb-8 max-w-2xl mx-auto">{externalLinks.description}</p>
+            <Button size="lg" asChild>
+                <a href={externalLinks.url} target="_blank" rel="noopener noreferrer">
+                View on Pitch.com <ArrowUpRight className="ml-2 h-4 w-4" />
+                </a>
+            </Button>
+            {externalLinks.includes && (
+                <div className="mt-8 text-sm text-muted-foreground">
+                    <p className="font-semibold mb-2">Includes:</p>
+                    <ul className="flex justify-center gap-4 flex-wrap">
+                        {externalLinks.includes.map(item => <li key={item}><Badge variant="secondary">{item}</Badge></li>)}
+                    </ul>
+                </div>
+            )}
+            {externalLinks.feedbackEmail && (
+                <p className="mt-8 text-sm text-muted-foreground">
+                    For questions or feedback, contact: <a href={`mailto:${externalLinks.feedbackEmail}`} className="text-primary hover:underline">{externalLinks.feedbackEmail}</a>
+                </p>
+            )}
+            </div>
+        </section>
+      )}
+
+      <CtaSection 
+        title="Have a similar challenge?"
+        description="I'm passionate about tackling complex problems. If you have a project in mind, let's discuss how we can create something impactful together."
+      />
+    </>
+  );
+}
