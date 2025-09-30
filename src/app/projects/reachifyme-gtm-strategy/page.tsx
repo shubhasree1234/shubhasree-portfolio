@@ -5,11 +5,18 @@ import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
-import { ArrowLeft, ArrowUpRight, BarChart, CheckCircle, Lightbulb, Search, Target, Users, AlertTriangle, Rocket, DraftingCompass, BarChart3, TrendingUp, Info, MapIcon, Trophy, Briefcase, FileText } from 'lucide-react';
+import { ArrowLeft, ArrowUpRight, Lightbulb, Search, Target, Users, AlertTriangle, Rocket, DraftingCompass, BarChart3, TrendingUp, Info, MapIcon, Trophy, Briefcase, FileText } from 'lucide-react';
 import { CtaSection } from '@/components/cta-section';
 import type { AccordionItemData } from '@/lib/types';
 import { cn } from '@/lib/utils';
 import Image from 'next/image';
+import ReactMarkdown from 'react-markdown';
+
+type ProjectPageProps = {
+  params: {
+    slug: string;
+  };
+};
 
 const iconMap: Record<AccordionItemData['icon'], React.ElementType> = {
   Search,
@@ -90,7 +97,16 @@ export default function ProjectPage() {
       {/* Project Logo/Image */}
       <section className="py-4">
         <div className="container flex justify-center">
-             <Image src="/reachifyme_hero.png" alt="ReachifyMe Screenshot" width={800} height={450} className="rounded-lg shadow-lg border-2 border-border" />
+          <Card className="max-w-sm text-center p-8 bg-card/80">
+              <div className="mx-auto bg-primary/10 rounded-lg w-16 h-16 flex items-center justify-center mb-4">
+                  <svg xmlns="http://www.w3.org/2000/svg" className="h-8 w-8 text-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                    <rect x="7" y="2" width="10" height="20" rx="2" ry="2"></rect>
+                    <circle cx="12" cy="18" r="1"></circle>
+                  </svg>
+              </div>
+              <h2 className="text-3xl font-bold">ReachifyMe</h2>
+              <p className="text-muted-foreground">Grow & monetize your personal brand</p>
+          </Card>
         </div>
       </section>
 
@@ -102,7 +118,7 @@ export default function ProjectPage() {
                     <Target className="w-6 h-6 text-primary"/>
                     <CardTitle>Project Details</CardTitle>
                 </CardHeader>
-                <CardContent className="space-y-6">
+                <CardContent className="pt-6 space-y-6">
                     <div>
                         <h3 className="font-semibold mb-2">Category</h3>
                         <Badge variant={category === 'Hackathon' ? 'default' : 'secondary'} className={cn(isReachify && 'bg-amber-500 text-black')}>
@@ -111,11 +127,7 @@ export default function ProjectPage() {
                     </div>
                     <div>
                         <h3 className="font-semibold mb-2">Summary</h3>
-                        <p className="text-sm text-muted-foreground">{summary}</p>
-                    </div>
-                    <div>
-                        <h3 className="font-semibold mb-2">Duration</h3>
-                        <p className="text-sm text-muted-foreground">{duration}</p>
+                        <ReactMarkdown className="text-sm text-muted-foreground whitespace-pre-line">{summary}</ReactMarkdown>
                     </div>
                      <div>
                         <h3 className="font-semibold mb-2">Skills Demonstrated</h3>
@@ -136,7 +148,7 @@ export default function ProjectPage() {
                     <Lightbulb className="w-6 h-6 text-primary"/>
                     <CardTitle>Project Challenge</CardTitle>
                 </CardHeader>
-                <CardContent className="space-y-6">
+                <CardContent className="pt-6 space-y-6">
                      <div>
                         <h3 className="font-semibold text-primary mb-2">Main Question</h3>
                         <p className="text-sm text-foreground">{challenge}</p>
@@ -148,13 +160,13 @@ export default function ProjectPage() {
                     {context && (
                         <div>
                             <h3 className="font-semibold text-primary mb-2">Context</h3>
-                            <p className="text-sm text-muted-foreground whitespace-pre-line">{context}</p>
+                            <ReactMarkdown className="text-sm text-muted-foreground whitespace-pre-line">{context}</ReactMarkdown>
                         </div>
                     )}
                     {marketLandscape && (
                         <div>
                             <h3 className="font-semibold text-primary mb-2">Market Landscape</h3>
-                            <p className="text-sm text-muted-foreground whitespace-pre-line">{marketLandscape}</p>
+                            <ReactMarkdown className="text-sm text-muted-foreground whitespace-pre-line">{marketLandscape}</ReactMarkdown>
                         </div>
                     )}
                 </CardContent>
@@ -167,8 +179,9 @@ export default function ProjectPage() {
         <div className="container max-w-5xl mx-auto">
           <div className='flex items-center gap-3 mb-8'>
             <Rocket className="w-6 h-6 text-primary"/>
-            <h2 className="text-3xl font-bold tracking-tighter">My Approach</h2>
+            <h2 className="text-3xl font-bold tracking-tighter">My strategic GTM framework</h2>
           </div>
+          <p className="text-muted-foreground mb-8">Research & Analysis Phase</p>
           <Accordion type="single" collapsible className="w-full space-y-4" defaultValue={accordion[0].title}>
             {accordion.map(item => {
                 const Icon = iconMap[item.icon];
@@ -185,9 +198,9 @@ export default function ProjectPage() {
                         </AccordionTrigger>
                         <AccordionContent className="px-6 pb-6 pt-0">
                           <div className="border-l-2 border-primary pl-6 ml-3">
-                            <p className="text-muted-foreground leading-relaxed whitespace-pre-line">
+                            <ReactMarkdown className="text-muted-foreground leading-relaxed whitespace-pre-line">
                                 {item.content}
-                            </p>
+                            </ReactMarkdown>
                           </div>
                         </AccordionContent>
                     </AccordionItem>
@@ -305,7 +318,7 @@ export default function ProjectPage() {
                     ))}
                   </div>
                 </CardHeader>
-                <CardContent className="flex-grow space-y-4">
+                <CardContent className="flex-grow pt-6 space-y-4">
                     <div>
                         <h4 className='font-semibold text-primary'>Problem Addressed</h4>
                         <p className='text-sm text-muted-foreground whitespace-pre-line'>{rec.problem}</p>
@@ -318,18 +331,6 @@ export default function ProjectPage() {
                         <h4 className='font-semibold text-primary'>Expected Impact</h4>
                         <p className='text-sm text-muted-foreground whitespace-pre-line'>{rec.impact}</p>
                     </div>
-                    {rec.implementationComplexity && (
-                         <div>
-                            <h4 className='font-semibold text-primary'>Implementation Complexity</h4>
-                            <p className='text-sm text-muted-foreground whitespace-pre-line'>{rec.implementationComplexity}</p>
-                        </div>
-                    )}
-                    {rec.timeline && (
-                         <div>
-                            <h4 className='font-semibold text-primary'>Timeline</h4>
-                            <p className='text-sm text-muted-foreground whitespace-pre-line'>{rec.timeline}</p>
-                        </div>
-                    )}
                 </CardContent>
               </Card>
             ))}
@@ -353,7 +354,6 @@ export default function ProjectPage() {
                         <CardContent className="space-y-4">
                             <p className="text-3xl font-bold text-primary">{metric.value}</p>
                             <p className="text-sm text-muted-foreground">{metric.details}</p>
-                            <p className='text-xs text-muted-foreground/80 whitespace-pre-line'>{metric.subValue}</p>
                         </CardContent>
                     </Card>
                 ))}
@@ -380,7 +380,7 @@ export default function ProjectPage() {
                     <CardHeader>
                         <CardTitle>Measurement Framework</CardTitle>
                     </CardHeader>
-                    <CardContent>
+                    <CardContent className="pt-6">
                         <p className="text-sm text-muted-foreground whitespace-pre-line">{metrics.framework}</p>
                     </CardContent>
                 </Card>
@@ -452,7 +452,7 @@ export default function ProjectPage() {
                       <CardHeader>
                           <CardTitle className="text-amber-500">🏆 {outcome.achievement}</CardTitle>
                       </CardHeader>
-                      <CardContent className="space-y-6">
+                      <CardContent className="pt-6 space-y-6">
                            <div>
                               <h3 className="font-semibold text-primary mb-2">Key Deliverables</h3>
                               <ul className="list-disc list-inside text-sm text-muted-foreground space-y-1">
@@ -485,7 +485,7 @@ export default function ProjectPage() {
                   <AlertTriangle className="w-6 h-6 text-primary" />
                   <CardTitle className="text-xl">{tradeoff.title}</CardTitle>
                 </CardHeader>
-                <CardContent className="space-y-4">
+                <CardContent className="pt-6 space-y-4">
                   <div>
                     <h4 className="font-semibold text-primary mb-2">Potential Challenge</h4>
                     <p className="text-sm text-muted-foreground">{tradeoff.potentialChallenge}</p>
@@ -546,5 +546,3 @@ export default function ProjectPage() {
     </>
   );
 }
-
-    
