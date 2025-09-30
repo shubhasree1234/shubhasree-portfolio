@@ -48,7 +48,10 @@ export type ProjectDetails = {
   accordion: AccordionItemData[];
   discoveries: {
     title: string;
-    items: string[];
+    points: {
+      title: string;
+      description: string;
+    }[];
   }[];
   recommendations: {
     title:string;

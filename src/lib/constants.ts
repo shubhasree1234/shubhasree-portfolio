@@ -66,9 +66,30 @@ export const PROJECTS_DATA: Project[] = [
         { title: 'Success Metrics Definition', subtitle: 'Established KPIs to measure solution effectiveness', icon: 'BarChart3', content: 'Established a set of key performance indicators (KPIs) to measure the impact of the proposed changes, including user engagement, retention rates, and conversion metrics.' },
       ],
       discoveries: [
-        { title: 'User Insights', items: ['Users value concise, accurate answers.', 'Lack of trust in AI is a major hurdle.', 'Onboarding needs to be more intuitive.'] },
-        { title: 'Product Strengths', items: ['High-quality, cited answers.', 'Ad-free, focused experience.', 'Innovative "Focus" feature.'] },
-        { title: 'Growth Opportunities', items: ['Enhance mobile experience.', 'Introduce personalization features.', 'Target academic and research verticals.'] },
+        { 
+          title: 'User Insights', 
+          points: [
+            { title: "Who's Using It", description: 'Key user personas from casual browsers to power users' },
+            { title: "Core Value Prop", description: 'What users truly value about the product' },
+            { title: "Pain Points", description: 'Primary friction areas in user experience' },
+          ] 
+        },
+        { 
+          title: 'Product Strengths', 
+          points: [
+            { title: "What I Loved", description: 'Standout features like UX design, speed, user understanding' },
+            { title: "Competitive Advantages", description: 'Unique positioning in the AI search market' },
+            { title: "User Satisfaction Drivers", description: 'Features that create the most user value' },
+          ] 
+        },
+        { 
+          title: 'Growth Opportunities', 
+          points: [
+            { title: "User Acquisition", description: 'Strategies to scale user base' },
+            { title: "Usage Optimization", description: 'Methods to increase user engagement' },
+            { title: "Revenue Enhancement", description: 'Approaches to improve monetization' },
+          ]
+        },
       ],
       recommendations: [
         { title: 'Strategy 1: Onboarding Revamp', description: 'Create a guided tour for new users to explain core features and build initial trust.' },

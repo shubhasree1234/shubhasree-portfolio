@@ -5,7 +5,7 @@ import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
-import { ArrowLeft, ArrowUpRight, BarChart, CheckCircle, Lightbulb, Search, Target, Users, AlertTriangle, Rocket, DraftingCompass, BarChart3 } from 'lucide-react';
+import { ArrowLeft, ArrowUpRight, BarChart, CheckCircle, Lightbulb, Search, Target, Users, AlertTriangle, Rocket, DraftingCompass, BarChart3, TrendingUp } from 'lucide-react';
 import { CtaSection } from '@/components/cta-section';
 import type { AccordionItemData } from '@/lib/types';
 import { cn } from '@/lib/utils';
@@ -173,22 +173,25 @@ export default function ProjectPage({ params }: ProjectPageProps) {
       </section>
 
       {/* Discoveries */}
-      <section className="py-16 md:py-24 bg-card/50">
+      <section className="py-16 md:py-24 bg-background">
         <div className="container">
-          <h2 className="text-3xl font-bold tracking-tighter mb-12 text-center">Key Discoveries</h2>
+          <div className="flex items-center gap-3 mb-12">
+            <TrendingUp className="w-8 h-8 text-primary"/>
+            <h2 className="text-3xl font-bold tracking-tighter">What I Discovered</h2>
+          </div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {discoveries.map(discovery => (
-              <Card key={discovery.title}>
-                <CardHeader className='flex-row items-center gap-4'>
-                    {discovery.title === "User Insights" && <Users className="w-8 h-8 text-primary"/>}
-                    {discovery.title === "Product Strengths" && <CheckCircle className="w-8 h-8 text-primary"/>}
-                    {discovery.title === "Growth Opportunities" && <Lightbulb className="w-8 h-8 text-primary"/>}
+              <Card key={discovery.title} className="bg-card/50">
+                <CardHeader>
                     <CardTitle>{discovery.title}</CardTitle>
                 </CardHeader>
-                <CardContent>
-                  <ul className="space-y-2 list-disc list-inside text-muted-foreground">
-                    {discovery.items.map(item => <li key={item}>{item}</li>)}
-                  </ul>
+                <CardContent className="space-y-4">
+                  {discovery.points.map(point => (
+                    <div key={point.title}>
+                      <h4 className="font-semibold text-foreground mb-1">{point.title}</h4>
+                      <p className="text-sm text-muted-foreground">{point.description}</p>
+                    </div>
+                  ))}
                 </CardContent>
               </Card>
             ))}
