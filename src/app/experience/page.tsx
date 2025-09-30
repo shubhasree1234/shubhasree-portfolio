@@ -93,42 +93,44 @@ export default function ExperiencePage() {
             {/* Current Focus */}
             <section className="py-16 md:py-24">
                 <div className="container">
-                    <h2 className="text-3xl md:text-4xl font-bold tracking-tighter mb-12 text-center">Current Focus & Interests</h2>
-                    <p className="text-muted-foreground leading-relaxed max-w-4xl mx-auto text-center mb-12">I am committed to lifelong learning and staying at the forefront of technology and product innovation. My current efforts are concentrated on bridging the gap between advanced AI capabilities and user-friendly product experiences.</p>
-                    <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
-                        <Card className="h-full flex flex-col">
-                            <CardHeader className="flex-row items-center gap-3">
-                                <BrainCircuit className="w-6 h-6 text-primary"/>
-                                <CardTitle className="text-lg">Learning Goals</CardTitle>
-                            </CardHeader>
-                            <CardContent className="flex-grow">
-                                <ul className="text-muted-foreground space-y-2">
-                                    <li>Advanced LLM Applications</li>
-                                    <li>Product Launch Strategy</li>
-                                    <li>Scalable System Design</li>
-                                </ul>
-                            </CardContent>
-                        </Card>
-                        <Card className="h-full flex flex-col">
-                            <CardHeader className="flex-row items-center gap-3">
-                                <Lightbulb className="w-6 h-6 text-primary"/>
-                                <CardTitle className="text-lg">Areas of Interest</CardTitle>
-                            </CardHeader>
-                            <CardContent className="flex-grow">
-                                 <ul className="text-muted-foreground space-y-2">
-                                    <li>AI-native SaaS products</li>
-                                    <li>Personalized EdTech</li>
-                                    <li>Data Privacy in AI</li>
-                                </ul>
-                            </CardContent>
-                        </Card>
-                        <Card className="bg-primary/10 text-center h-full flex flex-col justify-center">
-                            <CardContent className="pt-6">
-                                <CheckCircle className="w-16 h-16 text-primary mx-auto mb-4"/>
-                                <h3 className="text-2xl font-bold mb-2">Open to Collaboration</h3>
-                                <p className="text-muted-foreground">Actively seeking new challenges and opportunities where I can apply my skills in data science and product management to create meaningful impact.</p>
-                            </CardContent>
-                        </Card>
+                    <div className="max-w-4xl mx-auto text-center">
+                        <h2 className="text-3xl md:text-4xl font-bold tracking-tighter mb-12">Current Focus & Interests</h2>
+                        <p className="text-muted-foreground leading-relaxed mb-12">I am committed to lifelong learning and staying at the forefront of technology and product innovation. My current efforts are concentrated on bridging the gap between advanced AI capabilities and user-friendly product experiences.</p>
+                        <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 text-left">
+                            <Card className="h-full flex flex-col">
+                                <CardHeader className="flex-row items-center gap-3">
+                                    <BrainCircuit className="w-6 h-6 text-primary"/>
+                                    <CardTitle className="text-lg">Learning Goals</CardTitle>
+                                </CardHeader>
+                                <CardContent className="flex-grow">
+                                    <ul className="text-muted-foreground space-y-2 text-base">
+                                        <li>Advanced LLM Applications</li>
+                                        <li>Product Launch Strategy</li>
+                                        <li>Scalable System Design</li>
+                                    </ul>
+                                </CardContent>
+                            </Card>
+                            <Card className="h-full flex flex-col">
+                                <CardHeader className="flex-row items-center gap-3">
+                                    <Lightbulb className="w-6 h-6 text-primary"/>
+                                    <CardTitle className="text-lg">Areas of Interest</CardTitle>
+                                </CardHeader>
+                                <CardContent className="flex-grow">
+                                     <ul className="text-muted-foreground space-y-2 text-base">
+                                        <li>AI-native SaaS products</li>
+                                        <li>Personalized EdTech</li>
+                                        <li>Data Privacy in AI</li>
+                                    </ul>
+                                </CardContent>
+                            </Card>
+                            <Card className="bg-primary/10 text-center h-full flex flex-col justify-center">
+                                <CardContent className="pt-6">
+                                    <CheckCircle className="w-16 h-16 text-primary mx-auto mb-4"/>
+                                    <h3 className="text-2xl font-bold mb-2">Open to Collaboration</h3>
+                                    <p className="text-muted-foreground text-base">Actively seeking new challenges and opportunities where I can apply my skills in data science and product management to create meaningful impact.</p>
+                                </CardContent>
+                            </Card>
+                        </div>
                     </div>
                 </div>
             </section>
