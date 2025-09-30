@@ -169,106 +169,154 @@ export const PROJECTS_DATA: Project[] = [
     tools: 'Figma, Notion, Canva',
     details: {
       subtitle: 'Growth Strategy Hackathon - Winning Entry',
-      challenge: "How might we expand ReachifyMe's user base by 40% in 3 months through a strategic GTM playbook?",
-      briefDescription: "As a Growth Product Manager, designed a comprehensive GTM strategy to scale user acquisition targeting Micro SMEs and content creators through LinkedIn-first channels, resulting in a winning hackathon submission.",
-      summary: "ReachifyMe is an AI-powered LinkedIn content platform designed for early-stage startups and Micro SMEs. Within 3 months, it has acquired 4,000+ free users and 200+ paid users. The company now aims to scale growth by increasing user acquisition through a high-impact GTM strategy.",
+      challenge: "How might we drive discovery and conversion within Micro SMEs, solopreneurs, and creators unfamiliar with AI tools using a lean, scalable GTM motion?",
+      briefDescription: "Designed a comprehensive GTM strategy to scale ReachifyMe's user base by 40% in 3 months. Created persona-led playbook with tiered pricing, multi-channel acquisition strategy, and measurable KPIs. Winning submission for GenAI Hackathon.",
+      summary: "ReachifyMe is an AI-powered LinkedIn content platform designed for early-stage startups and Micro SMEs. Within 3 months, it acquired 4,000+ free users and 200+ paid users. As Growth Product Manager, I designed a GTM strategy to expand the user base by 40% in 3 months targeting Micro SMEs and content creators through LinkedIn-first acquisition channels.",
       skillsDemonstrated: ['Competitor Analysis', 'Customer Journey Map', 'Funnel Analytics', 'GTM Strategies', 'Market Analysis', 'Personas', 'Product Launch', 'Product Roadmap', 'SWOT Analysis', 'Success Metrics', 'User Segmentation'],
       toolsUsed: ['Figma', 'Notion', 'Canva'],
+      context: "ReachifyMe helps users generate personalized LinkedIn posts, carousels, and images using AI through user-defined prompts, trending topics, and deep SME profile understanding.\n\nCurrent traction: 4,000+ free users and 200+ paid accounts (₹7,500/year) in 3 months.\n\nDespite early momentum, visibility gaps existed among target users, creating opportunity for strategic GTM expansion.",
+      marketLandscape: "- 22% YoY increase in solopreneur LinkedIn content creation\n- 60% of SME founders use LinkedIn for lead generation\n- AI tools for LinkedIn remain under-penetrated in emerging markets\n- Significant whitespace opportunity with hyper-targeted approach",
       accordion: [
-        { title: 'Understanding ReachifyMe & Market Context', subtitle: 'Product deep dive and market analysis', icon: 'Search', content: 'Product Overview: AI-powered LinkedIn content creation platform. Target: Micro SMEs, early-stage startups, solopreneurs. Features: Personalized posts, carousels, images via AI. Leverages user prompts, trending topics, SME profile understanding. Current Traction: 4,000+ free trial users, 200+ paid annual accounts (₹7,500/year), achieved in just 3 months. Market Landscape: 22% YoY increase in solopreneur LinkedIn content, 60% of SME founders use LinkedIn for lead generation, AI tools remain under-penetrated in emerging markets. Opportunity to own whitespace with targeted approach.' },
-        { title: 'Target User Segmentation', subtitle: 'Identified key personas to drive growth', icon: 'Users', content: "The Solo Hustler: Freelancer/Consultant scaling personal brand. Pain point: Time-consuming content creation. Goal: Consistent LinkedIn presence. The Scrappy Founder: Micro SME driving inbound leads. Pain point: Limited marketing resources. Goal: Professional content without hiring. The Content Newbie: Creator experimenting with LinkedIn influence. Pain point: Lack of content strategy knowledge. Goal: Quick wins to build confidence." },
-        { title: 'Consumer Journey Mapping', subtitle: 'Mapped user journey and identified friction points', icon: 'Map', content: "Journey Stages: Discovery → Trial → Engagement → Conversion → Referral. Pain Points Identified: Friction at first content generation experience, limited post-trial conversion rates, lack of perceived differentiation from competitors, unclear value proposition for paid tiers." },
-        { title: 'Solution Development & Strategy', subtitle: 'Comprehensive GTM playbook with tiered approach', icon: 'Lightbulb', content: 'Product Roadmap Recommendations: Introduce "Creator Starter Plan" (₹299/mo) for low-commitment entry, A/B test onboarding nudges based on persona behavior, launch LinkedIn Creator Challenge for viral content. Pricing Strategy: Shift from flat pricing to tiered model. ₹299/mo: Solo Starter, ₹7,500/year: Pro+ SME Access. Monthly billing for frictionless entry. Marketing Strategy: Creator-led webinars and workshops, referral rewards + community badges, LinkedIn growth loop via viral carousel templates. Sales Strategy: Education-first vs. direct selling, re-engagement campaigns for trial drop-offs, email flows segmented by persona behavior.' },
+        { title: 'Understanding the Company & Market', subtitle: 'Product overview and market opportunity analysis', icon: 'Search', content: "Conducted comprehensive analysis of ReachifyMe's positioning in the AI content creation space. Identified that LinkedIn saw explosive growth in professional content creation, yet AI tools remained under-adopted among target segments. Analyzed competitive landscape including major players and niche AI search tools. Mapped market trends showing rising solopreneur economy and increasing AI tool curiosity among SMEs." },
+        { title: 'Target User Segmentation', subtitle: 'Identifying and categorizing key user personas', icon: 'Users', content: "Identified three primary user segments:\n\nThe Solo Hustler - Freelancers and consultants scaling their personal brand on LinkedIn\n\nThe Scrappy Founder - Micro SME leaders looking to drive inbound leads without large marketing budgets\n\nThe Content Newbie - Creators experimenting with LinkedIn influence who lack content strategy expertise\n\nEach persona mapped across pain points, goals, content habits, and pricing sensitivity to inform GTM tactics." },
+        { title: 'Consumer Journey Mapping', subtitle: 'End-to-end user experience and friction points', icon: 'Map', content: "Mapped complete user journey across five stages: Discovery → Trial → Engagement → Conversion → Referral\n\nIdentified critical pain points:\n- Friction at first content generation experience causing drop-offs\n- Limited post-trial conversion indicating unclear value proposition\n- Lack of perceived differentiation from competitors\n- No clear upgrade path or pricing flexibility\n\nThese insights drove product roadmap and pricing strategy recommendations." },
+        { title: 'GTM Strategy Development', subtitle: 'Comprehensive go-to-market playbook', icon: 'Rocket', content: "Developed multi-faceted GTM strategy including:\n\nProduct Roadmap:\n- Introduction of \"Creator Starter Plan\" at ₹299/month for low-commitment entry\n- A/B testing of onboarding nudges based on persona behavior\n- Launch of LinkedIn Creator Challenge to drive viral content and engagement\n\nPricing Strategy:\n- Shifted from flat ₹7,500/year pricing to tiered model\n- Solo Starter: ₹299/month for freelancers\n- Pro+ SME Access: ₹7,500/year for businesses\n- Added monthly billing option for frictionless entry\n\nMarketing Strategy:\n- Creator-led webinars showcasing platform capabilities\n- Referral rewards program with community badges\n- LinkedIn growth loop leveraging viral carousel templates\n\nSales Strategy:\n- Education-first approach versus direct selling\n- Targeted re-engagement for trial drop-offs\n- Email flows segmented by persona behavior patterns" },
       ],
-      discoveries: [
+       discoveries: [
         { 
           title: 'User Insights', 
           points: [
-            { title: "Who's Using It", description: 'Solopreneurs scaling personal brands, Micro SME founders seeking visibility, Content creators entering LinkedIn space' },
-            { title: "Core Value Prop", description: "AI-powered content generation saves 80% time, Personalized to user's industry and voice, Built-in trending topic suggestions" },
-            { title: "Pain Points", description: 'High learning curve for AI tools, Uncertainty about content quality, Price sensitivity among target users' },
+            { title: "Who's Using It", description: "Solopreneurs, freelancers, and consultants looking to scale personal brands. Micro SME founders seeking cost-effective lead generation. Content creators entering the LinkedIn professional space." },
+            { title: "Core Value Proposition", description: "Platform saves 80% of content creation time through AI-powered personalization. Generates posts aligned to user's industry, voice, and goals. Provides trending topic suggestions eliminating content ideation friction." },
+            { title: "Pain Points", description: "Learning curve for AI tool adoption. Uncertainty about AI-generated content quality. Price sensitivity among bootstrapped startups and solopreneurs. Need for quick wins to justify investment." },
           ] 
         },
         { 
           title: 'Product Strengths', 
           points: [
-            { title: "What I Loved", description: 'Fast onboarding process, Relevant AI content prompts, Proven early traction (4K+ users in 3 months)' },
-            { title: "Competitive Advantages", description: 'LinkedIn-first focus vs. multi-platform tools, SME-specific content understanding, Community-driven template library' },
-            { title: "User Satisfaction Drivers", description: 'Time savings on content creation, Improved LinkedIn engagement metrics, Professional-quality output' },
+            { title: "What I Loved", description: "Fast, intuitive onboarding process requiring minimal setup. Highly relevant AI content prompts demonstrating strong SME understanding. Proven early traction with 4,000+ users in just 3 months showing product-market fit." },
+            { title: "Competitive Advantages", description: "LinkedIn-first focus versus multi-platform generalist tools. Deep SME-specific content understanding and personalization. Community-driven template library providing immediate value." },
+            { title: "User Satisfaction Drivers", description: "Significant time savings on repetitive content tasks. Measurable improvements in LinkedIn engagement metrics. Professional-quality output matching personal voice and brand." },
           ] 
         },
         { 
           title: 'Growth Opportunities', 
           points: [
-            { title: "User Acquisition", description: 'Untapped solopreneur market, Rising AI tool adoption, LinkedIn\'s growing creator economy' },
-            { title: "Usage Optimization", description: 'Increase DAU/MAU ratio, Improve trial-to-paid conversion, Enhance viral coefficient' },
-            { title: "Revenue Enhancement", description: 'Tiered pricing flexibility, Annual vs. monthly optimization, Add-on feature monetization' },
+            { title: "User Acquisition", description: "Untapped solopreneur market showing 22% YoY growth. Rising AI tool adoption creating favorable market conditions. LinkedIn's expanding creator economy providing distribution channel." },
+            { title: "Usage Optimization", description: "Increase DAU/MAU ratio through habit-forming features. Improve trial-to-paid conversion with tiered pricing. Enhance viral coefficient through referral programs and challenges." },
+            { title: "Revenue Enhancement", description: "Tiered pricing creating multiple entry points and upgrade paths. Optimized annual versus monthly billing for different user segments. Potential for add-on feature monetization and enterprise tier." },
           ]
         },
       ],
       recommendations: [
         { 
-          title: 'Tiered Pricing Model', 
-          type: 'High Impact - Quick Win',
+          title: 'Tiered Pricing Model',
+          priority: 'High Impact - Quick Win',
           tags: ['High Impact', 'Medium Effort'],
-          problem: 'Flat pricing (₹7,500/year only) creates barrier to entry and limits market segments',
-          solution: 'Launch ₹299/mo "Solo Starter" tier. Maintain ₹7,500/year Pro+ tier. Add monthly billing option for flexibility.',
-          impact: '35% increase in trial-to-paid conversion. Broaden market reach to price-sensitive users. Reduce upfront commitment friction.',
-          extra: { type: 'Implementation Timeline', value: '2-3 weeks (pricing update, payment gateway integration)' }
+          problem: 'Flat ₹7,500 annual pricing creates barrier to entry and limits addressable market segments. Price-sensitive users unable to try paid features. No flexibility for users wanting monthly commitment.',
+          solution: "Launch three-tier pricing structure:\n- Solo Starter: ₹299/month for individual creators\n- Pro+: ₹7,500/year for established professionals\n- Enterprise: Custom pricing for agencies (future)\n\nAdd monthly billing option across all tiers for flexibility.",
+          impact: '35% increase in trial-to-paid conversion rate. Broader market reach capturing price-sensitive segments. Reduced perceived risk with lower upfront commitment.',
+          extra: { type: 'Timeline', value: '2-3 weeks' },
+          implementationComplexity: 'Medium - requires payment gateway integration, billing system updates, and migration path for existing users.'
         },
         { 
-          title: 'LinkedIn Creator Challenge', 
-          type: 'Medium Impact - Strategic',
+          title: 'LinkedIn Creator Challenge',
+          priority: 'Medium Impact - Strategic',
           tags: ['Medium Impact', 'High Effort'],
-          problem: 'Low brand awareness and viral coefficient among target users',
-          solution: 'Monthly LinkedIn content challenge. Leaderboard with community recognition. Viral carousel templates as challenge prompts. Referral rewards for participation.',
-          impact: '50% increase in organic user acquisition. Boost viral coefficient from 0.2 to 0.8. Strengthen community engagement.',
-          extra: { type: 'Implementation Timeline', value: '6-8 months for full implementation' }
+          problem: 'Low brand awareness in target market. Minimal viral coefficient limiting organic growth. Need for community engagement and user-generated content.',
+          solution: 'Monthly LinkedIn content challenge with leaderboard, community recognition, and prizes. Viral carousel templates as challenge prompts. Referral rewards for participation and sharing. Gamification elements driving engagement.',
+          impact: '50% increase in organic user acquisition. Boost viral coefficient from 0.2 to 0.8. Strengthen community bonds and platform stickiness. Generate authentic user testimonials and case studies.',
+          extra: { type: 'Timeline', value: '6-8 months for full implementation' },
+          implementationComplexity: 'High - requires platform development, community management, prize fulfillment, and ongoing content creation.'
         },
         { 
-          title: 'Persona-Based Onboarding', 
-          type: 'Long-term - Transformative',
+          title: 'Persona-Based Onboarding',
+          priority: 'Long-term Transformative',
           tags: ['High Impact', 'High Effort'],
-          problem: "Generic onboarding doesn't address specific user needs, causing drop-offs",
-          solution: 'Customized onboarding flows per persona. A/B test onboarding nudges. Progressive disclosure of features. Quick-win content generation in first session.',
-          impact: '25% reduction in first-week churn. Improved feature adoption rates. Higher user satisfaction scores.',
-          extra: { type: 'Implementation Timeline', value: '3-4 months (UX design, development, testing)' }
+          problem: "Generic onboarding fails to address specific user needs causing early drop-offs. Users don't discover features relevant to their goals. First-time experience doesn't create immediate value perception.",
+          solution: 'Customized onboarding flows per identified persona. A/B test different onboarding nudges and feature introductions. Progressive disclosure of advanced features. Ensure quick-win content generation in first session.',
+          impact: '25% reduction in first-week churn rate. Higher feature adoption and engagement. Improved user satisfaction scores. Better conversion through relevant feature discovery.',
+          extra: { type: 'Timeline', value: '3-4 months' },
+          implementationComplexity: 'High - requires UX research, design of multiple flows, development, and extensive testing.'
         },
       ],
+      swot: {
+        strengths: ["Fast, intuitive onboarding experience", "Relevant AI content prompts showing SME understanding", "Proven early traction (4K+ users in 3 months)", "LinkedIn-first positioning in growing market"],
+        weaknesses: ["Limited brand awareness in target segments", "Flat pricing structure lacking flexibility", "Minimal differentiation in crowded AI tools market", "High customer acquisition cost relative to pricing"],
+        opportunities: ["Rising solopreneur economy (22% YoY growth)", "High AI curiosity and adoption momentum", "Under-penetrated emerging markets", "LinkedIn's expanding creator tools ecosystem"],
+        threats: ["Larger platforms (LinkedIn, Buffer) launching competing features", "Commoditization of LinkedIn automation tools", "Intense competition from established players", "Pricing pressure from free alternatives"]
+      },
       metrics: {
         primary: [
-          { title: 'User Acquisition', details: 'MAU growth rate, user retention, cohort analysis', value: '25% monthly growth', subValue: '3-Month Goal: 6,000+ users (40% increase)' },
-          { title: 'Engagement', details: 'Session duration, queries per session, feature adoption, DAU/MAU ratio', value: '40% increase', subValue: 'Success Indicator: DAU/MAU > 0.30' },
-          { title: 'Satisfaction', details: 'NPS score, user feedback ratings, support ticket volume', value: 'NPS > 50', subValue: 'Success Indicator: < 5% churn rate' },
+          { title: 'User Acquisition', details: 'Target: 25% monthly growth', value: '6,000+ users in 3 months', subValue: 'Measures: MAU growth rate, user retention, cohort analysis\nGoal: 6,000+ users in 3 months (40% increase from 4,000 baseline)' },
+          { title: 'Engagement', details: 'Target: 40% increase', value: 'DAU/MAU > 0.30', subValue: 'Measures: Session duration, queries per session, feature adoption rate, DAU/MAU ratio\nSuccess indicator: DAU/MAU exceeds 0.30' },
+          { title: 'Satisfaction', details: 'Target: NPS > 50', value: 'Churn < 5%', subValue: 'Measures: Net Promoter Score, user feedback ratings, support ticket volume\nSuccess indicator: Churn rate below 5%' },
         ],
         secondary: [
-          { title: 'Conversion', details: 'Free to paid conversion rate', value: '8% trial-to-paid', subValue: 'Current: ~5% (200/4000)' },
-          { title: 'Efficiency', details: 'Content generation speed, search accuracy, system uptime', value: '<2s response', subValue: 'Goal: 99.5% uptime' },
-          { title: 'Growth', details: 'Viral coefficient, organic growth, referral program participation', value: '15% referral rate', subValue: 'Goal: Viral coefficient > 0.5' },
+          { title: 'Conversion', details: 'Target: 8% trial-to-paid conversion', value: 'from ~5%', subValue: 'Expected improvement with tiered pricing strategy' },
+          { title: 'Efficiency', details: 'Target: <2s content generation response time', value: '99.5% Uptime', subValue: 'Measures: Query resolution speed, search accuracy, system uptime\nGoal: 99.5% platform availability' },
+          { title: 'Growth', details: 'Target: 15% referral rate', value: 'v > 0.5', subValue: 'Measures: Viral coefficient, organic growth percentage, referral program participation\nGoal: Viral coefficient above 0.5' },
         ],
+        framework: "- 30/60/90-day measurement cycles\n- Real-time dashboard tracking key metrics\n- Weekly metric reviews with stakeholder updates\n- Monthly strategy adjustments based on performance"
       },
       tradeoffs: [
         {
-          title: 'Technical Implementation',
-          pitfall: 'Tiered pricing requires payment gateway updates and billing infrastructure changes',
-          mitigation: 'Phased rollout starting with monthly billing, parallel testing environment, gradual migration of existing users.',
+          title: 'Technical Constraints',
+          potentialChallenge: 'Tiered pricing requires payment system infrastructure changes and billing automation updates.',
+          mitigation: 'Phased rollout starting with monthly billing option. Parallel testing environment before full migration. Gradual transition plan for existing paid users.',
+          pitfall: '',
         },
         {
           title: 'Market Competition',
-          pitfall: 'Larger platforms (LinkedIn, Buffer) launching competing features',
-          mitigation: 'Focus on niche differentiation (SME-specific AI), build strong community moat, rapid iteration based on user feedback.',
+          potentialChallenge: 'Larger platforms like LinkedIn or Buffer could launch competing AI features with distribution advantages.',
+          mitigation: 'Focus on niche differentiation for SME-specific needs. Build strong community moat through engagement programs. Maintain rapid iteration cycle based on user feedback. Establish thought leadership in SME content space.',
+          pitfall: '',
         },
         {
           title: 'User Education',
-          pitfall: 'Target users may resist AI adoption or find tools complex',
-          mitigation: 'Extensive onboarding education, quick-win first experience, video tutorials and templates, responsive customer support.',
+          potentialChallenge: 'Target users may resist AI adoption or find tools too complex, limiting conversion rates.',
+          mitigation: 'Comprehensive onboarding education with video tutorials. Quick-win first experience demonstrating immediate value. Responsive customer support for troubleshooting. Template library reducing learning curve.',
+          pitfall: '',
         },
         {
           title: 'Resource Constraints',
-          pitfall: 'Limited marketing budget for rapid user acquisition',
-          mitigation: 'Prioritize organic and viral growth, community-led acquisition, strategic influencer partnerships, performance-based marketing spend.',
+          potentialChallenge: 'Limited marketing budget restricts ability to compete with well-funded competitors on paid acquisition.',
+          mitigation: 'Prioritize organic and viral growth strategies. Community-led acquisition through referral programs. Strategic influencer partnerships for credibility. Performance-based marketing with clear ROI targets.',
+          pitfall: '',
         },
       ],
+      businessModel: {
+        keyActivities: ["AI content generation engine development", "User onboarding automation", "Community management and engagement"],
+        valueProposition: ["Simplify LinkedIn content creation for non-creators", "Save 80% time on content generation", "Deliver professional-quality AI-powered posts matching personal brand"],
+        customerSegments: ["Micro SMEs seeking lead generation", "Solopreneurs building personal brands", "Content creators entering professional space"],
+        channels: ["LinkedIn organic content and engagement", "Referral and community programs", "Creator-led webinars", "Influencer partnerships"],
+        revenueStreams: ["Subscription-based model with tiered pricing", "Monthly and annual billing options", "Future enterprise tier for agencies"],
+        keyMetrics: ["Trial to paid conversion rate", "Customer acquisition cost vs. lifetime value", "Viral coefficient and organic growth", "Revenue per customer segment"],
+      },
+      outcome: {
+        achievement: "Winner of GenAI Hackathon for most effective and cost-efficient GTM strategy.",
+        deliverables: [
+          "Created comprehensive persona-led GTM playbook tailored to LinkedIn-first audiences",
+          "Outlined detailed 3-month growth sprint targeting 40% user base increase",
+          "Delivered scalable frameworks for product positioning, pricing, and funnel optimization",
+          "Developed tiered pricing strategy with accessible ₹299/month entry point",
+          "Designed multi-channel acquisition strategy with measurable KPIs and success metrics"
+        ],
+        projectedImpact: [
+          "User Growth: 40% increase (4,000 to 6,000+ users in 3 months)",
+          "Conversion Rate: Improvement from 5% to 8% trial-to-paid",
+          "Revenue Growth: 60% increase through tiered pricing adoption",
+          "CAC Reduction: 30% decrease through organic and referral channels",
+          "Market Positioning: Establish thought leadership in SME LinkedIn content space"
+        ]
+      },
+      methodology: "Exploring Company Overview → Understanding Problem Statement → Analyzing Market Trends → Conducting Competitive Analysis → Identifying Consumer Segments → Focusing on Early Adopters → Defining User Personas → Mapping Consumer Journey → Drafting Product Roadmap → Determining Key Metrics → Outlining Solution & Unit Economics → Setting Product Launch Timeline → GTM Pricing Strategy → External Marketing Plan → Sales Strategy & Budget → Designing Sales Funnel → Developing Business Canvas Model → Identifying Competitive Advantage → Conducting SWOT Analysis",
+      externalLinks: {
+        title: "View Full Case Study",
+        description: "Access the complete GTM strategy presentation with detailed financial projections, persona research, competitive analysis, and execution roadmap.",
+        url: "https://www.canva.com/design/DAGaZOcBIaA/Lm42bnbzkhUXmUyA-zzJyw/edit",
+        feedbackEmail: "shubhasree.sarkar3103@gmail.com"
+      },
       ctaUrl: 'https://www.canva.com/design/DAGaZOcBIaA/Lm42bnbzkhUXmUyA-zzJyw/edit',
     }
   },

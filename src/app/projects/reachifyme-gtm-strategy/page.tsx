@@ -1,0 +1,550 @@
+import { notFound } from 'next/navigation';
+import Link from 'next/link';
+import { PROJECTS_DATA } from '@/lib/constants';
+import { Badge } from '@/components/ui/badge';
+import { Button } from '@/components/ui/button';
+import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
+import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
+import { ArrowLeft, ArrowUpRight, BarChart, CheckCircle, Lightbulb, Search, Target, Users, AlertTriangle, Rocket, DraftingCompass, BarChart3, TrendingUp, Info, MapIcon, Trophy, Briefcase, FileText } from 'lucide-react';
+import { CtaSection } from '@/components/cta-section';
+import type { AccordionItemData } from '@/lib/types';
+import { cn } from '@/lib/utils';
+import Image from 'next/image';
+
+const iconMap: Record<AccordionItemData['icon'], React.ElementType> = {
+  Search,
+  Users,
+  AlertTriangle,
+  Rocket,
+  DraftingCompass,
+  BarChart3,
+  Map: MapIcon,
+  Lightbulb,
+};
+
+export default function ProjectPage() {
+  const slug = 'reachifyme-gtm-strategy';
+  const project = PROJECTS_DATA.find(p => p.slug === slug);
+
+  if (!project || !project.details) {
+    notFound();
+  }
+
+  const { title, category, duration, details } = project;
+  const { 
+    subtitle, 
+    challenge, 
+    briefDescription, 
+    summary, 
+    skillsDemonstrated, 
+    toolsUsed, 
+    accordion, 
+    discoveries, 
+    recommendations, 
+    metrics, 
+    tradeoffs, 
+    ctaUrl,
+    context,
+    marketLandscape,
+    swot,
+    businessModel,
+    outcome,
+    methodology,
+    externalLinks
+  } = details;
+
+  const isReachify = slug === 'reachifyme-gtm-strategy';
+
+  return (
+    <>
+      {/* Breadcrumb and Header */}
+      <section className="pt-8">
+        <div className="container">
+          <div className="mb-8 flex justify-between items-center">
+            <div className="text-sm text-muted-foreground">
+                <Link href="/" className="hover:text-primary">Home</Link>
+                {' / '}
+                <Link href="/projects" className="hover:text-primary">Projects</Link>
+                {' / '}
+                <span className="text-foreground">{title}</span>
+            </div>
+             <Button variant="ghost" asChild>
+              <Link href="/projects">
+                <ArrowLeft className="mr-2 h-4 w-4" />
+                Back to Projects
+              </Link>
+            </Button>
+          </div>
+          <div className="text-center">
+            {isReachify && (
+              <Badge className='bg-amber-500 text-black mb-4'>
+                <Trophy className='w-4 h-4 mr-2'/> 🏆 WINNER
+              </Badge>
+            )}
+            <h1 className="text-4xl md:text-5xl font-bold tracking-tighter mt-4">{title}</h1>
+            <p className="mt-2 text-sm text-muted-foreground">{duration}</p>
+          </div>
+        </div>
+      </section>
+
+      {/* Project Logo/Image */}
+      <section className="py-4">
+        <div className="container flex justify-center">
+             <Image src="/reachifyme_hero.png" alt="ReachifyMe Screenshot" width={800} height={450} className="rounded-lg shadow-lg border-2 border-border" />
+        </div>
+      </section>
+
+      {/* Project Details & Challenge */}
+      <section className="py-4">
+        <div className="container grid grid-cols-1 lg:grid-cols-2 gap-8">
+            <Card>
+                <CardHeader className='flex-row items-center gap-4'>
+                    <Target className="w-6 h-6 text-primary"/>
+                    <CardTitle>Project Details</CardTitle>
+                </CardHeader>
+                <CardContent className="space-y-6">
+                    <div>
+                        <h3 className="font-semibold mb-2">Category</h3>
+                        <Badge variant={category === 'Hackathon' ? 'default' : 'secondary'} className={cn(isReachify && 'bg-amber-500 text-black')}>
+                           {isReachify && <Trophy className='w-3 h-3 mr-1'/>} {category} - Winner
+                        </Badge>
+                    </div>
+                    <div>
+                        <h3 className="font-semibold mb-2">Summary</h3>
+                        <p className="text-sm text-muted-foreground">{summary}</p>
+                    </div>
+                    <div>
+                        <h3 className="font-semibold mb-2">Duration</h3>
+                        <p className="text-sm text-muted-foreground">{duration}</p>
+                    </div>
+                     <div>
+                        <h3 className="font-semibold mb-2">Skills Demonstrated</h3>
+                        <div className="flex flex-wrap gap-2">
+                            {skillsDemonstrated.map(skill => <Badge key={skill} variant="outline">{skill}</Badge>)}
+                        </div>
+                    </div>
+                     <div>
+                        <h3 className="font-semibold mb-2">Tools Used</h3>
+                        <div className="flex flex-wrap gap-2">
+                            {toolsUsed.map(tool => <Badge key={tool} variant="outline">{tool}</Badge>)}
+                        </div>
+                    </div>
+                </CardContent>
+            </Card>
+            <Card>
+                <CardHeader className='flex-row items-center gap-4'>
+                    <Lightbulb className="w-6 h-6 text-primary"/>
+                    <CardTitle>Project Challenge</CardTitle>
+                </CardHeader>
+                <CardContent className="space-y-6">
+                     <div>
+                        <h3 className="font-semibold text-primary mb-2">Main Question</h3>
+                        <p className="text-sm text-foreground">{challenge}</p>
+                    </div>
+                    <div>
+                        <h3 className="font-semibold text-primary mb-2">Brief Description</h3>
+                        <p className="text-sm text-muted-foreground">{briefDescription}</p>
+                    </div>
+                    {context && (
+                        <div>
+                            <h3 className="font-semibold text-primary mb-2">Context</h3>
+                            <p className="text-sm text-muted-foreground whitespace-pre-line">{context}</p>
+                        </div>
+                    )}
+                    {marketLandscape && (
+                        <div>
+                            <h3 className="font-semibold text-primary mb-2">Market Landscape</h3>
+                            <p className="text-sm text-muted-foreground whitespace-pre-line">{marketLandscape}</p>
+                        </div>
+                    )}
+                </CardContent>
+            </Card>
+        </div>
+      </section>
+
+      {/* Accordion Details */}
+      <section className="py-4">
+        <div className="container max-w-5xl mx-auto">
+          <div className='flex items-center gap-3 mb-8'>
+            <Rocket className="w-6 h-6 text-primary"/>
+            <h2 className="text-3xl font-bold tracking-tighter">My Approach</h2>
+          </div>
+          <Accordion type="single" collapsible className="w-full space-y-4" defaultValue={accordion[0].title}>
+            {accordion.map(item => {
+                const Icon = iconMap[item.icon];
+                return (
+                    <AccordionItem value={item.title} key={item.title} className="bg-card border-none rounded-lg">
+                        <AccordionTrigger className="p-6 text-left hover:no-underline">
+                          <div className="flex items-center gap-4">
+                            <Icon className="w-6 h-6 text-primary" />
+                            <div>
+                                <h4 className="font-semibold text-lg text-card-foreground">{item.title}</h4>
+                                <p className="text-sm text-muted-foreground font-normal">{item.subtitle}</p>
+                            </div>
+                          </div>
+                        </AccordionTrigger>
+                        <AccordionContent className="px-6 pb-6 pt-0">
+                          <div className="border-l-2 border-primary pl-6 ml-3">
+                            <p className="text-muted-foreground leading-relaxed whitespace-pre-line">
+                                {item.content}
+                            </p>
+                          </div>
+                        </AccordionContent>
+                    </AccordionItem>
+                )
+            })}
+          </Accordion>
+        </div>
+      </section>
+
+      {/* Discoveries */}
+      <section className="py-4 bg-background">
+        <div className="container">
+          <div className="flex items-center gap-3 mb-12">
+            <TrendingUp className="w-8 h-8 text-primary"/>
+            <h2 className="text-3xl font-bold tracking-tighter">What I Discovered</h2>
+          </div>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+            {discoveries.map(discovery => (
+              <Card key={discovery.title} className="bg-card/50">
+                <CardHeader>
+                    <CardTitle>{discovery.title}</CardTitle>
+                </CardHeader>
+                <CardContent className="space-y-4">
+                  {discovery.points.map(point => (
+                    <div key={point.title}>
+                      <h4 className="font-semibold text-foreground mb-1">{point.title}</h4>
+                      <p className="text-sm text-muted-foreground whitespace-pre-line">{point.description}</p>
+                    </div>
+                  ))}
+                </CardContent>
+              </Card>
+            ))}
+          </div>
+        </div>
+      </section>
+      
+        {/* SWOT Analysis */}
+        {swot && (
+            <section className="py-4">
+                <div className="container">
+                    <div className='flex items-center gap-3 mb-12'>
+                        <Search className="w-8 h-8 text-primary"/>
+                        <h2 className="text-3xl font-bold tracking-tighter">SWOT Analysis</h2>
+                    </div>
+                    <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+                        <Card className="border-green-500/50">
+                            <CardHeader>
+                                <CardTitle className="text-green-400">Strengths</CardTitle>
+                            </CardHeader>
+                            <CardContent>
+                                <ul className="list-disc list-inside text-muted-foreground space-y-2">
+                                    {swot.strengths.map(item => <li key={item}>{item}</li>)}
+                                </ul>
+                            </CardContent>
+                        </Card>
+                         <Card className="border-red-500/50">
+                            <CardHeader>
+                                <CardTitle className="text-red-400">Weaknesses</CardTitle>
+                            </CardHeader>
+                            <CardContent>
+                                <ul className="list-disc list-inside text-muted-foreground space-y-2">
+                                    {swot.weaknesses.map(item => <li key={item}>{item}</li>)}
+                                </ul>
+                            </CardContent>
+                        </Card>
+                         <Card className="border-blue-500/50">
+                            <CardHeader>
+                                <CardTitle className="text-blue-400">Opportunities</CardTitle>
+                            </CardHeader>
+                            <CardContent>
+                                <ul className="list-disc list-inside text-muted-foreground space-y-2">
+                                    {swot.opportunities.map(item => <li key={item}>{item}</li>)}
+                                </ul>
+                            </CardContent>
+                        </Card>
+                         <Card className="border-yellow-500/50">
+                            <CardHeader>
+                                <CardTitle className="text-yellow-400">Threats</CardTitle>
+                            </CardHeader>
+                            <CardContent>
+                                <ul className="list-disc list-inside text-muted-foreground space-y-2">
+                                    {swot.threats.map(item => <li key={item}>{item}</li>)}
+                                </ul>
+                            </CardContent>
+                        </Card>
+                    </div>
+                </div>
+            </section>
+        )}
+
+      {/* Recommendations */}
+       <section className="py-4">
+        <div className="container">
+          <div className='flex items-center gap-3 mb-12'>
+            <Rocket className="w-8 h-8 text-primary"/>
+            <h2 className="text-3xl font-bold tracking-tighter">Strategic Recommendations</h2>
+          </div>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+            {recommendations.map(rec => (
+              <Card key={rec.title} className="flex flex-col">
+                <CardHeader>
+                  <p className="text-sm text-muted-foreground">{rec.priority}</p>
+                  <div className="flex justify-between items-center">
+                    <CardTitle className="text-xl pt-2">{rec.title}</CardTitle>
+                  </div>
+                   <div className="flex gap-2 pt-2">
+                    {rec.tags.map(tag => (
+                      <Badge key={tag} variant={tag.includes('High') ? 'default' : tag.includes('Medium') ? 'secondary' : 'outline' } 
+                         className={cn({
+                            'bg-green-500/20 text-green-300 border-green-500/50': tag.includes('High Impact'),
+                            'bg-yellow-500/20 text-yellow-300 border-yellow-500/50': tag.includes('Medium'),
+                         })}>
+                        {tag}
+                      </Badge>
+                    ))}
+                  </div>
+                </CardHeader>
+                <CardContent className="flex-grow space-y-4">
+                    <div>
+                        <h4 className='font-semibold text-primary'>Problem Addressed</h4>
+                        <p className='text-sm text-muted-foreground whitespace-pre-line'>{rec.problem}</p>
+                    </div>
+                    <div>
+                        <h4 className='font-semibold text-primary'>Proposed Solution</h4>
+                        <p className='text-sm text-muted-foreground whitespace-pre-line'>{rec.solution}</p>
+                    </div>
+                    <div>
+                        <h4 className='font-semibold text-primary'>Expected Impact</h4>
+                        <p className='text-sm text-muted-foreground whitespace-pre-line'>{rec.impact}</p>
+                    </div>
+                    {rec.implementationComplexity && (
+                         <div>
+                            <h4 className='font-semibold text-primary'>Implementation Complexity</h4>
+                            <p className='text-sm text-muted-foreground whitespace-pre-line'>{rec.implementationComplexity}</p>
+                        </div>
+                    )}
+                    {rec.timeline && (
+                         <div>
+                            <h4 className='font-semibold text-primary'>Timeline</h4>
+                            <p className='text-sm text-muted-foreground whitespace-pre-line'>{rec.timeline}</p>
+                        </div>
+                    )}
+                </CardContent>
+              </Card>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Metrics */}
+      <section className="py-4 bg-card/50">
+        <div className="container">
+            <div className='flex items-center gap-3 mb-12'>
+              <BarChart3 className="w-8 h-8 text-primary"/>
+              <h2 className="text-3xl font-bold tracking-tighter">Measuring Impact</h2>
+            </div>
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+                {metrics.primary.map(metric => (
+                    <Card key={metric.title}>
+                        <CardHeader>
+                            <CardTitle>{metric.title}</CardTitle>
+                        </CardHeader>
+                        <CardContent className="space-y-4">
+                            <p className="text-4xl font-bold text-primary">{metric.value}</p>
+                            <p className="text-sm text-muted-foreground">{metric.details}</p>
+                            <p className='text-xs text-muted-foreground/80 whitespace-pre-line'>{metric.subValue}</p>
+                        </CardContent>
+                    </Card>
+                ))}
+            </div>
+             <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mt-8">
+                {metrics.secondary.map(metric => (
+                    <Card key={metric.title}>
+                        <CardHeader>
+                            <CardTitle>{metric.title}</CardTitle>
+                        </CardHeader>
+                        <CardContent className="space-y-2">
+                             <div className='flex justify-between items-center'>
+                                <h4 className='font-semibold'>{metric.title}</h4>
+                                <Badge variant="secondary">{metric.value}</Badge>
+                             </div>
+                             <p className='text-sm text-muted-foreground'>{metric.details}</p>
+                             {metric.subValue && <p className='text-xs text-muted-foreground/80 whitespace-pre-line'>{metric.subValue}</p>}
+                        </CardContent>
+                    </Card>
+                ))}
+            </div>
+            {metrics.framework && (
+                <Card className="mt-8">
+                    <CardHeader>
+                        <CardTitle>Measurement Framework</CardTitle>
+                    </CardHeader>
+                    <CardContent>
+                        <p className="text-sm text-muted-foreground whitespace-pre-line">{metrics.framework}</p>
+                    </CardContent>
+                </Card>
+            )}
+        </div>
+      </section>
+
+      {/* Business Model Canvas */}
+      {businessModel && (
+        <section className="py-4">
+            <div className="container">
+                <div className='flex items-center gap-3 mb-12'>
+                    <Briefcase className="w-8 h-8 text-primary"/>
+                    <h2 className="text-3xl font-bold tracking-tighter">Business Model Canvas</h2>
+                </div>
+                <Card>
+                    <CardContent className="pt-6 grid grid-cols-1 md:grid-cols-3 gap-8">
+                        <div>
+                            <h3 className="font-semibold text-primary mb-2">Key Activities</h3>
+                            <ul className="list-disc list-inside text-sm text-muted-foreground space-y-1">
+                                {businessModel.keyActivities.map(item => <li key={item}>{item}</li>)}
+                            </ul>
+                        </div>
+                         <div>
+                            <h3 className="font-semibold text-primary mb-2">Value Proposition</h3>
+                            <ul className="list-disc list-inside text-sm text-muted-foreground space-y-1">
+                                {businessModel.valueProposition.map(item => <li key={item}>{item}</li>)}
+                            </ul>
+                        </div>
+                         <div>
+                            <h3 className="font-semibold text-primary mb-2">Customer Segments</h3>
+                            <ul className="list-disc list-inside text-sm text-muted-foreground space-y-1">
+                                {businessModel.customerSegments.map(item => <li key={item}>{item}</li>)}
+                            </ul>
+                        </div>
+                         <div>
+                            <h3 className="font-semibold text-primary mb-2">Channels</h3>
+                            <ul className="list-disc list-inside text-sm text-muted-foreground space-y-1">
+                                {businessModel.channels.map(item => <li key={item}>{item}</li>)}
+                            </ul>
+                        </div>
+                         <div>
+                            <h3 className="font-semibold text-primary mb-2">Revenue Streams</h3>
+                            <ul className="list-disc list-inside text-sm text-muted-foreground space-y-1">
+                                {businessModel.revenueStreams.map(item => <li key={item}>{item}</li>)}
+                            </ul>
+                        </div>
+                         <div>
+                            <h3 className="font-semibold text-primary mb-2">Key Metrics</h3>
+                            <ul className="list-disc list-inside text-sm text-muted-foreground space-y-1">
+                                {businessModel.keyMetrics.map(item => <li key={item}>{item}</li>)}
+                            </ul>
+                        </div>
+                    </CardContent>
+                </Card>
+            </div>
+        </section>
+      )}
+
+      {/* Outcome */}
+      {outcome && (
+          <section className="py-4 bg-card/50">
+              <div className="container">
+                  <div className='flex items-center gap-3 mb-12'>
+                      <Trophy className="w-8 h-8 text-primary"/>
+                      <h2 className="text-3xl font-bold tracking-tighter">Outcome & Recognition</h2>
+                  </div>
+                  <Card>
+                      <CardHeader>
+                          <CardTitle className="text-amber-500">🏆 {outcome.achievement}</CardTitle>
+                      </CardHeader>
+                      <CardContent className="space-y-6">
+                           <div>
+                              <h3 className="font-semibold text-primary mb-2">Key Deliverables</h3>
+                              <ul className="list-disc list-inside text-sm text-muted-foreground space-y-1">
+                                  {outcome.deliverables.map(item => <li key={item}>{item}</li>)}
+                              </ul>
+                          </div>
+                           <div>
+                              <h3 className="font-semibold text-primary mb-2">Projected Business Impact</h3>
+                              <ul className="list-disc list-inside text-sm text-muted-foreground space-y-1">
+                                  {outcome.projectedImpact.map(item => <li key={item}>{item}</li>)}
+                              </ul>
+                          </div>
+                      </CardContent>
+                  </Card>
+              </div>
+          </section>
+      )}
+
+      {/* Considerations & Trade-offs */}
+      <section className="py-4">
+        <div className="container">
+          <div className="flex items-center gap-3 mb-12">
+            <Info className="w-8 h-8 text-primary" />
+            <h2 className="text-3xl font-bold tracking-tighter">Considerations &amp; Trade-offs</h2>
+          </div>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+            {tradeoffs.map(tradeoff => (
+              <Card key={tradeoff.title}>
+                <CardHeader className="flex-row items-center gap-3">
+                  <AlertTriangle className="w-6 h-6 text-primary" />
+                  <CardTitle className="text-xl">{tradeoff.title}</CardTitle>
+                </CardHeader>
+                <CardContent className="space-y-4">
+                  <div>
+                    <h4 className="font-semibold text-primary mb-2">Potential Challenge</h4>
+                    <p className="text-sm text-muted-foreground">{tradeoff.potentialChallenge}</p>
+                  </div>
+                  <div>
+                    <h4 className="font-semibold text-primary mb-2">Mitigation Strategy</h4>
+                    <p className="text-sm text-muted-foreground">{tradeoff.mitigation}</p>
+                  </div>
+                </CardContent>
+              </Card>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Methodology */}
+      {methodology && (
+        <section className="py-4 bg-card/50">
+            <div className="container">
+                 <div className='flex items-center gap-3 mb-12'>
+                    <FileText className="w-8 h-8 text-primary"/>
+                    <h2 className="text-3xl font-bold tracking-tighter">Methodology</h2>
+                </div>
+                <Card>
+                    <CardContent className="pt-6">
+                        <p className="text-sm text-muted-foreground leading-relaxed">{methodology}</p>
+                    </CardContent>
+                </Card>
+            </div>
+        </section>
+      )}
+      
+      {/* Full Case Study CTA */}
+      {externalLinks && (
+        <section className="py-20 text-center">
+            <div className="container">
+            <h2 className="text-3xl font-bold tracking-tighter mb-4">{externalLinks.title}</h2>
+            <p className="text-muted-foreground mb-8 max-w-2xl mx-auto">{externalLinks.description}</p>
+            <Button size="lg" asChild>
+                <a href={externalLinks.url} target="_blank" rel="noopener noreferrer">
+                View on Canva.com <ArrowUpRight className="ml-2 h-4 w-4" />
+                </a>
+            </Button>
+            {externalLinks.feedbackEmail && (
+                <p className="mt-8 text-sm text-muted-foreground">
+                    For questions or feedback, contact: <a href={`mailto:${externalLinks.feedbackEmail}`} className="text-primary hover:underline">{externalLinks.feedbackEmail}</a>
+                </p>
+            )}
+            </div>
+        </section>
+      )}
+
+
+      <CtaSection 
+        title="Have a similar challenge?"
+        description="I'm passionate about tackling complex problems. If you have a project in mind, let's discuss how we can create something impactful together."
+      />
+    </>
+  );
+}
+
+    

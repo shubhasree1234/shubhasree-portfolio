@@ -39,7 +39,8 @@ export type AccordionItemData = {
 
 export type Recommendation = {
   title: string;
-  type: string;
+  priority?: string;
+  type?: string;
   tags: string[];
   problem: string;
   solution: string;
@@ -47,7 +48,9 @@ export type Recommendation = {
   extra: {
     type: string;
     value: string;
-  }
+  };
+  implementationComplexity?: string;
+  timeline?: string;
 };
 
 export type Metric = {
@@ -55,12 +58,17 @@ export type Metric = {
   details: string;
   value: string;
   subValue?: string;
+  goal?: string;
+  target?: string;
+  measures?: string;
+  successIndicator?: string;
 };
 
 export type Tradeoff = {
   title: string;
   pitfall: string;
   mitigation: string;
+  potentialChallenge?: string;
 };
 
 export type ProjectDetails = {
@@ -83,9 +91,38 @@ export type ProjectDetails = {
   metrics: {
     primary: Metric[];
     secondary: Metric[];
+    framework?: string;
   };
   tradeoffs: Tradeoff[];
   ctaUrl: string;
+  context?: string;
+  marketLandscape?: string;
+  swot?: {
+    strengths: string[];
+    weaknesses: string[];
+    opportunities: string[];
+    threats: string[];
+  };
+  businessModel?: {
+    keyActivities: string[];
+    valueProposition: string[];
+    customerSegments: string[];
+    channels: string[];
+    revenueStreams: string[];
+    keyMetrics: string[];
+  };
+  outcome?: {
+    achievement: string;
+    deliverables: string[];
+    projectedImpact: string[];
+  };
+  methodology?: string;
+  externalLinks?: {
+    title: string;
+    description: string;
+    url: string;
+    feedbackEmail?: string;
+  };
 };
 
 export type Experience = {
