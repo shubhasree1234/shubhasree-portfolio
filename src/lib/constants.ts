@@ -801,36 +801,36 @@ export const PROJECTS_DATA: Project[] = [
       whenBrandsApproach: "- To understand the FoodTech market and emerging trends\n- When expanding into new geographies\n- For India market entry strategies\n- To revamp pricing, menus, or introduce new SKUs.",
       projectDeliverables: "Real-time dashboards tailored for diverse stakeholders from CEOs to Marketing Heads, enabling data-driven strategic decisions at every organizational level.",
       accordion: [
-          {
-              title: "Understanding Langy's Expansion Goals",
-              subtitle: "Client context and strategic objectives",
-              icon: "Search",
-              content: "Analyzed Langy's global growth, identifying India as a key expansion market. Defined critical questions for a data-driven entry: city selection, pricing, menu, and competition."
-          },
-          {
-              title: "Zomato Analytica Division Strategy",
-              subtitle: "B2B analytics platform and capabilities",
-              icon: "BarChart3",
-              content: "Positioned Zomato Analytica to leverage Zomato's vast data for B2B insights.\n\n**Core Value:**\n- Access to India's largest food ordering dataset.\n- Real-time market and consumer behavior trends.\n\n**Revenue Model:**\n- Subscription-based dashboard access.\n- Custom analytics projects."
-          },
-          {
-              title: "Defining Objectives & Scope",
-              subtitle: "Project parameters and success criteria",
-              icon: "Target",
-              content: "Primary objective: Deliver an actionable dashboard for Langy's India entry. Scope included city selection, pricing, menu-market fit, and customer personas, focusing on Tier 1 & 2 cities."
-          },
-          {
-              title: "Data Sources & User Categorization",
-              subtitle: "Understanding available data and target audiences",
-              icon: "Users",
-              content: "Mapped Zomato's rich data sources (customer, interaction, technical) to specific stakeholder needs (CEO, Marketing, Operations) to ensure dashboard relevance and usability."
-          },
-          {
-              title: "Funnel Analysis & Metrics Framework",
-              subtitle: "Defining measurement approach",
-              icon: "Rocket",
-              content: "Developed a dual-funnel analysis for Langy's business goals and Zomato's market opportunity. Established key metric categories: Geographic, Consumer Behavior, Menu, and Pricing."
-          }
+        {
+          title: "Understanding Langy's Expansion Goals",
+          subtitle: "Client context and strategic objectives",
+          icon: 'Search',
+          content: "Analyzed Langy's global expansion and strategic priorities, identifying India as a key market.\n\n**Key Questions:**\n- Which cities offer highest potential?\n- What's the optimal pricing strategy?\n- What menu items resonate locally?\n- Who are the target customer segments?"
+        },
+        {
+          title: "Zomato Analytica Division Strategy",
+          subtitle: "B2B analytics platform and capabilities",
+          icon: 'BarChart3',
+          content: "Positioned Zomato Analytica to leverage Zomato's vast dataset for B2B insights.\n\n**Core Value:**\n- Access to India's largest food ordering data.\n- Real-time market and consumer behavior trends.\n\n**Revenue Model:**\n- Subscription-based dashboard access.\n- Custom analytics projects."
+        },
+        {
+          title: "Defining Objectives & Scope",
+          subtitle: "Project parameters and success criteria",
+          icon: 'Target',
+          content: "Primary objective: Deliver an actionable dashboard for Langy's India entry. Scope included city selection, pricing, menu-market fit, and customer personas, focusing on Tier 1 & 2 cities."
+        },
+        {
+          title: "Data Sources & User Categorization",
+          subtitle: "Understanding available data and target audiences",
+          icon: 'Users',
+          content: "Mapped Zomato's rich data sources (customer, interaction, technical) to specific stakeholder needs (CEO, Marketing, Operations) to ensure dashboard relevance and usability."
+        },
+        {
+          title: "Funnel Analysis & Metrics Framework",
+          subtitle: "Defining measurement approach",
+          icon: 'Rocket',
+          content: "Developed a dual-funnel analysis for Langy's business goals and Zomato's market opportunity. Established key metric categories: Geographic, Consumer Behavior, Menu, and Pricing."
+        }
       ],
       discoveries: [
           {
