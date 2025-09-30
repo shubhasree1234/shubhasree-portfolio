@@ -2,24 +2,21 @@ import { CtaSection } from "@/components/cta-section";
 import { PageHeaderSection } from "@/components/page-header-section";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
-import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import { PlaceHolderImages } from "@/lib/placeholder-images";
-import { ArrowRight } from "lucide-react";
-import Image from "next/image";
+import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
+import { HOME_STATS } from "@/lib/constants";
+import { ArrowRight, Award, Briefcase } from "lucide-react";
 import Link from "next/link";
 
-const quickStats = [
-  { label: "Experience", value: "6+ Years" },
-  { label: "Based In", value: "Bengaluru, India" },
-  { label: "Focus", value: "Product & Data" },
-  { label: "Passion", value: "Generative AI" },
+const industries = [
+    { name: "Consumer Goods" },
+    { name: "Financial Services" },
+    { name: "Technology" },
+    { name: "Analytics" },
 ];
 
-const interests = [
-  { title: "Solo Traveling", imageId: "interest-one" },
-  { title: "Painting", imageId: "interest-two" },
-  { title: "Cooking", imageId: "interest-three" },
-  { title: "Reading", imageId: "interest-four" },
+const approaches = [
+    { title: "Design Thinking", description: "User-centric approach to problem-solving and product development" },
+    { title: "First Principles", description: "Breaking down complex problems to fundamental truths" },
 ];
 
 export default function AboutPage() {
@@ -27,35 +24,52 @@ export default function AboutPage() {
     <>
       <PageHeaderSection
         title="About Me"
-        subtitle="Bridging the gap between data insights and impactful products."
+        subtitle="A passionate product generalist with 6+ years of experience transforming data into actionable strategies that drive growth and efficiency."
       />
 
       {/* Main Content Section */}
       <section className="pb-16 md:pb-24">
         <div className="container grid grid-cols-1 lg:grid-cols-3 gap-12">
           {/* Left Column: Professional Background */}
-          <div className="lg:col-span-2 space-y-8">
-            <div>
-              <h3 className="text-2xl font-bold mb-4">What I Do</h3>
-              <p className="text-muted-foreground leading-relaxed">
-                As a Decision Scientist at Fractal Analytics, I specialize in leveraging data to drive strategic business outcomes, particularly within the CPG industry. My work involves transforming complex datasets into clear, actionable insights that have influenced over $30M in media spend. I am deeply involved in the entire data lifecycle, from analysis and modeling to creating compelling narratives that guide executive-level decisions.
-              </p>
-            </div>
-            <div>
-              <h3 className="text-2xl font-bold mb-4">My Approach</h3>
-              <p className="text-muted-foreground leading-relaxed">
-                I believe in a holistic approach that combines analytical rigor with creative problem-solving. My process starts with a deep dive into the user and the market landscape. By blending quantitative data with qualitative user research, I identify unmet needs and opportunities for innovation. My goal is always to build products that are not only data-informed but also intuitive, user-friendly, and aligned with business objectives.
-              </p>
-            </div>
-             <div>
-              <h3 className="text-2xl font-bold mb-4">Industries</h3>
-               <div className="flex flex-wrap gap-2">
-                    <Badge variant="secondary">CPG & Retail</Badge>
-                    <Badge variant="secondary">FinTech</Badge>
-                    <Badge variant="secondary">EdTech</Badge>
-                    <Badge variant="secondary">B2B SaaS</Badge>
-               </div>
-            </div>
+          <div className="lg:col-span-2 space-y-12">
+            <Card className="p-6">
+                <CardHeader className="flex-row items-center gap-4 p-0 pb-6">
+                    <Briefcase className="w-8 h-8 text-primary"/>
+                    <h2 className="text-2xl font-bold">Professional Background</h2>
+                </CardHeader>
+                <CardContent className="p-0 space-y-8">
+                     <div>
+                        <h3 className="text-xl font-semibold mb-2">What I Do</h3>
+                        <p className="text-muted-foreground leading-relaxed">
+                            I drive growth and efficiency by streamlining and building scalable processes and user-centric products using design thinking and first principles. My expertise spans across Data Science, Analytics, and Consulting with a strong focus on product strategy and user experience.
+                        </p>
+                    </div>
+                     <div>
+                        <h3 className="text-xl font-semibold mb-2">Industries & Experience</h3>
+                        <p className="text-muted-foreground leading-relaxed mb-4">
+                           Over 6+ years of experience across diverse industries, focusing on data-driven product development and strategic consulting.
+                        </p>
+                        <div className="flex flex-wrap gap-2">
+                            {industries.map(industry => <Badge key={industry.name} variant="secondary">{industry.name}</Badge>)}
+                        </div>
+                    </div>
+                     <div>
+                        <h3 className="text-xl font-semibold mb-2">My Approach</h3>
+                         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            {approaches.map(approach => (
+                                <Card key={approach.title} className="bg-background">
+                                    <CardHeader>
+                                        <CardTitle className="text-lg">{approach.title}</CardTitle>
+                                    </CardHeader>
+                                    <CardContent>
+                                        <p className="text-sm text-muted-foreground">{approach.description}</p>
+                                    </CardContent>
+                                </Card>
+                            ))}
+                         </div>
+                    </div>
+                </CardContent>
+            </Card>
           </div>
 
           {/* Right Column: Quick Stats & Current Focus */}
@@ -64,58 +78,36 @@ export default function AboutPage() {
               <CardHeader>
                 <CardTitle>Quick Stats</CardTitle>
               </CardHeader>
-              <CardContent>
-                <ul className="space-y-3">
-                  {quickStats.map(stat => (
-                    <li key={stat.label} className="flex justify-between text-sm">
-                      <span className="font-medium">{stat.label}:</span>
-                      <span className="text-muted-foreground">{stat.value}</span>
-                    </li>
-                  ))}
-                </ul>
+              <CardContent className="space-y-6">
+                <div className="flex flex-col items-center text-center">
+                    <p className="text-5xl font-bold text-primary">$30M+</p>
+                    <p className="text-sm text-muted-foreground mt-1">Media Investments Managed</p>
+                </div>
+                 <div className="flex flex-col items-center text-center">
+                    <p className="text-5xl font-bold text-primary">6+</p>
+                    <p className="text-sm text-muted-foreground mt-1">Years Experience</p>
+                </div>
+                 <div className="flex flex-col items-center text-center">
+                    <Award className="w-10 h-10 text-primary mb-2"/>
+                    <p className="font-semibold">GenAI Hackathon Winner</p>
+                </div>
               </CardContent>
             </Card>
             <Card>
               <CardHeader>
                 <CardTitle>Current Focus</CardTitle>
               </CardHeader>
-              <CardContent>
+              <CardContent className="flex flex-col gap-4">
                 <p className="text-sm text-muted-foreground">
-                  I am currently deepening my expertise in Generative AI, exploring its applications in product development and personalization. I am also focused on honing my skills in creating and managing product roadmaps from concept to launch.
+                    Transitioning to Product Management, combining analytical expertise with user-centric design principles.
                 </p>
+                <Button asChild>
+                    <Link href="/experience">View Experience <ArrowRight className="ml-2 h-4 w-4"/></Link>
+                </Button>
               </CardContent>
             </Card>
           </div>
         </div>
-      </section>
-
-      {/* Outside Work Section */}
-      <section className="py-16 md:py-24 bg-card/50">
-          <div className="container">
-              <h2 className="text-3xl md:text-4xl font-bold tracking-tighter mb-12 text-center">Outside of Work</h2>
-              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
-                  {interests.map(interest => {
-                      const image = PlaceHolderImages.find(p => p.id === interest.imageId);
-                      return (
-                          <Card key={interest.title} className="overflow-hidden">
-                              {image && (
-                                <Image 
-                                    src={image.imageUrl}
-                                    alt={interest.title}
-                                    data-ai-hint={image.imageHint}
-                                    width={400}
-                                    height={300}
-                                    className="w-full h-48 object-cover"
-                                />
-                              )}
-                              <CardHeader>
-                                  <CardTitle>{interest.title}</CardTitle>
-                              </CardHeader>
-                          </Card>
-                      )
-                  })}
-              </div>
-          </div>
       </section>
 
       <CtaSection />
