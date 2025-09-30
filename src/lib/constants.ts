@@ -340,10 +340,10 @@ export const PROJECTS_DATA: Project[] = [
       coreJTBD: "“When I'm in a meeting, I want to capture important details effortlessly, so I can stay focused and never miss a critical point.”\n\nMapped core JTBD with situational, emotional, and social triggers to understand complete user motivation.",
       accordion: [
         { title: "Understanding the Problem & Requirements", subtitle: "Defining research scope and objectives", icon: 'Search', content: "Identified fundamental disconnect: AI notetaking tools exist but aren't being adopted widely. Users continue manual note-taking despite obvious inefficiency. Research needed to uncover why this gap persists and what factors drive or hinder adoption.\n\nCategorized research into two parallel tracks:\n- User Research I: Quantitative surveys to understand broad patterns\n- User Research II: Qualitative interviews for deep emotional insights\n\nBoth tracks designed to complement each other, providing both breadth and depth of understanding." },
-        { title: "Target User Segmentation", subtitle: "Identifying who takes notes and why", icon: 'Users', content: "Segmented users into four primary personas:\n\n- Educators: Create lecture content and track student progress.\n- Corporate Professionals: Document meetings and action items, balancing participation with capture.\n- Podcast Hosts & Content Creators: Record conversations, needing accurate timestamps.\n- Students & Researchers: Capture lecture content and study material.\n\nFor each persona, identified specific pain points, workflows, and note-taking habits." },
-        { title: "User Research Plan - Quantitative Track", subtitle: "Survey-based research to quantify patterns", icon: 'BarChart3', content: "Developed comprehensive survey methodology including objectives definition, hypothesis building (e.g., users distrust AI accuracy), survey design (mixed question types, distributed via Google Forms), and analysis approach. Targeted 100+ responses to quantify patterns in note-taking behaviors and pain points." },
-        { title: "User Research Plan - Qualitative Track", subtitle: "In-depth interviews following MOM's test principles", icon: 'Lightbulb', content: "Designed qualitative research using the MOM's Test framework to uncover emotional friction. Conducted 15-20 in-depth interviews per persona segment, focusing on past behaviors rather than hypotheticals. Used contextual inquiry and usability tests to observe real note-taking behavior." },
-        { title: "Problem Prioritization & Insights", subtitle: "Synthesizing research into actionable insights", icon: 'Rocket', content: "Bucketed identified problems into four key themes: Speech-to-Text Accuracy, Contextual Relevance, Cognitive Load Reduction, and Seamless Post-Meeting Workflows. Used an Impact vs. Effort matrix and RICE framework for strategic prioritization, creating a compelling narrative from 'note overload' to 'intelligent summaries'." }
+        { title: "Target User Segmentation", subtitle: "Identifying who takes notes and why", icon: 'Users', content: "Segmented users into four primary personas:\n\nEducators\n- Create lecture content and track student progress\n- Need reliable transcription during teaching\n- Struggle with real-time note organization\n\nCorporate Professionals\n- Document meetings and action items\n- Balance participation with capturing details\n- Pain point: Missing context while focused on transcribing\n\nPodcast Hosts & Content Creators\n- Record conversations for later editing\n- Need accurate timestamps and speaker identification\n- Challenge: Finding specific moments in long recordings\n\nStudents & Researchers\n- Capture lecture content and study material\n- Balance listening comprehension with note-taking\n- Pain: Cognitive overload during fast-paced lectures\n\nFor each persona, identified specific pain points, workflows, device preferences, and note-taking habits to inform product strategy." },
+        { title: "User Research Plan - Quantitative Track", subtitle: "Survey-based research to quantify patterns", icon: 'BarChart3', content: "Developed comprehensive survey methodology:\n\nObjectives Definition:\n- Understand current note-taking behaviors and tools\n- Quantify pain points with existing AI solutions\n- Measure feature gaps and unmet needs\n- Identify adoption barriers and pricing sensitivity\n\nHypothesis Building:\n- Users distrust AI accuracy for important meetings\n- Post-meeting organization is bigger problem than real-time capture\n- Privacy concerns limit AI tool adoption\n- Existing tools generate too much irrelevant information\n\nSurvey Design:\n- Mixed question types (multiple choice, rating scales, open-ended)\n- Distributed via Google Forms for easy participation\n- Target: 100+ responses across user segments\n\nAnalysis Approach:\n- Quantitative data analysis for patterns\n- Segmentation by user type and use case\n- Statistical validation of hypotheses\n- Identification of feature priority rankings" },
+        { title: "User Research Plan - Qualitative Track", subtitle: "In-depth interviews following MOM's test principles", icon: 'Lightbulb', content: "Designed qualitative research methodology focused on uncovering emotional friction:\n\nIdentifying Right Users:\n- Recruited from each persona segment\n- Mix of current AI tool users and non-users\n- Balanced between tech-savvy and traditional note-takers\n\nBuilding Interview Questions (MOM's Test Framework):\n- Focused on past behaviors rather than hypotheticals\n- Asked about specific instances, not generalizations\n- Avoided leading questions or solution validation\n- Probed emotional responses and decision-making\n\nResearch Methods Matched to Objectives:\n- User Interviews → Discover emotional friction points and trust issues\n- Contextual Inquiry → Observe real note-taking behavior in natural settings\n- Usability Tests → Test MVP flows with actual meeting scenarios\n\nProcess:\n- 15-20 in-depth interviews per persona segment\n- 45-60 minute sessions with recording and transcription\n- Real-time observation of note-taking during sample meetings\n- Post-interview analysis identifying themes and patterns" },
+        { title: "Problem Prioritization & Insights", subtitle: "Synthesizing research into actionable insights", icon: 'Rocket', content: "Bucketed identified problems into four key themes:\n\nSpeech-to-Text Accuracy\n- Accents and technical jargon poorly recognized\n- Background noise causing transcription errors\n- Multiple speakers creating confusion\n\nContextual Relevance\n- AI generates everything, not what matters\n- Lack of intelligent filtering and summarization\n- Missing ability to highlight action items automatically\n\nCognitive Load Reduction\n- Too much information to process post-meeting\n- Unclear organization making retrieval difficult\n- No smart categorization or tagging\n\nSeamless Post-Meeting Workflows\n- Poor integration with existing tools (Notion, Slack, etc.)\n- Manual export and organization required\n- Lack of searchability and cross-referencing\n\nPrioritization Framework:\n- Used Impact vs Effort matrix for quick wins identification\n- Applied RICE framework (Reach, Impact, Confidence, Effort) for strategic prioritization\n- Created compelling narrative: \"From note overload → to focus-first meetings → to intelligent, contextualized summaries\"" }
       ],
       discoveries: [
         { title: 'User Behaviors & Patterns', points: [
@@ -790,182 +790,182 @@ export const PROJECTS_DATA: Project[] = [
     tags: ['Product Analytics', 'Market Analysis'],
     tools: 'Pitch, MixPanel',
     details: {
-        subtitle: "Enabling Data-Driven Market Expansion for an International QSR Chain",
-        challenge: "How can we identify the key metrics to support Langy's entry into the Indian market through Zomato's Analytica platform?",
-        briefDescription: "Designed a comprehensive analytics dashboard leveraging Zomato's vast data ecosystem to power strategic market expansion decisions for Langy's, a major international QSR chain. Created a real-time insight framework covering city selection, pricing optimization, menu localization, and customer segmentation for a successful India entry.",
-        summary: "Leveraged Zomato's extensive consumer, order, and location intelligence data to define and deliver a comprehensive set of actionable insights via a real-time dashboard, enabling Langy's to make data-driven decisions for their India market entry — including ideal launch cities, pricing strategy, menu preferences, and customer segmentation. As Product Manager for Zomato Analytica, I created a robust insight framework helping an international QSR chain make informed decisions about market entry, location strategy, pricing, and competition in the Indian food service market.",
-        skillsDemonstrated: ["Funnel Analytics", "Market Research", "Personas", "Problem Solving", "Product Analytics", "Success Metrics", "User Problems"],
-        toolsUsed: ["Pitch", "MixPanel"],
-        clientContext: "Thriving quick-service restaurant chain with:\n- 1000+ stores in Europe\n- 500+ stores in North America\n- Goal: Expand to 5000 stores by 2030\n- Next Target: India market entry\n\nLangy's validated the Indian market potential and partnered with Zomato Analytica for data-driven expansion insights.",
-        productContext: "Strategic B2B analytics division launched to:\n- Provide rich, actionable insights to food chains\n- Build deeper B2B relationships beyond restaurant partnerships\n- Open new revenue streams for Zomato\n- Empower brands with market intelligence for expansion and optimization.",
-        whenBrandsApproach: "- To understand the FoodTech market and emerging trends\n- When expanding into new geographies\n- For India market entry strategies\n- To revamp pricing, menus, or introduce new SKUs.",
-        projectDeliverables: "Real-time dashboards tailored for diverse stakeholders from CEOs to Marketing Heads, enabling data-driven strategic decisions at every organizational level.",
-        accordion: [
-            {
-                title: "Understanding Langy's Expansion Goals",
-                subtitle: "Client context and strategic objectives",
-                icon: "Search",
-                content: "Analyzed Langy's global growth and identified India as a key expansion market. Defined critical questions around city selection, pricing, menu localization, and competition to shape a data-driven entry strategy."
-            },
-            {
-                title: "Zomato Analytica Division Strategy",
-                subtitle: "B2B analytics platform and capabilities",
-                icon: "BarChart3",
-                content: "Positioned Zomato Analytica as a B2B insights platform, leveraging Zomato's vast data assets.\n\n**Core Value Proposition:**\n- Access to India's largest food ordering dataset\n- Real-time market trends\n- Geographic & demographic segmentation\n\n**Revenue Model:**\n- Subscription-based dashboard access\n- Custom analytics projects\n- Ongoing consulting services"
-            },
-            {
-                title: "Defining Objectives & Scope",
-                subtitle: "Project parameters and success criteria",
-                icon: "Target",
-                content: "Defined primary objectives for the dashboard, including identifying top launch cities, recommending pricing, determining menu-market fit, and defining customer personas. Scoped the project to focus on high-potential city tiers and the QSR category, with clear success metrics tied to dashboard adoption and decision-making confidence."
-            },
-            {
-                title: "Data Sources & User Categorization",
-                subtitle: "Understanding available data and target audiences",
-                icon: "Users",
-                content: "Categorized Zomato's extensive data sources—customer, interaction, and technical data—to map available insights. Segmented the target dashboard users (CEO, Marketing, Operations) to tailor the data presentation to their specific strategic needs."
-            },
-            {
-                title: "Funnel Analysis & Metrics Framework",
-                subtitle: "Defining measurement approach",
-                icon: "Rocket",
-                content: "Developed a dual funnel analysis for Langy's business goals and Zomato's opportunity lens. Defined key metric categories—Geographic, Consumer Behavior, Menu, and Pricing—to build a comprehensive measurement framework for the dashboard."
-            }
-        ],
-        discoveries: [
-            {
-                title: "Market Intelligence",
-                points: [
-                    { title: "High-Potential Cities Identified", description: "Tier 1 cities show high volume but intense competition. Tier 2 cities offer rapid growth with lower competition, representing a strategic sweet spot." },
-                    { title: "Order Density Patterns", description: "Metro cities have 3-5x higher order density but also 2-3x higher customer acquisition costs. Tier 2 cities are growing at 40-60% YoY." },
-                    { title: "Competitive Landscape", description: "National players dominate Tier 1, while local brands are strong in Tier 2. Identified pricing gaps for both premium (₹300-400) and value (₹99-149) positioning." }
-                ]
-            },
-            {
-                title: "Consumer Insights",
-                points: [
-                    { title: "Target Persona Characteristics", description: "The primary audience is urban millennials (25-35) ordering 3-4 times monthly, with families and office workers as key secondary segments." },
-                    { title: "Behavioral Patterns", description: "Peak orders occur during lunch and dinner, with a 30% increase on weekends. Premium pricing is accepted for convenience and quality." },
-                    { title: "Food Preferences", description: "Chicken and vegetarian options are critical for the Indian market, with spicy variants performing well. Combo meals are key to driving higher order values." }
-                ]
-            },
-            {
-                title: "Strategic Opportunities",
-                points: [
-                    { title: "Menu Localization Potential", description: "Introduce India-specific flavors, offer spice customization, and build a strong vegetarian menu to align with local tastes." },
-                    { title: "Pricing Strategy Recommendations", description: "Adopt a tiered pricing strategy: premium for Tier 1 cities and value-focused for Tier 2 to capture different market segments effectively." },
-                    { title: "Geographic Expansion Priority", description: "Launch in high-growth, lower-competition cities like Bangalore and Pune first, followed by major metros like Delhi and Mumbai." }
-                ]
-            }
-        ],
-        keyMetricsDefined: {
-            geographic: {
-                title: "Geographic Intelligence Metrics",
-                metrics: [
-                    { title: "City-Level Analysis", items: ["Total food delivery orders per month", "QSR category market size and growth rate", "Average order value for burger/fast food category", "Competition density (stores per 100k population)", "Delivery infrastructure maturity score", "Target demographic concentration"] },
-                    { title: "Neighborhood Insights", items: ["Order density heatmaps within cities", "Peak hour demand patterns by area", "Income levels and spending capacity", "Office vs residential vs mixed zones", "Existing restaurant saturation levels", "Delivery radius coverage and times"] }
-                ]
-            },
-            consumer: {
-                title: "Consumer Segmentation Metrics",
-                metrics: [
-                    { title: "Demographic Profiles", items: ["Age distribution of QSR orderers", "Gender preferences in menu choices", "Income bracket proxies from order values", "Family vs individual order patterns", "New vs repeat customer ratios", "Cross-category ordering behavior"] },
-                    { title: "Behavioral Segments", items: ["Frequency-based: Daily, weekly, monthly, occasional", "Value-based: Premium, mid-range, value seekers", "Time-based: Lunch crowd, dinner orders, late night", "Occasion-based: Convenience, celebration, comfort food"] }
-                ]
-            },
-            menu: {
-                title: "Menu Intelligence Metrics",
-                metrics: [
-                    { title: "Demand Analysis", items: ["Top 20 ordered items in QSR category", "Rising food trends and viral items", "Seasonal variations in preferences", "Customization and add-on patterns", "Vegetarian vs non-vegetarian split", "Local flavor adoption in international cuisines"] },
-                    { title: "Performance Benchmarks", items: ["Average rating for burger restaurants", "Most common customer complaints", "Repeat order rates by item type", "Item-level profitability proxies", "Cross-sell and upsell patterns"] }
-                ]
-            },
-            pricing: {
-                title: "Pricing Intelligence Metrics",
-                metrics: [
-                    { title: "Competitive Benchmarking", items: ["Price range for burger meals by brand", "Discount frequency and depth", "Delivery fee strategies", "Combo pricing effectiveness", "Premium item acceptance rates"] },
-                    { title: "Willingness-to-Pay Analysis", items: ["Order value distribution curves", "Price elasticity indicators", "Abandonment at checkout by price point", "Comparison of similar items across price ranges", "Promotional effectiveness by discount level"] }
-                ]
-            },
-            success: {
-                title: "Success Metrics for Dashboard",
-                metrics: [
-                    { title: "Adoption Metrics", items: ["Daily active users by stakeholder role", "Time spent in dashboard per session", "Most viewed metrics and reports", "Export and sharing frequency", "Custom report creation"] },
-                    { title: "Business Impact Metrics", items: ["Confidence scores in decision-making", "Number of data-backed decisions", "Alignment between recommendations and actions", "Speed of strategic decision-making", "ROI of Analytica subscription"] }
-                ]
-            }
-        },
-        dashboardDeliverables: [
-            {
-                title: "Executive Summary Dashboard (CEO/Leadership)",
-                kpis: ["India QSR market size and growth trajectory", "Top 10 recommended cities with market potential scores", "Estimated revenue opportunity by city tier", "Competitive positioning recommendation", "3-year expansion roadmap timeline"],
-                visuals: ["India heat map with order density and competition", "City comparison matrix (opportunity vs competition)", "Market sizing waterfall charts", "Growth trend projections", "Executive recommendation summary"]
-            },
-            {
-                title: "Marketing Intelligence Dashboard",
-                kpis: ["Detailed demographic and psychographic profiles", "Order behavior and frequency patterns", "Channel preferences and media consumption", "Price sensitivity and promotional response", "Preferred messaging and brand attributes"],
-                visuals: ["Launch market selection and sequencing", "Target audience size by city", "Media spend recommendations by channel", "Promotional calendar aligned with demand", "Localization requirements by region"]
-            },
-            {
-                title: "Operations Planning Dashboard",
-                kpis: ["Recommended neighborhoods for store opening", "Expected order volumes by location", "Delivery radius and coverage analysis", "Competitor proximity mapping", "Site selection scoring model"],
-                visuals: ["Peak hour demand forecasts", "Staffing requirement estimates", "Inventory turnover expectations", "Kitchen capacity recommendations", "Delivery fleet sizing"]
-            }
-        ],
-        outcomeAndImpact: {
-            deliverables: [
-                "Provided detailed specifications to BI team for building interactive Tableau dashboard.",
-                "Defined 50+ key metrics across geographic, consumer, menu, and pricing dimensions.",
-                "Created data dictionary with metric definitions, calculations, and refresh frequencies.",
-                "Developed wireframes and user flows for different stakeholder dashboards.",
-                "Specified interactivity requirements (filters, drill-downs, exports).",
-                "Integrated real-time data feeds from Zomato's data warehouse.",
-                "Created mobile-responsive views for on-the-go decision making."
-            ],
-            impact: {
-                langys: {
-                    title: "Business Impact for Langy's",
-                    points: [
-                        { title: "Informed Market Entry", description: "Empowered leadership to choose optimal cities for launch with confidence. Data-backed decisions reducing risk in new market entry. Clear understanding of competitive landscape and positioning. Realistic revenue projections and growth expectations." },
-                        { title: "Operational Efficiency", description: "Fine-tuned product offerings for Indian consumers before launch. Set region-specific pricing strategies optimizing margin and volume. Identified high-potential locations within cities reducing real estate mistakes. Optimized staffing and inventory based on demand forecasts." },
-                        { title: "Strategic Advantage", description: "Access to insights competitors don't have. First-mover advantage in under-served markets. Menu localization creating differentiation. Pricing strategy aligned with willingness-to-pay." }
-                    ]
-                },
-                zomato: {
-                    title: "Impact for Zomato Analytica",
-                    points: [
-                        { title: "Product Validation", description: "Successful case study for B2B analytics platform. Demonstrated value of data monetization beyond transactions. Created replicable framework for similar projects. Established credibility with international brands." },
-                        { title: "Revenue Growth", description: "New revenue stream from analytics subscriptions. Upsell opportunities for custom analysis. Long-term partnership potential with Langy's. Showcase for attracting other QSR and food brands." }
-                    ]
-                }
-            }
-        },
-        methodologyOverview: {
-            process: "Introduction to Langy's Expansion Goals → Understanding Problem Statement from Zomato POV → Understanding Zomato Analytica Division → How Analytica Works → Analyzing User Personas → Defining Objectives & Scopes → Categorizing Data Sources & Target Users → Understanding Different Datapoints (Customer Data, Interaction Data, Technical Data) → Funnel Analysis & Metrics Framework → Langy's Funnel Analysis in Detail → Zomato's Funnel Analysis from Langy's POV → Metrics for Each Audience Segment → Dashboard Design & Specifications",
-            analyticalFramework: {
-                title: "Analytical Framework",
-                points: [
-                    { title: "Data Analysis Approach", items: ["Segmentation analysis across multiple dimensions", "Trend analysis for forward-looking insights", "Competitive benchmarking for positioning", "Geographic clustering for city selection", "Predictive modeling for demand forecasting"] },
-                    { title: "Validation Methods", items: ["Cross-referencing multiple data sources", "Statistical significance testing", "Outlier identification and handling", "Seasonal adjustment and normalization", "Sensitivity analysis on recommendations"] }
-                ]
-            },
-            toolsAndTech: {
-                title: "Tools & Technologies",
-                tools: [
-                    { name: "MixPanel for Analytics", description: "Funnel analysis and user flow visualization, Cohort analysis for behavior patterns, Retention metrics and engagement tracking, Segmentation and filtering capabilities, Custom dashboard creation" },
-                    { name: "Pitch for Presentation", description: "Stakeholder communication materials, Visual storytelling of insights, Interactive presentation for client reviews, Documentation of methodology and findings" }
-                ]
-            }
-        },
-        externalLinks: {
-            title: "View Full Analytics Framework",
-            description: "Access the complete product analytics presentation with detailed metric definitions, dashboard mockups, market insights, and strategic recommendations.",
-            url: "https://pitch.com/v/zomato-analytica-langys-india-expansion-ww74ks",
-            includes: ["Comprehensive metric framework", "Dashboard wireframes and user flows", "Market intelligence insights", "Competitive analysis", "Strategic recommendations"],
-            feedbackEmail: "shubhasree.sarkar3103@gmail.com"
-        },
-        ctaUrl: "https://pitch.com/v/zomato-analytica-langys-india-expansion-ww74ks"
-      }
+      subtitle: "Enabling Data-Driven Market Expansion for an International QSR Chain",
+      challenge: "How can we identify the key metrics to support Langy's entry into the Indian market through Zomato's Analytica platform?",
+      briefDescription: "Designed a comprehensive analytics dashboard leveraging Zomato's vast data ecosystem to power strategic market expansion decisions for Langy's, a major international QSR chain. Created a real-time insight framework covering city selection, pricing optimization, menu localization, and customer segmentation for a successful India entry.",
+      summary: "Leveraged Zomato's extensive consumer, order, and location intelligence data to define and deliver a comprehensive set of actionable insights via a real-time dashboard, enabling Langy's to make data-driven decisions for their India market entry — including ideal launch cities, pricing strategy, menu preferences, and customer segmentation. As Product Manager for Zomato Analytica, I created a robust insight framework helping an international QSR chain make informed decisions about market entry, location strategy, pricing, and competition in the Indian food service market.",
+      skillsDemonstrated: ["Funnel Analytics", "Market Research", "Personas", "Problem Solving", "Product Analytics", "Success Metrics", "User Problems"],
+      toolsUsed: ["Pitch", "MixPanel"],
+      clientContext: "Thriving quick-service restaurant chain with:\n- 1000+ stores in Europe\n- 500+ stores in North America\n- Goal: Expand to 5000 stores by 2030\n- Next Target: India market entry\n\nLangy's validated the Indian market potential and partnered with Zomato Analytica for data-driven expansion insights.",
+      productContext: "Strategic B2B analytics division launched to:\n- Provide rich, actionable insights to food chains\n- Build deeper B2B relationships beyond restaurant partnerships\n- Open new revenue streams for Zomato\n- Empower brands with market intelligence for expansion and optimization.",
+      whenBrandsApproach: "- To understand the FoodTech market and emerging trends\n- When expanding into new geographies\n- For India market entry strategies\n- To revamp pricing, menus, or introduce new SKUs.",
+      projectDeliverables: "Real-time dashboards tailored for diverse stakeholders from CEOs to Marketing Heads, enabling data-driven strategic decisions at every organizational level.",
+      accordion: [
+          {
+              title: "Understanding Langy's Expansion Goals",
+              subtitle: "Client context and strategic objectives",
+              icon: "Search",
+              content: "Analyzed Langy's global growth, identifying India as a key expansion market. Defined critical questions for a data-driven entry: city selection, pricing, menu, and competition."
+          },
+          {
+              title: "Zomato Analytica Division Strategy",
+              subtitle: "B2B analytics platform and capabilities",
+              icon: "BarChart3",
+              content: "Positioned Zomato Analytica to leverage Zomato's vast data for B2B insights.\n\n**Core Value:**\n- Access to India's largest food ordering dataset.\n- Real-time market and consumer behavior trends.\n\n**Revenue Model:**\n- Subscription-based dashboard access.\n- Custom analytics projects."
+          },
+          {
+              title: "Defining Objectives & Scope",
+              subtitle: "Project parameters and success criteria",
+              icon: "Target",
+              content: "Primary objective: Deliver an actionable dashboard for Langy's India entry. Scope included city selection, pricing, menu-market fit, and customer personas, focusing on Tier 1 & 2 cities."
+          },
+          {
+              title: "Data Sources & User Categorization",
+              subtitle: "Understanding available data and target audiences",
+              icon: "Users",
+              content: "Mapped Zomato's rich data sources (customer, interaction, technical) to specific stakeholder needs (CEO, Marketing, Operations) to ensure dashboard relevance and usability."
+          },
+          {
+              title: "Funnel Analysis & Metrics Framework",
+              subtitle: "Defining measurement approach",
+              icon: "Rocket",
+              content: "Developed a dual-funnel analysis for Langy's business goals and Zomato's market opportunity. Established key metric categories: Geographic, Consumer Behavior, Menu, and Pricing."
+          }
+      ],
+      discoveries: [
+          {
+              title: "Market Intelligence",
+              points: [
+                  { title: "High-Potential Cities Identified", description: "Tier 1 cities show high volume but intense competition. Tier 2 cities offer rapid growth with lower competition, representing a strategic sweet spot." },
+                  { title: "Order Density Patterns", description: "Metro cities have 3-5x higher order density but also 2-3x higher customer acquisition costs. Tier 2 cities are growing at 40-60% YoY." },
+                  { title: "Competitive Landscape", description: "National players dominate Tier 1, while local brands are strong in Tier 2. Identified pricing gaps for both premium (₹300-400) and value (₹99-149) positioning." }
+              ]
+          },
+          {
+              title: "Consumer Insights",
+              points: [
+                  { title: "Target Persona Characteristics", description: "The primary audience is urban millennials (25-35) ordering 3-4 times monthly, with families and office workers as key secondary segments." },
+                  { title: "Behavioral Patterns", description: "Peak orders occur during lunch and dinner, with a 30% increase on weekends. Premium pricing is accepted for convenience and quality." },
+                  { title: "Food Preferences", description: "Chicken and vegetarian options are critical for the Indian market, with spicy variants performing well. Combo meals are key to driving higher order values." }
+              ]
+          },
+          {
+              title: "Strategic Opportunities",
+              points: [
+                  { title: "Menu Localization Potential", description: "Introduce India-specific flavors, offer spice customization, and build a strong vegetarian menu to align with local tastes." },
+                  { title: "Pricing Strategy Recommendations", description: "Adopt a tiered pricing strategy: premium for Tier 1 cities and value-focused for Tier 2 to capture different market segments effectively." },
+                  { title: "Geographic Expansion Priority", description: "Launch in high-growth, lower-competition cities like Bangalore and Pune first, followed by major metros like Delhi and Mumbai." }
+              ]
+          }
+      ],
+      keyMetricsDefined: {
+          geographic: {
+              title: "Geographic Intelligence Metrics",
+              metrics: [
+                  { title: "City-Level Analysis", items: ["Total food delivery orders per month", "QSR category market size and growth rate", "Average order value for burger/fast food category", "Competition density (stores per 100k population)", "Delivery infrastructure maturity score", "Target demographic concentration"] },
+                  { title: "Neighborhood Insights", items: ["Order density heatmaps within cities", "Peak hour demand patterns by area", "Income levels and spending capacity", "Office vs residential vs mixed zones", "Existing restaurant saturation levels", "Delivery radius coverage and times"] }
+              ]
+          },
+          consumer: {
+              title: "Consumer Segmentation Metrics",
+              metrics: [
+                  { title: "Demographic Profiles", items: ["Age distribution of QSR orderers", "Gender preferences in menu choices", "Income bracket proxies from order values", "Family vs individual order patterns", "New vs repeat customer ratios", "Cross-category ordering behavior"] },
+                  { title: "Behavioral Segments", items: ["Frequency-based: Daily, weekly, monthly, occasional", "Value-based: Premium, mid-range, value seekers", "Time-based: Lunch crowd, dinner orders, late night", "Occasion-based: Convenience, celebration, comfort food"] }
+              ]
+          },
+          menu: {
+              title: "Menu Intelligence Metrics",
+              metrics: [
+                  { title: "Demand Analysis", items: ["Top 20 ordered items in QSR category", "Rising food trends and viral items", "Seasonal variations in preferences", "Customization and add-on patterns", "Vegetarian vs non-vegetarian split", "Local flavor adoption in international cuisines"] },
+                  { title: "Performance Benchmarks", items: ["Average rating for burger restaurants", "Most common customer complaints", "Repeat order rates by item type", "Item-level profitability proxies", "Cross-sell and upsell patterns"] }
+              ]
+          },
+          pricing: {
+              title: "Pricing Intelligence Metrics",
+              metrics: [
+                  { title: "Competitive Benchmarking", items: ["Price range for burger meals by brand", "Discount frequency and depth", "Delivery fee strategies", "Combo pricing effectiveness", "Premium item acceptance rates"] },
+                  { title: "Willingness-to-Pay Analysis", items: ["Order value distribution curves", "Price elasticity indicators", "Abandonment at checkout by price point", "Comparison of similar items across price ranges", "Promotional effectiveness by discount level"] }
+              ]
+          },
+          success: {
+              title: "Success Metrics for Dashboard",
+              metrics: [
+                  { title: "Adoption Metrics", items: ["Daily active users by stakeholder role", "Time spent in dashboard per session", "Most viewed metrics and reports", "Export and sharing frequency", "Custom report creation"] },
+                  { title: "Business Impact Metrics", items: ["Confidence scores in decision-making", "Number of data-backed decisions", "Alignment between recommendations and actions", "Speed of strategic decision-making", "ROI of Analytica subscription"] }
+              ]
+          }
+      },
+      dashboardDeliverables: [
+          {
+              title: "Executive Summary Dashboard (CEO/Leadership)",
+              kpis: ["India QSR market size and growth trajectory", "Top 10 recommended cities with market potential scores", "Estimated revenue opportunity by city tier", "Competitive positioning recommendation", "3-year expansion roadmap timeline"],
+              visuals: ["India heat map with order density and competition", "City comparison matrix (opportunity vs competition)", "Market sizing waterfall charts", "Growth trend projections", "Executive recommendation summary"]
+          },
+          {
+              title: "Marketing Intelligence Dashboard",
+              kpis: ["Detailed demographic and psychographic profiles", "Order behavior and frequency patterns", "Channel preferences and media consumption", "Price sensitivity and promotional response", "Preferred messaging and brand attributes"],
+              visuals: ["Launch market selection and sequencing", "Target audience size by city", "Media spend recommendations by channel", "Promotional calendar aligned with demand", "Localization requirements by region"]
+          },
+          {
+              title: "Operations Planning Dashboard",
+              kpis: ["Recommended neighborhoods for store opening", "Expected order volumes by location", "Delivery radius and coverage analysis", "Competitor proximity mapping", "Site selection scoring model"],
+              visuals: ["Peak hour demand forecasts", "Staffing requirement estimates", "Inventory turnover expectations", "Kitchen capacity recommendations", "Delivery fleet sizing"]
+          }
+      ],
+      outcomeAndImpact: {
+          deliverables: [
+              "Provided detailed specifications to BI team for building interactive Tableau dashboard.",
+              "Defined 50+ key metrics across geographic, consumer, menu, and pricing dimensions.",
+              "Created data dictionary with metric definitions, calculations, and refresh frequencies.",
+              "Developed wireframes and user flows for different stakeholder dashboards.",
+              "Specified interactivity requirements (filters, drill-downs, exports).",
+              "Integrated real-time data feeds from Zomato's data warehouse.",
+              "Created mobile-responsive views for on-the-go decision making."
+          ],
+          impact: {
+              langys: {
+                  title: "Business Impact for Langy's",
+                  points: [
+                      { title: "Informed Market Entry", description: "Empowered leadership to choose optimal cities for launch with confidence. Data-backed decisions reducing risk in new market entry. Clear understanding of competitive landscape and positioning. Realistic revenue projections and growth expectations." },
+                      { title: "Operational Efficiency", description: "Fine-tuned product offerings for Indian consumers before launch. Set region-specific pricing strategies optimizing margin and volume. Identified high-potential locations within cities reducing real estate mistakes. Optimized staffing and inventory based on demand forecasts." },
+                      { title: "Strategic Advantage", description: "Access to insights competitors don't have. First-mover advantage in under-served markets. Menu localization creating differentiation. Pricing strategy aligned with willingness-to-pay." }
+                  ]
+              },
+              zomato: {
+                  title: "Impact for Zomato Analytica",
+                  points: [
+                      { title: "Product Validation", description: "Successful case study for B2B analytics platform. Demonstrated value of data monetization beyond transactions. Created replicable framework for similar projects. Established credibility with international brands." },
+                      { title: "Revenue Growth", description: "New revenue stream from analytics subscriptions. Upsell opportunities for custom analysis. Long-term partnership potential with Langy's. Showcase for attracting other QSR and food brands." }
+                  ]
+              }
+          }
+      },
+      methodologyOverview: {
+          process: "Introduction to Langy's Expansion Goals → Understanding Problem Statement from Zomato POV → Understanding Zomato Analytica Division → How Analytica Works → Analyzing User Personas → Defining Objectives & Scopes → Categorizing Data Sources & Target Users → Understanding Different Datapoints (Customer Data, Interaction Data, Technical Data) → Funnel Analysis & Metrics Framework → Langy's Funnel Analysis in Detail → Zomato's Funnel Analysis from Langy's POV → Metrics for Each Audience Segment → Dashboard Design & Specifications",
+          analyticalFramework: {
+              title: "Analytical Framework",
+              points: [
+                  { title: "Data Analysis Approach", items: ["Segmentation analysis across multiple dimensions", "Trend analysis for forward-looking insights", "Competitive benchmarking for positioning", "Geographic clustering for city selection", "Predictive modeling for demand forecasting"] },
+                  { title: "Validation Methods", items: ["Cross-referencing multiple data sources", "Statistical significance testing", "Outlier identification and handling", "Seasonal adjustment and normalization", "Sensitivity analysis on recommendations"] }
+              ]
+          },
+          toolsAndTech: {
+              title: "Tools & Technologies",
+              tools: [
+                  { name: "MixPanel for Analytics", description: "Funnel analysis and user flow visualization, Cohort analysis for behavior patterns, Retention metrics and engagement tracking, Segmentation and filtering capabilities, Custom dashboard creation" },
+                  { name: "Pitch for Presentation", description: "Stakeholder communication materials, Visual storytelling of insights, Interactive presentation for client reviews, Documentation of methodology and findings" }
+              ]
+          }
+      },
+      externalLinks: {
+          title: "View Full Analytics Framework",
+          description: "Access the complete product analytics presentation with detailed metric definitions, dashboard mockups, market insights, and strategic recommendations.",
+          url: "https://pitch.com/v/zomato-analytica-langys-india-expansion-ww74ks",
+          includes: ["Comprehensive metric framework", "Dashboard wireframes and user flows", "Market intelligence insights", "Competitive analysis", "Strategic recommendations"],
+          feedbackEmail: "shubhasree.sarkar3103@gmail.com"
+      },
+      ctaUrl: "https://pitch.com/v/zomato-analytica-langys-india-expansion-ww74ks"
+    }
   },
   {
     slug: 'youtube-improvement-proposal',

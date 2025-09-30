@@ -198,6 +198,20 @@ export type ProjectDetails = {
     rigor?: string[];
     researchMethods?: string[];
     frameworkApplication?: string[];
+    analyticalFramework?: {
+      title: string;
+      points: {
+          title: string;
+          items: string[];
+      }[];
+    };
+    toolsAndTech?: {
+        title: string;
+        tools: {
+            name: string;
+            description: string;
+        }[];
+    };
   };
   keyGrowthGoals?: string[];
   aarrrFramework?: {
@@ -243,20 +257,6 @@ export type ProjectDetails = {
       kpis: string[];
       visuals: string[];
   }[];
-  analyticalFramework?: {
-      title: string;
-      points: {
-          title: string;
-          items: string[];
-      }[];
-  };
-  toolsAndTech?: {
-      title: string;
-      tools: {
-          name: string;
-          description: string;
-      }[];
-  };
   platformContext?: string;
   coreChallenge?: string;
   strategicImportance?: string;
