@@ -5,7 +5,7 @@ import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
-import { ArrowLeft, ArrowUpRight, Lightbulb, Search, Target, Users, AlertTriangle, Rocket, DraftingCompass, BarChart3, TrendingUp, Info, MapIcon, Trophy, CheckCircle, FileText, BarChart2, Check, Circle, UserCheck } from 'lucide-react';
+import { ArrowLeft, ArrowUpRight, Lightbulb, Search, Target, Users, AlertTriangle, Rocket, DraftingCompass, BarChart3, TrendingUp, Info, MapIcon, Trophy, CheckCircle, FileText, BarChart2, Check, Circle, UserCheck, Video, Figma } from 'lucide-react';
 import { CtaSection } from '@/components/cta-section';
 import type { AccordionItemData, Persona } from '@/lib/types';
 import { cn } from '@/lib/utils';
@@ -269,6 +269,7 @@ export default function ProjectPage() {
                                 {stage.recruiterMonetization && (
                                     <div>
                                         <h4 className="font-semibold text-primary mb-2">{stage.recruiterMonetization.title}</h4>
+                                        <h5 className="font-semibold mt-4 mb-2">New Pricing Tiers:</h5>
                                         <ul className="list-disc list-inside text-sm text-muted-foreground space-y-2">
                                             {stage.recruiterMonetization.newTiers.map((tier: any) => <li key={tier.title}><b>{tier.title}:</b> {tier.description}</li>)}
                                         </ul>
@@ -569,11 +570,23 @@ export default function ProjectPage() {
             <div className="container">
             <h2 className="text-3xl font-bold tracking-tighter mb-4">{externalLinks.title}</h2>
             <p className="text-muted-foreground mb-8 max-w-2xl mx-auto">{externalLinks.description}</p>
-            <Button size="lg" asChild>
-                <a href={externalLinks.url} target="_blank" rel="noopener noreferrer">
-                View on Pitch.com <ArrowUpRight className="ml-2 h-4 w-4" />
+            <div className="flex justify-center gap-4">
+              <Button size="lg" asChild>
+                  <a href={externalLinks.url} target="_blank" rel="noopener noreferrer">
+                  View on Pitch.com <ArrowUpRight className="ml-2 h-4 w-4" />
+                  </a>
+              </Button>
+              <Button size="lg" variant="outline" asChild>
+                <a href="https://drive.google.com/file/d/18JwYErgXT_v6utAOi281WEFHgdn_lSow/view?usp=sharing" target="_blank" rel="noopener noreferrer">
+                  <Video className="mr-2 h-4 w-4" /> View Video
                 </a>
-            </Button>
+              </Button>
+              <Button size="lg" variant="outline" asChild>
+                <a href="https://www.figma.com/proto/78cW3MZKMawzjxv3aehI7L/Untitled?node-id=1-2&t=9lRTWa4q5ORBKNol-1&starting-point-node-id=1%3A2" target="_blank" rel="noopener noreferrer">
+                  <Figma className="mr-2 h-4 w-4" /> View Prototype
+                </a>
+              </Button>
+            </div>
             {externalLinks.includes && (
                 <div className="mt-8 text-sm text-muted-foreground">
                     <p className="font-semibold mb-2">Includes:</p>
