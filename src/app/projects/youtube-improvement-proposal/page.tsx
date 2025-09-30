@@ -116,7 +116,6 @@ export default function ProjectPage() {
                 </CardContent>
               </Card>
             </div>
-
             <div className="space-y-8">
               <Card>
                 <CardHeader>
@@ -521,6 +520,7 @@ export default function ProjectPage() {
     </>
   );
 }
+
 
 
 
