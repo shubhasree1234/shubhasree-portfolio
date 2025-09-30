@@ -125,12 +125,14 @@ export default function EducationPage() {
                             <CardTitle>{RESEARCH_PUBLICATION.title}</CardTitle>
                             <CardDescription className="text-primary pt-2">{RESEARCH_PUBLICATION.journal}</CardDescription>
                         </CardHeader>
-                        <CardContent>
-                           <p className="text-muted-foreground mb-4">{RESEARCH_PUBLICATION.description}</p>
-                           <h3 className="font-semibold mb-2">Citation</h3>
-                            <blockquote className="border-l-2 pl-4 italic text-muted-foreground">
-                                {RESEARCH_PUBLICATION.citation}
-                            </blockquote>
+                        <CardContent className="space-y-4">
+                           <p className="text-sm text-muted-foreground">{RESEARCH_PUBLICATION.description}</p>
+                           <div>
+                                <h3 className="font-semibold mb-2">Citation</h3>
+                                <blockquote className="border-l-2 pl-4 italic text-muted-foreground text-sm">
+                                    {RESEARCH_PUBLICATION.citation}
+                                </blockquote>
+                           </div>
                         </CardContent>
                         <CardContent className="flex items-center gap-4">
                             <Button variant="default" asChild>
