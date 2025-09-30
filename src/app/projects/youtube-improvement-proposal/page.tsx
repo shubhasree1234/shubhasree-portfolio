@@ -84,91 +84,93 @@ export default function ProjectPage() {
 
       {/* Project Details & Challenge */}
       <section className="py-16">
-        <div className="container grid grid-cols-1 lg:grid-cols-2 gap-8 items-start">
-            {/* Left Column */}
-            <div className="space-y-8">
+        <div className="container">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-start">
+            <div className="lg:col-span-2">
                 <div className='flex items-center gap-3 mb-8'>
                     <Target className="w-8 h-8 text-primary"/>
-                    <h2 className="text-3xl font-bold tracking-tighter">Project Details</h2>
+                    <h2 className="text-3xl font-bold tracking-tighter">Project Overview</h2>
                 </div>
-                <Card>
-                    <CardHeader><CardTitle>Category</CardTitle></CardHeader>
-                    <CardContent>
-                        <Badge variant={category === 'Hackathon' ? 'default' : 'secondary'}>{category}</Badge>
-                    </CardContent>
-                </Card>
-                <Card>
-                    <CardHeader><CardTitle>Summary</CardTitle></CardHeader>
-                    <CardContent>
-                         <ReactMarkdown className="text-sm text-muted-foreground whitespace-pre-line">{summary}</ReactMarkdown>
-                    </CardContent>
-                </Card>
-                <Card>
-                    <CardHeader><CardTitle>Duration</CardTitle></CardHeader>
-                    <CardContent>
-                         <p className="text-sm text-muted-foreground">{duration}</p>
-                    </CardContent>
-                </Card>
-                <Card>
-                    <CardHeader><CardTitle>Skills Demonstrated</CardTitle></CardHeader>
-                    <CardContent>
-                        <div className="flex flex-wrap gap-2">
-                            {skillsDemonstrated.map(skill => <Badge key={skill} variant="outline">{skill}</Badge>)}
-                        </div>
-                    </CardContent>
-                </Card>
-                <Card>
-                    <CardHeader><CardTitle>Tools Used</CardTitle></CardHeader>
-                    <CardContent>
-                        <div className="flex flex-wrap gap-2">
-                            {toolsUsed.map(tool => <Badge key={tool} variant="outline">{tool}</Badge>)}
-                        </div>
-                    </CardContent>
-                </Card>
             </div>
-            {/* Right Column */}
-            <div className="space-y-8">
+            
+            <Card>
+                <CardHeader><CardTitle>Category</CardTitle></CardHeader>
+                <CardContent>
+                    <Badge variant={category === 'Hackathon' ? 'default' : 'secondary'}>{category}</Badge>
+                </CardContent>
+            </Card>
+            <Card>
+                <CardHeader><CardTitle>Duration</CardTitle></CardHeader>
+                <CardContent>
+                     <p className="text-sm text-muted-foreground">{duration}</p>
+                </CardContent>
+            </Card>
+            <Card className="lg:col-span-2">
+                <CardHeader><CardTitle>Summary</CardTitle></CardHeader>
+                <CardContent>
+                     <ReactMarkdown className="text-sm text-muted-foreground whitespace-pre-line">{summary}</ReactMarkdown>
+                </CardContent>
+            </Card>
+            <Card>
+                <CardHeader><CardTitle>Skills Demonstrated</CardTitle></CardHeader>
+                <CardContent>
+                    <div className="flex flex-wrap gap-2">
+                        {skillsDemonstrated.map(skill => <Badge key={skill} variant="outline">{skill}</Badge>)}
+                    </div>
+                </CardContent>
+            </Card>
+            <Card>
+                <CardHeader><CardTitle>Tools Used</CardTitle></CardHeader>
+                <CardContent>
+                    <div className="flex flex-wrap gap-2">
+                        {toolsUsed.map(tool => <Badge key={tool} variant="outline">{tool}</Badge>)}
+                    </div>
+                </CardContent>
+            </Card>
+
+            <div className="lg:col-span-2 mt-8">
                  <div className='flex items-center gap-3 mb-8'>
                     <Lightbulb className="w-8 h-8 text-primary"/>
                     <h2 className="text-3xl font-bold tracking-tighter">Project Challenge</h2>
                 </div>
-                 <Card>
-                    <CardHeader><CardTitle>Main Question</CardTitle></CardHeader>
-                    <CardContent>
-                         <p className="text-sm text-foreground">{challenge}</p>
-                    </CardContent>
-                </Card>
-                <Card>
-                    <CardHeader><CardTitle>Brief Description</CardTitle></CardHeader>
-                    <CardContent>
-                        <ReactMarkdown className="text-sm text-muted-foreground whitespace-pre-line">{briefDescription}</ReactMarkdown>
-                    </CardContent>
-                </Card>
-                 {platformContext && (
-                    <Card>
-                        <CardHeader><CardTitle>Platform Context</CardTitle></CardHeader>
-                        <CardContent>
-                            <ReactMarkdown className="text-sm text-muted-foreground whitespace-pre-line">{platformContext}</ReactMarkdown>
-                        </CardContent>
-                    </Card>
-                )}
-                 {coreChallenge && (
-                    <Card>
-                        <CardHeader><CardTitle>Core Challenge</CardTitle></CardHeader>
-                        <CardContent>
-                             <ReactMarkdown className="text-sm text-muted-foreground whitespace-pre-line">{coreChallenge}</ReactMarkdown>
-                        </CardContent>
-                    </Card>
-                )}
-                 {strategicImportance && (
-                    <Card>
-                        <CardHeader><CardTitle>Strategic Importance</CardTitle></CardHeader>
-                        <CardContent>
-                             <ReactMarkdown className="text-sm text-muted-foreground whitespace-pre-line">{strategicImportance}</ReactMarkdown>
-                        </CardContent>
-                    </Card>
-                )}
             </div>
+             <Card className="lg:col-span-2">
+                <CardHeader><CardTitle>Main Question</CardTitle></CardHeader>
+                <CardContent>
+                     <p className="text-lg text-foreground">{challenge}</p>
+                </CardContent>
+            </Card>
+            <Card className="lg:col-span-2">
+                <CardHeader><CardTitle>Brief Description</CardTitle></CardHeader>
+                <CardContent>
+                    <ReactMarkdown className="text-sm text-muted-foreground whitespace-pre-line">{briefDescription}</ReactMarkdown>
+                </CardContent>
+            </Card>
+             {platformContext && (
+                <Card>
+                    <CardHeader><CardTitle>Platform Context</CardTitle></CardHeader>
+                    <CardContent>
+                        <ReactMarkdown className="text-sm text-muted-foreground whitespace-pre-line">{platformContext}</ReactMarkdown>
+                    </CardContent>
+                </Card>
+            )}
+             {coreChallenge && (
+                <Card>
+                    <CardHeader><CardTitle>Core Challenge</CardTitle></CardHeader>
+                    <CardContent>
+                         <ReactMarkdown className="text-sm text-muted-foreground whitespace-pre-line">{coreChallenge}</ReactMarkdown>
+                    </CardContent>
+                </Card>
+            )}
+             {strategicImportance && (
+                <Card className="lg:col-span-2">
+                    <CardHeader><CardTitle>Strategic Importance</CardTitle></CardHeader>
+                    <CardContent>
+                         <ReactMarkdown className="text-sm text-muted-foreground whitespace-pre-line">{strategicImportance}</ReactMarkdown>
+                    </CardContent>
+                </Card>
+            )}
+          </div>
         </div>
       </section>
       
@@ -463,6 +465,7 @@ export default function ProjectPage() {
     </>
   );
 }
+
 
 
 
