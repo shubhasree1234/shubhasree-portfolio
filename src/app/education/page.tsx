@@ -23,30 +23,31 @@ export default function EducationPage() {
                         {EDUCATION_DATA.map(edu => {
                             const [degree, specialization] = edu.degree.split(' in ');
                             return (
-                                <Card key={edu.degree}>
-                                    <div className="p-6">
-                                        <div className="flex justify-between items-start gap-4">
-                                            <div>
-                                                <h3 className="text-xl font-bold">{degree}</h3>
-                                                {specialization && <p className="text-primary font-semibold">{specialization}</p>}
-                                                <p className="text-muted-foreground mt-1">{edu.institution}</p>
-                                            </div>
-                                            <Badge variant="outline">{edu.period}</Badge>
+                                <div key={edu.degree} className="border rounded-lg p-6">
+                                    <div className="flex flex-col sm:flex-row justify-between sm:items-start gap-4 mb-6">
+                                        <div>
+                                            <h3 className="text-xl font-bold">{degree}</h3>
+                                            {specialization && <p className="text-primary font-semibold">{specialization}</p>}
+                                            <p className="text-muted-foreground mt-1">{edu.institution}</p>
                                         </div>
-                                        <div className="mt-4">
-                                            <p className="text-sm text-muted-foreground">
-                                                <span className="font-semibold text-foreground/90">Topics covered:</span> {edu.description}
-                                            </p>
-                                        </div>
-                                        <div className="mt-6">
-                                            <Button variant="outline" size="sm" asChild>
-                                                <a href={edu.url} target="_blank" rel="noopener noreferrer">
-                                                    <LinkIcon className="mr-2 h-4 w-4" /> View Certificate
-                                                </a>
-                                            </Button>
+                                        <Badge variant="outline" className="whitespace-nowrap">{edu.period}</Badge>
+                                    </div>
+                                    <div className="mb-6">
+                                        <h4 className="font-semibold text-sm mb-3">Topics Covered:</h4>
+                                        <div className="flex flex-wrap gap-2">
+                                            {edu.description.split(' | ').filter(topic => topic).map(topic => (
+                                                <Badge key={topic} variant="secondary">{topic.trim()}</Badge>
+                                            ))}
                                         </div>
                                     </div>
-                                </Card>
+                                    <div>
+                                        <Button variant="outline" size="sm" asChild>
+                                            <a href={edu.url} target="_blank" rel="noopener noreferrer">
+                                                <LinkIcon className="mr-2 h-4 w-4" /> View Certificate
+                                            </a>
+                                        </Button>
+                                    </div>
+                                </div>
                             )
                         })}
                     </div>
