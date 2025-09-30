@@ -571,17 +571,17 @@ export default function ProjectPage() {
             <h2 className="text-3xl font-bold tracking-tighter mb-4">{externalLinks.title}</h2>
             <p className="text-muted-foreground mb-8 max-w-2xl mx-auto">{externalLinks.description}</p>
             <div className="flex justify-center gap-4">
-              <Button size="lg" asChild>
+              <Button size="lg" asChild className="transition-transform duration-300 hover:scale-105">
                   <a href={externalLinks.url} target="_blank" rel="noopener noreferrer">
                   View on Pitch.com <ArrowUpRight className="ml-2 h-4 w-4" />
                   </a>
               </Button>
-              <Button size="lg" variant="outline" asChild>
+              <Button size="lg" variant="outline" asChild className="transition-transform duration-300 hover:scale-105">
                 <a href="https://drive.google.com/file/d/18JwYErgXT_v6utAOi281WEFHgdn_lSow/view?usp=sharing" target="_blank" rel="noopener noreferrer">
                   <Video className="mr-2 h-4 w-4" /> View Video
                 </a>
               </Button>
-              <Button size="lg" variant="outline" asChild>
+              <Button size="lg" variant="outline" asChild className="transition-transform duration-300 hover:scale-105">
                 <a href="https://www.figma.com/proto/78cW3MZKMawzjxv3aehI7L/Untitled?node-id=1-2&t=9lRTWa4q5ORBKNol-1&starting-point-node-id=1%3A2" target="_blank" rel="noopener noreferrer">
                   <Figma className="mr-2 h-4 w-4" /> View Prototype
                 </a>
