@@ -186,7 +186,7 @@ export const EDUCATION_DATA: EducationItem[] = [
 export const CERTIFICATIONS_DATA: Certification[] = [
     { 
         name: 'Product Management Bootcamp', 
-        issuer: 'Hello PM', 
+        issuer: 'Issued by Hello PM', 
         url: 'https://drive.google.com/file/d/1AcuwPQG8V_27TUN1GnQlHVg40yrG6N3Y/view',
         period: 'Aug, 2024 → Mar, 2025',
         description: 'An intensive and immersive live learning program for product management and growth concepts coached by product mentors across industries.',
