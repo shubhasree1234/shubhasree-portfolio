@@ -82,95 +82,133 @@ export default function ProjectPage() {
         </div>
       </section>
 
-      {/* Project Details & Challenge */}
+      {/* Project Overview */}
       <section className="py-16">
         <div className="container">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-start">
-            <div className="lg:col-span-2">
-                <div className='flex items-center gap-3 mb-8'>
-                    <Target className="w-8 h-8 text-primary"/>
-                    <h2 className="text-3xl font-bold tracking-tighter">Project Overview</h2>
-                </div>
+          <div className='flex items-center gap-3 mb-8'>
+              <Target className="w-8 h-8 text-primary"/>
+              <h2 className="text-3xl font-bold tracking-tighter">Project Overview</h2>
+          </div>
+          <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
+            {/* Left Column */}
+            <div className="lg:col-span-2 space-y-8">
+              <Card>
+                <CardHeader>
+                  <CardTitle className="flex items-center gap-2">
+                    <BookOpen className="w-6 h-6 text-primary" />
+                    Summary
+                  </CardTitle>
+                </CardHeader>
+                <CardContent>
+                  <ReactMarkdown className="text-sm text-muted-foreground whitespace-pre-line">{summary}</ReactMarkdown>
+                </CardContent>
+              </Card>
+              <Card>
+                <CardHeader>
+                  <CardTitle className="flex items-center gap-2">
+                    <BrainCircuit className="w-6 h-6 text-primary" />
+                    Skills Demonstrated
+                  </CardTitle>
+                </CardHeader>
+                <CardContent>
+                  <div className="flex flex-wrap gap-2">
+                    {skillsDemonstrated.map(skill => <Badge key={skill} variant="outline">{skill}</Badge>)}
+                  </div>
+                </CardContent>
+              </Card>
             </div>
-            
-            <Card>
-                <CardHeader><CardTitle>Category</CardTitle></CardHeader>
-                <CardContent>
-                    <Badge variant={category === 'Hackathon' ? 'default' : 'secondary'}>{category}</Badge>
-                </CardContent>
-            </Card>
-            <Card>
-                <CardHeader><CardTitle>Duration</CardTitle></CardHeader>
-                <CardContent>
-                     <p className="text-sm text-muted-foreground">{duration}</p>
-                </CardContent>
-            </Card>
-            <Card className="lg:col-span-2">
-                <CardHeader><CardTitle>Summary</CardTitle></CardHeader>
-                <CardContent>
-                     <ReactMarkdown className="text-sm text-muted-foreground whitespace-pre-line">{summary}</ReactMarkdown>
-                </CardContent>
-            </Card>
-            <Card>
-                <CardHeader><CardTitle>Skills Demonstrated</CardTitle></CardHeader>
-                <CardContent>
-                    <div className="flex flex-wrap gap-2">
-                        {skillsDemonstrated.map(skill => <Badge key={skill} variant="outline">{skill}</Badge>)}
-                    </div>
-                </CardContent>
-            </Card>
-            <Card>
-                <CardHeader><CardTitle>Tools Used</CardTitle></CardHeader>
-                <CardContent>
-                    <div className="flex flex-wrap gap-2">
-                        {toolsUsed.map(tool => <Badge key={tool} variant="outline">{tool}</Badge>)}
-                    </div>
-                </CardContent>
-            </Card>
 
+            {/* Right Column */}
+            <div className="space-y-8">
+              <Card>
+                <CardHeader>
+                  <CardTitle className="flex items-center gap-2">
+                    <Target className="w-6 h-6 text-primary" />
+                    Category
+                  </CardTitle>
+                </CardHeader>
+                <CardContent>
+                  <Badge variant={category === 'Hackathon' ? 'default' : 'secondary'}>{category}</Badge>
+                </CardContent>
+              </Card>
+              <Card>
+                <CardHeader>
+                  <CardTitle className="flex items-center gap-2">
+                    <Clock className="w-6 h-6 text-primary" />
+                    Duration
+                  </CardTitle>
+                </CardHeader>
+                <CardContent>
+                  <p className="text-sm text-muted-foreground">{duration}</p>
+                </CardContent>
+              </Card>
+              <Card>
+                <CardHeader>
+                  <CardTitle className="flex items-center gap-2">
+                    <Bot className="w-6 h-6 text-primary" />
+                    Tools Used
+                  </CardTitle>
+                </CardHeader>
+                <CardContent>
+                  <div className="flex flex-wrap gap-2">
+                    {toolsUsed.map(tool => <Badge key={tool} variant="outline">{tool}</Badge>)}
+                  </div>
+                </CardContent>
+              </Card>
+            </div>
+          </div>
+        </div>
+      </section>
+      
+      {/* Project Challenge */}
+       <section className="pb-16">
+        <div className="container">
             <div className="lg:col-span-2 mt-8">
                  <div className='flex items-center gap-3 mb-8'>
                     <Lightbulb className="w-8 h-8 text-primary"/>
                     <h2 className="text-3xl font-bold tracking-tighter">Project Challenge</h2>
                 </div>
             </div>
-             <Card className="lg:col-span-2">
-                <CardHeader><CardTitle>Main Question</CardTitle></CardHeader>
-                <CardContent>
-                     <p className="text-lg text-foreground">{challenge}</p>
-                </CardContent>
-            </Card>
-            <Card className="lg:col-span-2">
-                <CardHeader><CardTitle>Brief Description</CardTitle></CardHeader>
-                <CardContent>
-                    <ReactMarkdown className="text-sm text-muted-foreground whitespace-pre-line">{briefDescription}</ReactMarkdown>
-                </CardContent>
-            </Card>
-             {platformContext && (
-                <Card>
-                    <CardHeader><CardTitle>Platform Context</CardTitle></CardHeader>
+             <div className="grid grid-cols-1 gap-8">
+                 <Card>
+                    <CardHeader><CardTitle>Main Question</CardTitle></CardHeader>
                     <CardContent>
-                        <ReactMarkdown className="text-sm text-muted-foreground whitespace-pre-line">{platformContext}</ReactMarkdown>
+                        <p className="text-lg text-foreground">{challenge}</p>
                     </CardContent>
                 </Card>
-            )}
-             {coreChallenge && (
                 <Card>
-                    <CardHeader><CardTitle>Core Challenge</CardTitle></CardHeader>
+                    <CardHeader><CardTitle>Brief Description</CardTitle></CardHeader>
                     <CardContent>
-                         <ReactMarkdown className="text-sm text-muted-foreground whitespace-pre-line">{coreChallenge}</ReactMarkdown>
+                        <ReactMarkdown className="text-sm text-muted-foreground whitespace-pre-line">{briefDescription}</ReactMarkdown>
                     </CardContent>
                 </Card>
-            )}
+             </div>
+             <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mt-8">
+                {platformContext && (
+                    <Card>
+                        <CardHeader><CardTitle>Platform Context</CardTitle></CardHeader>
+                        <CardContent>
+                            <ReactMarkdown className="text-sm text-muted-foreground whitespace-pre-line">{platformContext}</ReactMarkdown>
+                        </CardContent>
+                    </Card>
+                )}
+                {coreChallenge && (
+                    <Card>
+                        <CardHeader><CardTitle>Core Challenge</CardTitle></CardHeader>
+                        <CardContent>
+                            <ReactMarkdown className="text-sm text-muted-foreground whitespace-pre-line">{coreChallenge}</ReactMarkdown>
+                        </CardContent>
+                    </Card>
+                )}
+             </div>
              {strategicImportance && (
-                <Card className="lg:col-span-2">
+                <Card className="mt-8">
                     <CardHeader><CardTitle>Strategic Importance</CardTitle></CardHeader>
                     <CardContent>
                          <ReactMarkdown className="text-sm text-muted-foreground whitespace-pre-line">{strategicImportance}</ReactMarkdown>
                     </CardContent>
                 </Card>
             )}
-          </div>
         </div>
       </section>
       
@@ -396,17 +434,9 @@ export default function ProjectPage() {
                 </CardHeader>
                 <CardContent>
                   <ul className="list-disc list-inside space-y-2 text-muted-foreground">
-                    {outcome.projectedImpact.map((item, index) => (
-                      <li key={index}>
-                        <ReactMarkdown
-                          components={{
-                            p: ({ ...props }) => <span className="text-sm" {...props} />,
-                          }}
-                        >
-                          {item}
-                        </ReactMarkdown>
-                      </li>
-                    ))}
+                    <li>Comprehensive Product Roadmap: User-centric feature prioritization. Phased implementation plan spanning 18 months. Clear success metrics and measurement framework. Resource requirements and team allocation.</li>
+                    <li>Feature Specifications: Detailed wireframes and user flows. Technical requirements documentation. Design system integration guidelines. Implementation complexity assessment.</li>
+                    <li>Go-to-Market Strategy: Phased rollout plan minimizing risk. User education and communication strategy. Creator partnership programs. Marketing and PR timeline.</li>
                   </ul>
                 </CardContent>
               </Card>
@@ -415,14 +445,42 @@ export default function ProjectPage() {
                   <CardTitle>Anticipated Business Impact</CardTitle>
                 </CardHeader>
                 <CardContent className="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-6 pt-6">
-                  {outcome.deliverables.map((item, index) => (
-                    <div key={index}>
-                      <h4 className="font-semibold text-primary mb-2">{Object.keys(item)[0]}</h4>
-                      <ul className="list-disc list-inside text-sm text-muted-foreground space-y-1">
-                        {Object.values(item)[0].map((point: string, pIndex: number) => <li key={pIndex}>{point}</li>)}
-                      </ul>
-                    </div>
-                  ))}
+                  <div>
+                    <h4 className="font-semibold text-primary mb-2">Engagement Improvements</h4>
+                    <ul className="list-disc list-inside text-sm text-muted-foreground space-y-1">
+                      <li>25% increase in average session duration (40 → 50 minutes)</li>
+                      <li>18% reduction in between-video drop-offs</li>
+                      <li>30% improvement in recommendation relevance scores</li>
+                      <li>65% increase in "Continue Watching" feature usage</li>
+                    </ul>
+                  </div>
+                  <div>
+                    <h4 className="font-semibold text-primary mb-2">Revenue Implications</h4>
+                    <ul className="list-disc list-inside text-sm text-muted-foreground space-y-1">
+                      <li>20% increase in ad impressions per session</li>
+                      <li>Higher ad revenue without increased user acquisition costs</li>
+                      <li>Potential Premium conversion uplift through feature gating</li>
+                      <li>Improved creator satisfaction driving content quality</li>
+                    </ul>
+                  </div>
+                  <div>
+                    <h4 className="font-semibold text-primary mb-2">Competitive Positioning</h4>
+                    <ul className="list-disc list-inside text-sm text-muted-foreground space-y-1">
+                      <li>Market-leading session duration metrics</li>
+                      <li>Differentiation through seamless experience and personalization</li>
+                      <li>Reduced churn to competitors like TikTok</li>
+                      <li>Enhanced platform moat through switching costs</li>
+                    </ul>
+                  </div>
+                  <div>
+                    <h4 className="font-semibold text-primary mb-2">User Experience</h4>
+                    <ul className="list-disc list-inside text-sm text-muted-foreground space-y-1">
+                      <li>Reduced frustration and decision fatigue</li>
+                      <li>Improved content discovery and satisfaction</li>
+                      <li>Seamless cross-device experience</li>
+                      <li>Greater control and transparency in recommendations</li>
+                    </ul>
+                  </div>
                 </CardContent>
               </Card>
             </div>
@@ -465,6 +523,7 @@ export default function ProjectPage() {
     </>
   );
 }
+
 
 
 
