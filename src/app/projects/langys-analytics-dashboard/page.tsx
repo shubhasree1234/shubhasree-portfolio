@@ -84,67 +84,74 @@ export default function ProjectPage() {
       {/* Project Overview */}
       <section className="py-16">
         <div className="container">
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-8">
-                <Card className="lg:col-span-2">
-                    <CardHeader>
-                        <CardTitle className="flex items-center gap-2">
-                            <BookOpen className="w-6 h-6 text-primary"/>
-                            Summary
-                        </CardTitle>
-                    </CardHeader>
-                    <CardContent>
-                        <ReactMarkdown className="text-sm text-muted-foreground whitespace-pre-line">{summary}</ReactMarkdown>
-                    </CardContent>
-                </Card>
-                 <Card>
-                    <CardHeader>
-                        <CardTitle className="flex items-center gap-2">
-                            <Target className="w-6 h-6 text-primary"/>
-                            Category
-                        </CardTitle>
-                    </CardHeader>
-                    <CardContent>
-                        <Badge variant={'secondary'}>{category}</Badge>
-                    </CardContent>
-                </Card>
-                 <Card>
-                    <CardHeader>
-                         <CardTitle className="flex items-center gap-2">
-                            <Clock className="w-6 h-6 text-primary"/>
-                            Duration
-                        </CardTitle>
-                    </CardHeader>
-                    <CardContent>
-                        <p className="text-sm text-muted-foreground">{duration}</p>
-                    </CardContent>
-                </Card>
-                <Card>
-                    <CardHeader>
-                         <CardTitle className="flex items-center gap-2">
-                            <BrainCircuit className="w-6 h-6 text-primary"/>
-                            Skills Demonstrated
-                        </CardTitle>
-                    </CardHeader>
-                    <CardContent>
-                        <div className="flex flex-wrap gap-2">
-                            {skillsDemonstrated.map(skill => <Badge key={skill} variant="outline">{skill}</Badge>)}
-                        </div>
-                    </CardContent>
-                </Card>
-                <Card>
-                    <CardHeader>
-                         <CardTitle className="flex items-center gap-2">
-                            <Bot className="w-6 h-6 text-primary"/>
-                            Tools Used
-                        </CardTitle>
-                    </CardHeader>
-                    <CardContent>
-                        <div className="flex flex-wrap gap-2">
-                            {toolsUsed.map(tool => <Badge key={tool} variant="outline">{tool}</Badge>)}
-                        </div>
-                    </CardContent>
-                </Card>
+          <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 mb-8">
+            {/* Left Column */}
+            <div className="lg:col-span-2 space-y-8">
+              <Card>
+                <CardHeader>
+                  <CardTitle className="flex items-center gap-2">
+                    <BookOpen className="w-6 h-6 text-primary" />
+                    Summary
+                  </CardTitle>
+                </CardHeader>
+                <CardContent>
+                  <ReactMarkdown className="text-sm text-muted-foreground whitespace-pre-line">{summary}</ReactMarkdown>
+                </CardContent>
+              </Card>
+              <Card>
+                <CardHeader>
+                  <CardTitle className="flex items-center gap-2">
+                    <BrainCircuit className="w-6 h-6 text-primary" />
+                    Skills Demonstrated
+                  </CardTitle>
+                </CardHeader>
+                <CardContent>
+                  <div className="flex flex-wrap gap-2">
+                    {skillsDemonstrated.map(skill => <Badge key={skill} variant="outline">{skill}</Badge>)}
+                  </div>
+                </CardContent>
+              </Card>
             </div>
+
+            {/* Right Column */}
+            <div className="space-y-8">
+              <Card>
+                <CardHeader>
+                  <CardTitle className="flex items-center gap-2">
+                    <Target className="w-6 h-6 text-primary" />
+                    Category
+                  </CardTitle>
+                </CardHeader>
+                <CardContent>
+                  <Badge variant={'secondary'}>{category}</Badge>
+                </CardContent>
+              </Card>
+              <Card>
+                <CardHeader>
+                  <CardTitle className="flex items-center gap-2">
+                    <Clock className="w-6 h-6 text-primary" />
+                    Duration
+                  </CardTitle>
+                </CardHeader>
+                <CardContent>
+                  <p className="text-sm text-muted-foreground">{duration}</p>
+                </CardContent>
+              </Card>
+              <Card>
+                <CardHeader>
+                  <CardTitle className="flex items-center gap-2">
+                    <Bot className="w-6 h-6 text-primary" />
+                    Tools Used
+                  </CardTitle>
+                </CardHeader>
+                <CardContent>
+                  <div className="flex flex-wrap gap-2">
+                    {toolsUsed.map(tool => <Badge key={tool} variant="outline">{tool}</Badge>)}
+                  </div>
+                </CardContent>
+              </Card>
+            </div>
+          </div>
              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
                 <Card className="lg:col-span-3">
                     <CardHeader>
