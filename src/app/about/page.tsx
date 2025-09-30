@@ -119,7 +119,7 @@ export default function AboutPage() {
       </section>
 
       {/* Outside Work Section */}
-      <section className="py-16 md:py-24 bg-background">
+      <section className="pt-8 pb-16 md:pb-24 bg-background">
         <div className="container">
           <div className="flex justify-center items-center gap-3 mb-12">
             <Heart className="w-8 h-8 text-primary" />
