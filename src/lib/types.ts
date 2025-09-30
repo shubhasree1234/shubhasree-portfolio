@@ -42,10 +42,10 @@ export type Recommendation = {
   priority?: string;
   type?: string;
   tags: string[];
-  problem: string;
-  solution: string;
-  impact: string;
-  extra: {
+  problem?: string;
+  solution?: string;
+  impact?: string;
+  extra?: {
     type: string;
     value: string;
   };
