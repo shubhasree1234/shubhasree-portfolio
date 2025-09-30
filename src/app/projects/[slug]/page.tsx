@@ -71,7 +71,7 @@ export default function ProjectPage({ params }: ProjectPageProps) {
       </section>
 
       {/* Project Logo */}
-      <section className="py-8">
+      <section className="py-4">
         <div className="container flex justify-center">
           <Card className="max-w-sm text-center p-8">
               <div className="mx-auto bg-primary/10 rounded-lg w-16 h-16 flex items-center justify-center mb-4">
@@ -84,7 +84,7 @@ export default function ProjectPage({ params }: ProjectPageProps) {
       </section>
 
       {/* Project Details & Challenge */}
-      <section className="py-12">
+      <section className="py-4">
         <div className="container grid grid-cols-1 lg:grid-cols-2 gap-8">
             <Card>
                 <CardHeader className='flex-row items-center gap-4'>
@@ -138,7 +138,7 @@ export default function ProjectPage({ params }: ProjectPageProps) {
       </section>
 
       {/* Accordion Details */}
-      <section className="py-12">
+      <section className="py-4">
         <div className="container max-w-5xl mx-auto">
           <div className='flex items-center gap-3 mb-8'>
             <Rocket className="w-6 h-6 text-primary"/>
@@ -173,7 +173,7 @@ export default function ProjectPage({ params }: ProjectPageProps) {
       </section>
 
       {/* Discoveries */}
-      <section className="py-12 md:py-16 bg-background">
+      <section className="py-4 bg-background">
         <div className="container">
           <div className="flex items-center gap-3 mb-12">
             <TrendingUp className="w-8 h-8 text-primary"/>
@@ -200,7 +200,7 @@ export default function ProjectPage({ params }: ProjectPageProps) {
       </section>
 
       {/* Recommendations */}
-       <section className="py-12 md:py-16">
+       <section className="py-4">
         <div className="container">
           <div className='flex items-center gap-3 mb-12'>
             <Rocket className="w-8 h-8 text-primary"/>
@@ -245,7 +245,7 @@ export default function ProjectPage({ params }: ProjectPageProps) {
       </section>
 
       {/* Metrics */}
-      <section className="py-12 md:py-16 bg-card/50">
+      <section className="py-4 bg-card/50">
         <div className="container">
             <div className='flex items-center gap-3 mb-12'>
               <BarChart3 className="w-8 h-8 text-primary"/>
@@ -289,7 +289,7 @@ export default function ProjectPage({ params }: ProjectPageProps) {
       </section>
 
       {/* Considerations & Trade-offs */}
-      <section className="py-12 md:py-16">
+      <section className="py-4">
         <div className="container">
           <div className="flex items-center gap-3 mb-12">
             <Info className="w-8 h-8 text-primary" />
