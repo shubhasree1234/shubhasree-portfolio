@@ -118,33 +118,35 @@ export default function EducationPage() {
 
             {/* Research */}
             <section className="py-16 md:py-24">
-                <div className="container max-w-4xl mx-auto">
+                <div className="container">
                     <h2 className="text-3xl md:text-4xl font-bold tracking-tighter mb-12 text-center">Research Publication</h2>
-                    <Card>
-                        <CardHeader>
-                            <CardTitle>{RESEARCH_PUBLICATION.title}</CardTitle>
-                            <CardDescription className="text-primary pt-2">{RESEARCH_PUBLICATION.journal}</CardDescription>
-                        </CardHeader>
-                        <CardContent className="space-y-4">
-                           <p className="text-sm text-muted-foreground">{RESEARCH_PUBLICATION.description}</p>
-                           <div>
-                                <h3 className="font-semibold mb-2">Citation</h3>
-                                <blockquote className="border-l-2 pl-4 italic text-muted-foreground text-sm">
-                                    {RESEARCH_PUBLICATION.citation}
-                                </blockquote>
-                           </div>
-                        </CardContent>
-                        <CardContent className="flex items-center gap-4">
-                            <Button variant="default" asChild>
-                                <a href={RESEARCH_PUBLICATION.url} target="_blank" rel="noopener noreferrer">
-                                    Read Publication <ArrowUpRight className="ml-2 h-4 w-4" />
-                                </a>
-                            </Button>
-                             {RESEARCH_PUBLICATION.peerReviewed && (
-                                <Badge variant="outline">Peer Reviewed</Badge>
-                            )}
-                        </CardContent>
-                    </Card>
+                    <div className="max-w-4xl mx-auto">
+                        <Card>
+                            <CardHeader>
+                                <CardTitle>{RESEARCH_PUBLICATION.title}</CardTitle>
+                                <CardDescription className="text-primary pt-2">{RESEARCH_PUBLICATION.journal}</CardDescription>
+                            </CardHeader>
+                            <CardContent className="space-y-4">
+                            <p className="text-sm text-muted-foreground">{RESEARCH_PUBLICATION.description}</p>
+                            <div>
+                                    <h3 className="font-semibold mb-2">Citation</h3>
+                                    <blockquote className="border-l-2 pl-4 italic text-muted-foreground text-sm">
+                                        {RESEARCH_PUBLICATION.citation}
+                                    </blockquote>
+                            </div>
+                            </CardContent>
+                            <CardContent className="flex items-center gap-4">
+                                <Button variant="default" asChild>
+                                    <a href={RESEARCH_PUBLICATION.url} target="_blank" rel="noopener noreferrer">
+                                        Read Publication <ArrowUpRight className="ml-2 h-4 w-4" />
+                                    </a>
+                                </Button>
+                                {RESEARCH_PUBLICATION.peerReviewed && (
+                                    <Badge variant="outline">Peer Reviewed</Badge>
+                                )}
+                            </CardContent>
+                        </Card>
+                    </div>
                 </div>
             </section>
             
