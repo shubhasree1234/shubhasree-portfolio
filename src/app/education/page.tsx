@@ -30,9 +30,9 @@ export default function EducationPage() {
                                 </CardHeader>
                                 <CardContent className="flex-grow">
                                     <h4 className="font-semibold text-sm mb-3">Topics Covered:</h4>
-                                    <div className="flex flex-wrap gap-2">
+                                    <div className="grid grid-cols-3 gap-2">
                                         {edu.description.split(' | ').filter(topic => topic).map(topic => (
-                                            <Badge key={topic} variant="secondary">{topic.trim()}</Badge>
+                                            <Badge key={topic} variant="secondary" className="text-center justify-center">{topic.trim()}</Badge>
                                         ))}
                                     </div>
                                 </CardContent>
