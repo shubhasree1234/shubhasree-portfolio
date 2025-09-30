@@ -55,7 +55,7 @@ export default function EducationPage() {
                     <h2 className="text-3xl md:text-4xl font-bold tracking-tighter mb-12 text-center">Certifications & Fellowships</h2>
                     <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 max-w-6xl mx-auto">
                         {CERTIFICATIONS_DATA.map(cert => (
-                            <Card key={cert.name} className="flex flex-col">
+                            <Card key={cert.name} className="flex flex-col border">
                                 <CardHeader>
                                     <div className="flex items-center justify-between mb-2">
                                         <div className="flex items-center gap-2">
