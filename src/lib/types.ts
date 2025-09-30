@@ -71,6 +71,15 @@ export type Tradeoff = {
   potentialChallenge?: string;
 };
 
+export type Persona = {
+  name: string;
+  demographics: string;
+  currentBehavior: string;
+  painPoints: string[];
+  goals: string[];
+  devicePreference: string;
+}
+
 export type ProjectDetails = {
   logo?: string;
   subtitle: string;
@@ -87,13 +96,13 @@ export type ProjectDetails = {
       description: string;
     }[];
   }[];
-  recommendations: Recommendation[];
-  metrics: {
+  recommendations?: Recommendation[];
+  metrics?: {
     primary: Metric[];
     secondary: Metric[];
     framework?: string;
   };
-  tradeoffs: Tradeoff[];
+  tradeoffs?: Tradeoff[];
   ctaUrl: string;
   context?: string;
   marketLandscape?: string;
@@ -122,6 +131,60 @@ export type ProjectDetails = {
     description: string;
     url: string;
     feedbackEmail?: string;
+  };
+  researchContext?: string;
+  coreJTBD?: string;
+  researchFindings?: {
+    title: string;
+    description: string;
+    problems: {
+      title: string;
+      details: string;
+    }[];
+  };
+  targetPersonas?: Persona[];
+  researchMethodology?: {
+    title: string;
+    processFlow: string;
+    distribution?: string;
+    keyFindings?: string[];
+    structure?: string;
+    keyInsights?: string[];
+  }[];
+  problemPrioritization?: {
+    impactVsEffort: {
+      title: string;
+      effort: string;
+    }[];
+    rice: {
+      name: string;
+      score: number;
+    }[];
+  };
+  customerJourneyMap?: {
+    stage: string;
+    touchpoints: string;
+    thoughts: string;
+    emotions: string;
+    painPoints: string;
+    opportunities: string;
+  }[];
+  outcomeAndImpact?: {
+    deliverables: string[];
+    keyInsights: {
+      primary: string;
+      criticalSuccessFactors: string[];
+    };
+    productImplications: {
+      mvp: string[];
+      phase2: string[];
+      phase3: string[];
+    };
+    marketPositioning: string;
+  };
+  methodologyOverview?: {
+    process: string;
+    rigor: string[];
   };
 };
 
