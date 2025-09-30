@@ -28,8 +28,13 @@ export default function EducationPage() {
                                     <CardDescription>{edu.institution}</CardDescription>
                                     <p className="text-xs text-muted-foreground pt-1">{edu.period}</p>
                                 </CardHeader>
-                                <CardContent className="flex-grow">
-                                    <p className="text-sm text-muted-foreground">{edu.description}</p>
+                                <CardContent className="flex-grow space-y-4">
+                                    <h4 className="font-semibold text-sm">Topics Covered:</h4>
+                                    <div className="flex flex-wrap gap-2">
+                                        {edu.description.split(' | ').filter(topic => topic).map(topic => (
+                                            <Badge key={topic} variant="secondary">{topic}</Badge>
+                                        ))}
+                                    </div>
                                 </CardContent>
                                 <CardContent>
                                     <Button variant="outline" size="sm" asChild>

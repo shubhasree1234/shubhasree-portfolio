@@ -160,9 +160,27 @@ export const EXPERIENCE_DATA: Experience[] = [
 ];
 
 export const EDUCATION_DATA: EducationItem[] = [
-    { degree: 'MBA in Marketing', institution: 'ICFAI Business School (IBS), Mumbai', period: '2016-2018', description: 'Focused on marketing strategies and brand management.', url: 'https://drive.google.com/file/d/1z_xXgB3LqNRU9ZhYlOMWt_LS6JiZ14Mn/view' },
-    { degree: "Master's in Commerce", institution: 'University of Calcutta, Kolkata', period: '2014-2016', description: 'Specialized in financial markets and accounting.', url: 'https://drive.google.com/file/d/1YPjy9Y3TI5MkxEaWOSQ0U9o9ub1FUwXM/view' },
-    { degree: "Bachelor's in Commerce", institution: 'Shri Shikshayatan College, Kolkata', period: '2011-2014', description: 'Foundation in commerce, economics, and business studies.', url: 'https://drive.google.com/file/d/15HVXW1NXBLA5klytHOUGiqvEK4sGHGMw/view' },
+    { 
+        degree: 'MBA in Finance, Marketing', 
+        institution: 'KIIT School of Management (KSOM), Bhubaneswar', 
+        period: 'Jun, 2016 → May, 2018', 
+        description: 'Portfolio Management | Marketing | Accounting | Business Development | Management | Financial Services', 
+        url: 'https://drive.google.com/file/d/1z_xXgB3LqNRU9ZhYlOMWt_LS6JiZ14Mn/view' 
+    },
+    { 
+        degree: 'M.Sc. in Applied Geology', 
+        institution: 'University of Calcutta', 
+        period: 'Jun, 2012 → May, 2014', 
+        description: 'Geological Mapping | Structural Geology | ArcGIS | Petroleum Geology | AutoCAD | Geology | Geophysics | Geochemistry', 
+        url: 'https://drive.google.com/file/d/1YPjy9Y3TI5MkxEaWOSQ0U9o9ub1FUwXM/view' 
+    },
+    { 
+        degree: 'B.Sc. in Geology', 
+        institution: 'University of Calcutta', 
+        period: 'Jun, 2009 → May, 2012', 
+        description: 'Mineral Exploration | Geological Mapping | Structural Geology | Economic Geology', 
+        url: 'https://drive.google.com/file/d/15HVXW1NXBLA5klytHOUGiqvEK4sGHGMw/view' 
+    },
 ];
 
 export const CERTIFICATIONS_DATA: Certification[] = [
