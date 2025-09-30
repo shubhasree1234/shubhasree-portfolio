@@ -102,7 +102,7 @@ export default function ExperiencePage() {
                                 <CardTitle className="text-lg">Learning Goals</CardTitle>
                             </CardHeader>
                             <CardContent className="flex-grow">
-                                <ul className="text-sm text-muted-foreground space-y-2">
+                                <ul className="text-muted-foreground space-y-2">
                                     <li>Advanced LLM Applications</li>
                                     <li>Product Launch Strategy</li>
                                     <li>Scalable System Design</li>
@@ -115,7 +115,7 @@ export default function ExperiencePage() {
                                 <CardTitle className="text-lg">Areas of Interest</CardTitle>
                             </CardHeader>
                             <CardContent className="flex-grow">
-                                 <ul className="text-sm text-muted-foreground space-y-2">
+                                 <ul className="text-muted-foreground space-y-2">
                                     <li>AI-native SaaS products</li>
                                     <li>Personalized EdTech</li>
                                     <li>Data Privacy in AI</li>
