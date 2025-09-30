@@ -5,7 +5,7 @@ import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
-import { ArrowLeft, ArrowUpRight, Lightbulb, Search, Target, Users, AlertTriangle, Rocket, DraftingCompass, BarChart3, TrendingUp, Info, MapIcon, Trophy, CheckCircle, FileText, BarChart2, Check, Circle, UserCheck, Video, Figma, Briefcase } from 'lucide-react';
+import { ArrowLeft, ArrowUpRight, Lightbulb, Search, Target, Users, AlertTriangle, Rocket, DraftingCompass, BarChart3, TrendingUp, Info, MapIcon, Trophy, CheckCircle, FileText, BarChart2, Check, Circle, UserCheck, Video, Figma, Briefcase, BookOpen, Clock, Bot, BrainCircuit } from 'lucide-react';
 import { CtaSection } from '@/components/cta-section';
 import type { AccordionItemData } from '@/lib/types';
 import { cn } from '@/lib/utils';
@@ -81,81 +81,123 @@ export default function ProjectPage() {
         </div>
       </section>
 
-      {/* Project Details & Challenge */}
+      {/* Project Overview */}
       <section className="py-16">
-        <div className="container grid grid-cols-1 lg:grid-cols-2 gap-8">
-            <Card>
-                <CardHeader className='flex-row items-center gap-4'>
-                    <Target className="w-6 h-6 text-primary"/>
-                    <CardTitle>Project Details</CardTitle>
-                </CardHeader>
-                <CardContent className="pt-6 space-y-6">
-                    <div>
-                        <h3 className="font-semibold mb-2">Category</h3>
-                        <Badge variant={'secondary'}>{category}</Badge>
-                    </div>
-                    <div>
-                        <h3 className="font-semibold mb-2">Summary</h3>
+        <div className="container">
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-8">
+                <Card className="lg:col-span-2">
+                    <CardHeader>
+                        <CardTitle className="flex items-center gap-2">
+                            <BookOpen className="w-6 h-6 text-primary"/>
+                            Summary
+                        </CardTitle>
+                    </CardHeader>
+                    <CardContent>
                         <ReactMarkdown className="text-sm text-muted-foreground whitespace-pre-line">{summary}</ReactMarkdown>
-                    </div>
-                     <div>
-                        <h3 className="font-semibold mb-2">Duration</h3>
+                    </CardContent>
+                </Card>
+                 <Card>
+                    <CardHeader>
+                        <CardTitle className="flex items-center gap-2">
+                            <Target className="w-6 h-6 text-primary"/>
+                            Category
+                        </CardTitle>
+                    </CardHeader>
+                    <CardContent>
+                        <Badge variant={'secondary'}>{category}</Badge>
+                    </CardContent>
+                </Card>
+                 <Card>
+                    <CardHeader>
+                         <CardTitle className="flex items-center gap-2">
+                            <Clock className="w-6 h-6 text-primary"/>
+                            Duration
+                        </CardTitle>
+                    </CardHeader>
+                    <CardContent>
                         <p className="text-sm text-muted-foreground">{duration}</p>
-                    </div>
-                     <div>
-                        <h3 className="font-semibold mb-2">Skills Demonstrated</h3>
+                    </CardContent>
+                </Card>
+                <Card>
+                    <CardHeader>
+                         <CardTitle className="flex items-center gap-2">
+                            <BrainCircuit className="w-6 h-6 text-primary"/>
+                            Skills Demonstrated
+                        </CardTitle>
+                    </CardHeader>
+                    <CardContent>
                         <div className="flex flex-wrap gap-2">
                             {skillsDemonstrated.map(skill => <Badge key={skill} variant="outline">{skill}</Badge>)}
                         </div>
-                    </div>
-                     <div>
-                        <h3 className="font-semibold mb-2">Tools Used</h3>
+                    </CardContent>
+                </Card>
+                <Card>
+                    <CardHeader>
+                         <CardTitle className="flex items-center gap-2">
+                            <Bot className="w-6 h-6 text-primary"/>
+                            Tools Used
+                        </CardTitle>
+                    </CardHeader>
+                    <CardContent>
                         <div className="flex flex-wrap gap-2">
                             {toolsUsed.map(tool => <Badge key={tool} variant="outline">{tool}</Badge>)}
                         </div>
-                    </div>
-                </CardContent>
-            </Card>
-            <Card>
-                <CardHeader className='flex-row items-center gap-4'>
-                    <Lightbulb className="w-6 h-6 text-primary"/>
-                    <CardTitle>Project Challenge</CardTitle>
-                </CardHeader>
-                <CardContent className="pt-6 space-y-6">
-                     <div>
-                        <h3 className="font-semibold text-primary mb-2">Main Question</h3>
-                        <p className="text-sm text-foreground">{challenge}</p>
-                    </div>
-                    <div>
-                        <h3 className="font-semibold text-primary mb-2">Brief Description</h3>
+                    </CardContent>
+                </Card>
+            </div>
+             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <Card className="lg:col-span-3">
+                    <CardHeader>
+                         <CardTitle className="flex items-center gap-2">
+                            <Lightbulb className="w-6 h-6 text-primary"/>
+                            Main Question
+                        </CardTitle>
+                    </CardHeader>
+                    <CardContent>
+                        <p className="text-lg text-foreground font-semibold">{challenge}</p>
+                    </CardContent>
+                </Card>
+                 <Card className="lg:col-span-3">
+                    <CardHeader>
+                         <CardTitle>Brief Description</CardTitle>
+                    </CardHeader>
+                    <CardContent>
                         <ReactMarkdown className="text-sm text-muted-foreground whitespace-pre-line">{briefDescription}</ReactMarkdown>
-                    </div>
-                    {clientContext && (
-                        <div>
-                            <h3 className="font-semibold text-primary mb-2">Client Context - Langy's</h3>
+                    </CardContent>
+                </Card>
+                 {clientContext && (
+                    <Card>
+                        <CardHeader><CardTitle>Client Context - Langy's</CardTitle></CardHeader>
+                        <CardContent>
                             <ReactMarkdown className="text-sm text-muted-foreground whitespace-pre-line">{clientContext}</ReactMarkdown>
-                        </div>
-                    )}
-                    {productContext && (
-                         <div>
-                            <h3 className="font-semibold text-primary mb-2">Product Context - Zomato Analytica</h3>
+                        </CardContent>
+                    </Card>
+                )}
+                {productContext && (
+                    <Card>
+                        <CardHeader><CardTitle>Product Context - Zomato Analytica</CardTitle></CardHeader>
+                        <CardContent>
                             <ReactMarkdown className="text-sm text-muted-foreground whitespace-pre-line">{productContext}</ReactMarkdown>
-                        </div>
-                    )}
-                    {whenBrandsApproach && (
-                         <div>
-                            <h3 className="font-semibold text-primary mb-2">When Brands Approach Zomato Analytica</h3>
-                            <ReactMarkdown className="text-sm text-muted-foreground whitespace-pre-line">{whenBrandsApproach}</ReactMarkdown>
-                        </div>
-                    )}
-                    {projectDeliverables && (
-                         <div>
-                            <h3 className="font-semibold text-primary mb-2">Deliverables</h3>
+                        </CardContent>
+                    </Card>
+                )}
+                {whenBrandsApproach && (
+                    <Card>
+                        <CardHeader><CardTitle>Use Cases</CardTitle></CardHeader>
+                        <CardContent>
+                             <ReactMarkdown className="text-sm text-muted-foreground whitespace-pre-line">{whenBrandsApproach}</ReactMarkdown>
+                        </CardContent>
+                    </Card>
+                )}
+                 {projectDeliverables && (
+                    <Card className="lg:col-span-3">
+                        <CardHeader><CardTitle>Deliverables</CardTitle></CardHeader>
+                        <CardContent>
                             <p className="text-sm text-muted-foreground">{projectDeliverables}</p>
-                        </div>
-                    )}
-                </CardContent>
-            </Card>
+                        </CardContent>
+                    </Card>
+                )}
+            </div>
         </div>
       </section>
       
