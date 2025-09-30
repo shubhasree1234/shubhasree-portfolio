@@ -62,17 +62,15 @@ export default function EducationPage() {
                         {CERTIFICATIONS_DATA.map(cert => (
                             <Card key={cert.name} className="border">
                                 <CardHeader>
-                                    <div className="flex items-center justify-between mb-2">
-                                        <div className="flex items-center gap-2">
-                                          <Check className="w-5 h-5 text-green-500" />
-                                          <Badge variant="secondary">Verified</Badge>
+                                    <div className="flex flex-col sm:flex-row justify-between sm:items-start gap-4">
+                                        <div className="flex-grow">
+                                            <CardTitle className="text-xl">{cert.name}</CardTitle>
                                         </div>
-                                        <div className="flex items-center gap-2 text-xs text-muted-foreground">
+                                        <div className="flex items-center gap-2 text-xs text-muted-foreground whitespace-nowrap">
                                           <Calendar className="w-4 h-4"/>
                                           <span>{cert.period}</span>
                                         </div>
                                     </div>
-                                    <CardTitle className="text-xl pt-2">{cert.name}</CardTitle>
                                     <CardDescription>{cert.issuer}</CardDescription>
                                 </CardHeader>
                                 <CardContent className="flex-grow space-y-4">
