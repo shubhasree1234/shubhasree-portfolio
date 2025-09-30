@@ -139,7 +139,7 @@ export default function ProjectPage({ params }: ProjectPageProps) {
 
       {/* Accordion Details */}
       <section className="py-12">
-        <div className="container max-w-4xl mx-auto">
+        <div className="container max-w-5xl mx-auto">
           <div className='flex items-center gap-3 mb-8'>
             <Rocket className="w-6 h-6 text-primary"/>
             <h2 className="text-3xl font-bold tracking-tighter">My Approach</h2>
