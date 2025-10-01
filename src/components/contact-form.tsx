@@ -17,6 +17,7 @@ import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { useToast } from "@/hooks/use-toast";
 import { Send } from "lucide-react";
+import { CONTACT_INFO } from "@/lib/constants";
 
 const formSchema = z.object({
   name: z.string().min(2, {
@@ -47,10 +48,17 @@ export function ContactForm() {
     });
 
     function onSubmit(values: z.infer<typeof formSchema>) {
-        console.log("Form submitted:", values);
+        const mailtoLink = `mailto:${CONTACT_INFO.email}?subject=${encodeURIComponent(values.subject)}&body=${encodeURIComponent(
+      `Name: ${values.name}\nEmail: ${values.email}\n\nMessage:\n${values.message}`
+    )}`;
+    
+        if (typeof window !== "undefined") {
+            window.location.href = mailtoLink;
+        }
+
         toast({
-            title: "Message Sent!",
-            description: "Thank you for reaching out. I'll get back to you shortly.",
+            title: "Ready to Send!",
+            description: "Your email client has been opened to send the message.",
         });
         form.reset();
     }
