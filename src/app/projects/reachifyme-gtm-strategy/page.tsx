@@ -210,17 +210,17 @@ export default function ProjectPage() {
                 </Card>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
                     {context && (
-                        <Card className="h-full">
+                        <Card className="flex flex-col">
                             <CardHeader><CardTitle>Context</CardTitle></CardHeader>
-                            <CardContent>
+                            <CardContent className="flex-grow">
                                 <ReactMarkdown className="text-sm text-muted-foreground whitespace-pre-line">{context}</ReactMarkdown>
                             </CardContent>
                         </Card>
                     )}
                     {marketLandscape && (
-                        <Card className="h-full">
+                        <Card className="flex flex-col">
                             <CardHeader><CardTitle>Market Landscape</CardTitle></CardHeader>
-                            <CardContent>
+                            <CardContent className="flex-grow">
                                 <ReactMarkdown className="text-sm text-muted-foreground whitespace-pre-line">{marketLandscape}</ReactMarkdown>
                             </CardContent>
                         </Card>
@@ -686,6 +686,7 @@ export default function ProjectPage() {
     </>
   );
 }
+
 
 
 
