@@ -1,37 +1,191 @@
 {
   "entities": {
-    "UserProfile": {
-      "title": "User Profile",
-      "description": "Represents a user's public profile.",
+    "Project": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "Project",
       "type": "object",
+      "description": "Represents a project in Shubhasree Sarkar's portfolio.",
       "properties": {
-        "displayName": {
+        "id": {
           "type": "string",
-          "description": "The user's display name."
+          "description": "Unique identifier for the project."
         },
-        "photoURL": {
+        "title": {
           "type": "string",
-          "format": "uri",
-          "description": "URL of the user's profile picture."
+          "description": "The title of the project."
         },
-        "email": {
+        "description": {
           "type": "string",
-          "format": "email",
-          "description": "The user's email address."
+          "description": "A brief description of the project."
+        },
+        "imageUrl": {
+          "type": "string",
+          "description": "URL of the image representing the project.",
+          "format": "uri"
+        },
+        "projectUrl": {
+          "type": "string",
+          "description": "URL of the project or case study.",
+          "format": "uri"
+        },
+        "type": {
+          "type": "string",
+          "description": "Type of project (e.g., Academic, Hackathon)."
+        },
+        "duration": {
+          "type": "string",
+          "description": "Duration of the project (e.g., 3 weeks, 48 hours)."
         }
       },
-      "required": ["displayName", "email"]
+      "required": [
+        "id",
+        "title",
+        "description",
+        "imageUrl",
+        "projectUrl",
+        "type",
+        "duration"
+      ]
+    },
+    "Experience": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "Experience",
+      "type": "object",
+      "description": "Represents a work experience entry in Shubhasree Sarkar's portfolio.",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Unique identifier for the experience entry."
+        },
+        "company": {
+          "type": "string",
+          "description": "The name of the company."
+        },
+        "role": {
+          "type": "string",
+          "description": "The role or position held at the company."
+        },
+        "startDate": {
+          "type": "string",
+          "description": "The start date of the employment.",
+          "format": "date-time"
+        },
+        "endDate": {
+          "type": "string",
+          "description": "The end date of the employment. Can be null if currently employed.",
+          "format": "date-time"
+        },
+        "description": {
+          "type": "string",
+          "description": "A description of the responsibilities and achievements in this role."
+        }
+      },
+      "required": [
+        "id",
+        "company",
+        "role",
+        "startDate",
+        "description"
+      ]
+    },
+    "Education": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "Education",
+      "type": "object",
+      "description": "Represents an education entry in Shubhasree Sarkar's portfolio.",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Unique identifier for the education entry."
+        },
+        "institution": {
+          "type": "string",
+          "description": "The name of the educational institution."
+        },
+        "degree": {
+          "type": "string",
+          "description": "The degree or certification obtained."
+        },
+        "graduationDate": {
+          "type": "string",
+          "description": "The graduation or completion date.",
+          "format": "date-time"
+        },
+        "link": {
+          "type": "string",
+          "description": "Link to degree details.",
+          "format": "uri"
+        },
+        "description": {
+          "type": "string",
+          "description": "A description of the studies or program."
+        }
+      },
+      "required": [
+        "id",
+        "institution",
+        "degree",
+        "graduationDate"
+      ]
     }
   },
   "auth": {
-    "providers": ["anonymous"]
+    "providers": [
+      "password",
+      "anonymous"
+    ]
   },
   "firestore": {
-    "/users/{userId}": {
-      "schema": {
-        "$ref": "#/backend/entities/UserProfile"
+    "structure": [
+      {
+        "path": "/projects/{projectId}",
+        "definition": {
+          "entityName": "Project",
+          "schema": {
+            "$ref": "#/backend/entities/Project"
+          },
+          "description": "Stores project data for Shubhasree Sarkar's portfolio.",
+          "params": [
+            {
+              "name": "projectId",
+              "description": "Unique identifier for the project."
+            }
+          ]
+        }
       },
-      "description": "Stores public user profile information."
-    }
+      {
+        "path": "/experience/{experienceId}",
+        "definition": {
+          "entityName": "Experience",
+          "schema": {
+            "$ref": "#/backend/entities/Experience"
+          },
+          "description": "Stores work experience entries for Shubhasree Sarkar's portfolio.",
+          "params": [
+            {
+              "name": "experienceId",
+              "description": "Unique identifier for the experience entry."
+            }
+          ]
+        }
+      },
+      {
+        "path": "/education/{educationId}",
+        "definition": {
+          "entityName": "Education",
+          "schema": {
+            "$ref": "#/backend/entities/Education"
+          },
+          "description": "Stores education entries for Shubhasree Sarkar's portfolio.",
+          "params": [
+            {
+              "name": "educationId",
+              "description": "Unique identifier for the education entry."
+            }
+          ]
+        }
+      }
+    ],
+    "reasoning": "The Firestore structure is designed to store portfolio data, including projects, experience, and education details. Each data type is stored in its own top-level collection. This approach promotes structural segregation, simplifying security rules and queries. The structure prioritizes ease of management and scalability for Shubhasree Sarkar's portfolio website.\n\nAuthorization Independence:  Since there's no complex ownership or shared access logic described in the app requirements (everything is managed by Shubhasree), the structure does not necessitate denormalization of authorization data. All data is essentially 'public' in the context of the portfolio, and security primarily focuses on preventing unauthorized modification, which would typically be handled through Firebase Authentication and server-side logic if updates were allowed.\n\nQAPs (Rules are not Filters):  The structure enables secure list operations by storing each data type in its own collection. This allows for simple security rules that permit read access to all documents within a collection, as the data does not require filtering based on user roles or permissions."
   }
 }
