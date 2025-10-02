@@ -161,11 +161,9 @@ export default function ProjectPage() {
       {/* Project Challenge */}
        <section className="pb-16">
         <div className="container">
-            <div className="lg:col-span-2 mt-8">
-                 <div className='flex items-center gap-3 mb-8'>
-                    <Lightbulb className="w-8 h-8 text-primary"/>
-                    <h2 className="text-3xl font-bold tracking-tighter">Project Challenge</h2>
-                </div>
+            <div className='flex items-center gap-3 mb-8'>
+                <Lightbulb className="w-8 h-8 text-primary"/>
+                <h2 className="text-3xl font-bold tracking-tighter">Project Challenge</h2>
             </div>
              <div className="grid grid-cols-1 gap-8">
                  <Card>
@@ -199,7 +197,7 @@ export default function ProjectPage() {
                             <li>Retaining users for extended periods beyond initial intent</li>
                             <li>Encouraging continuous content consumption across multiple videos</li>
                             <li>Reducing drop-off rates between videos and maintaining momentum</li>
-                            <li className='whitespace-nowrap'>Competing with platforms like Netflix and TikTok that excel at binge-watching</li>
+                            <li>Competing with platforms like Netflix and TikTok that excel at binge-watching</li>
                           </ul>
                         </CardContent>
                     </Card>
@@ -310,8 +308,8 @@ export default function ProjectPage() {
                         <p>Segmented YouTube users into three primary personas based on viewing behavior:</p>
                         <ul className="list-disc list-inside space-y-1">
                             <li>Casual Viewers (35%): Watch sporadically, high drop-off. Pain points: Decision fatigue, unclear next video.</li>
-                            <li className="whitespace-nowrap">Binge Watchers (40%): Consume multiple videos, frustrated by interruptions. Pain points: Losing place, irrelevant suggestions.</li>
-                            <li className="whitespace-nowrap">Niche Enthusiasts (25%): Deeply interested in specific topics, want more curation. Pain points: Limited curation tools, missing new content from favorite creators.</li>
+                            <li>Binge Watchers (40%): Consume multiple videos, frustrated by interruptions. Pain points: Losing place, irrelevant suggestions.</li>
+                            <li>Niche Enthusiasts (25%): Deeply interested in specific topics, want more curation. Pain points: Limited curation tools, missing new content from favorite creators.</li>
                         </ul>
                     </div>
                 </AccordionContent>
@@ -413,14 +411,14 @@ export default function ProjectPage() {
                   <CardHeader>
                     <CardTitle className="text-xl">{rec.title}</CardTitle>
                   </CardHeader>
-                  <CardContent className="flex-grow space-y-2">
+                  <CardContent className="flex-grow space-y-4">
                       <div>
                           <h4 className='font-semibold text-primary mb-2'>Current Problem</h4>
                           <p className='text-sm text-muted-foreground'>{rec.currentProblem}</p>
                       </div>
                       <div>
                           <h4 className='font-semibold text-primary mb-2'>Proposed Solution</h4>
-                           <ul className="list-disc list-inside text-sm text-muted-foreground space-y-0">
+                           <ul className="list-disc list-inside text-sm text-muted-foreground space-y-1">
                             {rec.proposedSolution?.split('\n').map((line, index) => (
                                 line.trim() && <li key={index}>{line.replace(/^- /, '')}</li>
                             ))}
@@ -428,7 +426,7 @@ export default function ProjectPage() {
                       </div>
                       <div>
                           <h4 className='font-semibold text-primary mb-2'>Implementation Approach</h4>
-                           <ul className="list-disc list-inside text-sm text-muted-foreground space-y-0">
+                           <ul className="list-disc list-inside text-sm text-muted-foreground space-y-1">
                             {rec.implementationApproach?.split('\n').map((line, index) => (
                                 line.trim() && <li key={index}>{line.replace(/^- /, '')}</li>
                             ))}
@@ -436,7 +434,7 @@ export default function ProjectPage() {
                       </div>
                       <div>
                           <h4 className='font-semibold text-primary mb-2'>Expected Impact</h4>
-                           <ul className="list-disc list-inside text-sm text-muted-foreground space-y-0">
+                           <ul className="list-disc list-inside text-sm text-muted-foreground space-y-1">
                             {rec.expectedImpact?.split('\n').map((line, index) => (
                                 line.trim() && <li key={index}>{line.replace(/^- /, '')}</li>
                             ))}
@@ -569,7 +567,7 @@ export default function ProjectPage() {
                 <CardHeader>
                   <CardTitle>Strategic Deliverables</CardTitle>
                 </CardHeader>
-                <CardContent className="pt-6 grid grid-cols-1 md:grid-cols-3 gap-8">
+                <CardContent className="p-6 pt-6 grid grid-cols-1 md:grid-cols-3 gap-8">
                   <Card>
                     <CardHeader><CardTitle className="text-lg">Comprehensive Product Roadmap</CardTitle></CardHeader>
                     <CardContent>
