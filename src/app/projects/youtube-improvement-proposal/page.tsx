@@ -409,22 +409,34 @@ export default function ProjectPage() {
                   <CardHeader>
                     <CardTitle className="text-xl">{rec.title}</CardTitle>
                   </CardHeader>
-                  <CardContent className="flex-grow space-y-2">
+                  <CardContent className="flex-grow space-y-4">
                       <div>
-                          <h4 className='font-semibold text-primary'>Current Problem</h4>
-                          <p className='text-sm text-muted-foreground leading-snug'>{rec.currentProblem}</p>
+                          <h4 className='font-semibold text-primary mb-2'>Current Problem</h4>
+                          <p className='text-sm text-muted-foreground'>{rec.currentProblem}</p>
                       </div>
                       <div>
-                          <h4 className='font-semibold text-primary'>Proposed Solution</h4>
-                           <ReactMarkdown className="text-sm text-muted-foreground leading-snug whitespace-pre-line" components={{p: ({...props}) => <p className="mb-1" {...props} />}}>{rec.proposedSolution}</ReactMarkdown>
+                          <h4 className='font-semibold text-primary mb-2'>Proposed Solution</h4>
+                           <ul className="list-disc list-inside text-sm text-muted-foreground space-y-1">
+                            {rec.proposedSolution?.split('\n').map((line, index) => (
+                                line.trim() && <li key={index}>{line.replace(/^- /, '')}</li>
+                            ))}
+                           </ul>
                       </div>
                       <div>
-                          <h4 className='font-semibold text-primary'>Implementation Approach</h4>
-                           <ReactMarkdown className="text-sm text-muted-foreground leading-snug whitespace-pre-line" components={{p: ({...props}) => <p className="mb-1" {...props} />}}>{rec.implementationApproach}</ReactMarkdown>
+                          <h4 className='font-semibold text-primary mb-2'>Implementation Approach</h4>
+                           <ul className="list-disc list-inside text-sm text-muted-foreground space-y-1">
+                            {rec.implementationApproach?.split('\n').map((line, index) => (
+                                line.trim() && <li key={index}>{line.replace(/^- /, '')}</li>
+                            ))}
+                           </ul>
                       </div>
                       <div>
-                          <h4 className='font-semibold text-primary'>Expected Impact</h4>
-                           <ReactMarkdown className="text-sm text-muted-foreground leading-snug whitespace-pre-line" components={{p: ({...props}) => <p className="mb-1" {...props} />}}>{rec.expectedImpact}</ReactMarkdown>
+                          <h4 className='font-semibold text-primary mb-2'>Expected Impact</h4>
+                           <ul className="list-disc list-inside text-sm text-muted-foreground space-y-1">
+                            {rec.expectedImpact?.split('\n').map((line, index) => (
+                                line.trim() && <li key={index}>{line.replace(/^- /, '')}</li>
+                            ))}
+                           </ul>
                       </div>
                   </CardContent>
                 </Card>
