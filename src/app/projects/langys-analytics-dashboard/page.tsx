@@ -85,8 +85,11 @@ export default function ProjectPage() {
       {/* Project Overview */}
       <section className="py-16">
         <div className="container">
-          <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 mb-8">
-            {/* Left Column */}
+          <div className='flex items-center gap-3 mb-8'>
+            <Target className="w-8 h-8 text-primary"/>
+            <h2 className="text-3xl font-bold tracking-tighter">Project Overview</h2>
+          </div>
+          <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
             <div className="lg:col-span-2 space-y-8">
               <Card>
                 <CardHeader>
@@ -113,8 +116,6 @@ export default function ProjectPage() {
                 </CardContent>
               </Card>
             </div>
-
-            {/* Right Column */}
             <div className="space-y-8">
               <Card>
                 <CardHeader>
@@ -153,59 +154,59 @@ export default function ProjectPage() {
               </Card>
             </div>
           </div>
-             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mt-8">
+            <Card className="lg:col-span-3">
+                <CardHeader>
+                     <CardTitle className="flex items-center gap-2">
+                        <Lightbulb className="w-6 h-6 text-primary"/>
+                        Main Question
+                    </CardTitle>
+                </CardHeader>
+                <CardContent>
+                    <p className="text-lg text-foreground font-semibold">{challenge}</p>
+                </CardContent>
+            </Card>
+             <Card className="lg:col-span-3">
+                <CardHeader>
+                     <CardTitle>Brief Description</CardTitle>
+                </CardHeader>
+                <CardContent>
+                    <ReactMarkdown className="text-sm text-muted-foreground whitespace-pre-line">{briefDescription}</ReactMarkdown>
+                </CardContent>
+            </Card>
+             {clientContext && (
+                <Card>
+                    <CardHeader><CardTitle>Client Context - Langy's</CardTitle></CardHeader>
+                    <CardContent>
+                        <ReactMarkdown className="text-sm text-muted-foreground whitespace-pre-line">{clientContext}</ReactMarkdown>
+                    </CardContent>
+                </Card>
+            )}
+            {productContext && (
+                <Card>
+                    <CardHeader><CardTitle>Product Context - Zomato Analytica</CardTitle></CardHeader>
+                    <CardContent>
+                        <ReactMarkdown className="text-sm text-muted-foreground whitespace-pre-line">{productContext}</ReactMarkdown>
+                    </CardContent>
+                </Card>
+            )}
+            {whenBrandsApproach && (
+                <Card>
+                    <CardHeader><CardTitle>Use Cases</CardTitle></CardHeader>
+                    <CardContent>
+                         <ReactMarkdown className="text-sm text-muted-foreground whitespace-pre-line">{whenBrandsApproach}</ReactMarkdown>
+                    </CardContent>
+                </Card>
+            )}
+             {projectDeliverables && (
                 <Card className="lg:col-span-3">
-                    <CardHeader>
-                         <CardTitle className="flex items-center gap-2">
-                            <Lightbulb className="w-6 h-6 text-primary"/>
-                            Main Question
-                        </CardTitle>
-                    </CardHeader>
+                    <CardHeader><CardTitle>Deliverables</CardTitle></CardHeader>
                     <CardContent>
-                        <p className="text-lg text-foreground font-semibold">{challenge}</p>
+                        <p className="text-sm text-muted-foreground">{projectDeliverables}</p>
                     </CardContent>
                 </Card>
-                 <Card className="lg:col-span-3">
-                    <CardHeader>
-                         <CardTitle>Brief Description</CardTitle>
-                    </CardHeader>
-                    <CardContent>
-                        <ReactMarkdown className="text-sm text-muted-foreground whitespace-pre-line">{briefDescription}</ReactMarkdown>
-                    </CardContent>
-                </Card>
-                 {clientContext && (
-                    <Card>
-                        <CardHeader><CardTitle>Client Context - Langy's</CardTitle></CardHeader>
-                        <CardContent>
-                            <ReactMarkdown className="text-sm text-muted-foreground whitespace-pre-line">{clientContext}</ReactMarkdown>
-                        </CardContent>
-                    </Card>
-                )}
-                {productContext && (
-                    <Card>
-                        <CardHeader><CardTitle>Product Context - Zomato Analytica</CardTitle></CardHeader>
-                        <CardContent>
-                            <ReactMarkdown className="text-sm text-muted-foreground whitespace-pre-line">{productContext}</ReactMarkdown>
-                        </CardContent>
-                    </Card>
-                )}
-                {whenBrandsApproach && (
-                    <Card>
-                        <CardHeader><CardTitle>Use Cases</CardTitle></CardHeader>
-                        <CardContent>
-                             <ReactMarkdown className="text-sm text-muted-foreground whitespace-pre-line">{whenBrandsApproach}</ReactMarkdown>
-                        </CardContent>
-                    </Card>
-                )}
-                 {projectDeliverables && (
-                    <Card className="lg:col-span-3">
-                        <CardHeader><CardTitle>Deliverables</CardTitle></CardHeader>
-                        <CardContent>
-                            <p className="text-sm text-muted-foreground">{projectDeliverables}</p>
-                        </CardContent>
-                    </Card>
-                )}
-            </div>
+            )}
+          </div>
         </div>
       </section>
       
