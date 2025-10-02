@@ -1,34 +1,28 @@
 /**
- * @fileoverview Firestore Security Rules for Shubhasree Sarkar's portfolio.
- *
- * Core Philosophy:
- * This ruleset allows public read access to all portfolio data (projects, experience, and education).
- * Write access is denied to all clients. In a real application, write access would be managed through
- * a backend or Cloud Functions, likely authenticated as an administrator.
- *
- * Data Structure:
- * Data is stored in three top-level collections: /projects/{projectId}, /experience/{experienceId},
- * and /education/{educationId}. Each collection contains documents representing portfolio items.
- *
- * Key Security Decisions:
- * - Public read access is granted to all collections to display portfolio information.
- * - All write access is denied to client applications to prevent unauthorized modifications.
- * - No data validation is performed in rules due to the prototyping nature of this project.
- *
- * Note: In a production environment, you would likely have a separate administrative interface
- * or Cloud Functions to manage the data in these collections.  These rules only secure the data
- * against direct client-side modifications.
+ * @description This ruleset provides open read access to all portfolio data (projects, experience, education, and contact submissions).
+ *  Write operations (create, update, delete) are disallowed on all collections to prevent unauthorized modifications.
+ * @dataStructure
+ * - /projects/{projectId}: Stores project data.
+ * - /experience/{experienceId}: Stores work experience entries.
+ * - /education/{educationId}: Stores education entries.
+ * - /contacts/{contactId}: Stores contact form submissions.
+ * @keySecurityDecisions
+ * - All data is considered publicly readable for portfolio display purposes.
+ * - Write operations are disabled to prevent unauthorized data modifications.
+ * - There is no user-based access control as the data is intended to be managed externally.
+ * @denormalizationForAuthorization N/A (no authorization needed for reads; writes are disabled)
+ * @structuralSegregation Each data type (projects, experience, etc.) is stored in its own top-level collection.
  */
 rules_version = '2';
 service cloud.firestore {
   match /databases/{database}/documents {
 
     /**
-     * @description Allows public read access to projects. All writes are denied.
+     * @description Allows anyone to read project data. Write operations are disallowed.
      * @path /projects/{projectId}
-     * @allow (get, list) - Any user can read project data.
-     * @deny (create, update, delete) - No user can create, update, or delete project data.
-     * @principle Allows public read access for portfolio display while preventing unauthorized writes.
+     * @allow (get, list) Any user can read project information.
+     * @deny (create, update, delete) No one can create, update, or delete projects via the client.
+     * @principle Allows public read access while preventing unauthorized writes.
      */
     match /projects/{projectId} {
       allow get, list: if true;
@@ -36,11 +30,11 @@ service cloud.firestore {
     }
 
     /**
-     * @description Allows public read access to experience entries. All writes are denied.
+     * @description Allows anyone to read work experience data. Write operations are disallowed.
      * @path /experience/{experienceId}
-     * @allow (get, list) - Any user can read experience data.
-     * @deny (create, update, delete) - No user can create, update, or delete experience data.
-     * @principle Allows public read access for portfolio display while preventing unauthorized writes.
+     * @allow (get, list) Any user can read work experience entries.
+     * @deny (create, update, delete) No one can create, update, or delete experience entries via the client.
+     * @principle Allows public read access while preventing unauthorized writes.
      */
     match /experience/{experienceId} {
       allow get, list: if true;
@@ -48,13 +42,25 @@ service cloud.firestore {
     }
 
     /**
-     * @description Allows public read access to education entries. All writes are denied.
+     * @description Allows anyone to read education data. Write operations are disallowed.
      * @path /education/{educationId}
-     * @allow (get, list) - Any user can read education data.
-     * @deny (create, update, delete) - No user can create, update, or delete education data.
-     * @principle Allows public read access for portfolio display while preventing unauthorized writes.
+     * @allow (get, list) Any user can read education entries.
+     * @deny (create, update, delete) No one can create, update, or delete education entries via the client.
+     * @principle Allows public read access while preventing unauthorized writes.
      */
     match /education/{educationId} {
+      allow get, list: if true;
+      allow create, update, delete: if false;
+    }
+
+    /**
+     * @description Allows anyone to read contact form submissions. Write operations are disallowed.
+     * @path /contacts/{contactId}
+     * @allow (get, list) Any user can read contact submissions.
+     * @deny (create, update, delete) No one can create, update, or delete contact submissions via the client.
+     * @principle Allows public read access while preventing unauthorized writes.
+     */
+    match /contacts/{contactId} {
       allow get, list: if true;
       allow create, update, delete: if false;
     }
