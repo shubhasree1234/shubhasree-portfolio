@@ -200,6 +200,9 @@ export default function ProjectPage() {
                                         return <p key={index} className="mb-2 -ml-4">{cleanedLine}</p>;
                                     }
                                     if (cleanedLine) {
+                                      if(cleanedLine.includes("binge-watching")) {
+                                        return <li key={index} className="whitespace-nowrap">{cleanedLine}</li>;
+                                      }
                                       return <li key={index}>{cleanedLine}</li>;
                                     }
                                     return null;
@@ -236,6 +239,38 @@ export default function ProjectPage() {
           <Accordion type="single" collapsible className="w-full space-y-4">
             {accordion.map(item => {
                 const Icon = iconMap[item.icon];
+                if (item.title === "Understanding the Challenge & Platform") {
+                    const contentParts = item.content.split('\n\nCurrent State Assessment:\n');
+                    const mainContent = contentParts[0];
+                    const assessmentContent = contentParts.length > 1 ? contentParts[1] : '';
+
+                    return (
+                        <AccordionItem value={item.title} key={item.title} className="bg-background border-none rounded-lg">
+                            <AccordionTrigger className="p-6 text-left hover:no-underline">
+                              <div className="flex items-center gap-4">
+                                {Icon && <Icon className="w-6 h-6 text-primary" />}
+                                <div>
+                                    <h4 className="font-semibold text-lg text-card-foreground">{item.title}</h4>
+                                    <p className="text-sm text-muted-foreground font-normal">{item.subtitle}</p>
+                                </div>
+                              </div>
+                            </AccordionTrigger>
+                            <AccordionContent className="px-6 pb-6 pt-0">
+                              <div className="border-l-2 border-primary pl-6 ml-3">
+                                <ReactMarkdown className="text-muted-foreground leading-relaxed whitespace-pre-line">
+                                    {mainContent}
+                                </ReactMarkdown>
+                                <h5 className="font-semibold text-foreground mt-4 mb-2">Current State Assessment:</h5>
+                                <ul className="list-disc list-inside text-sm text-muted-foreground space-y-1">
+                                    {assessmentContent.split('\n').map((line, index) => (
+                                        line.trim() && <li key={index}>{line.replace(/^- /, '').trim()}</li>
+                                    ))}
+                                </ul>
+                              </div>
+                            </AccordionContent>
+                        </AccordionItem>
+                    )
+                }
                 return (
                     <AccordionItem value={item.title} key={item.title} className="bg-background border-none rounded-lg">
                         <AccordionTrigger className="p-6 text-left hover:no-underline">
@@ -537,6 +572,7 @@ export default function ProjectPage() {
     </>
   );
 }
+
 
 
 
