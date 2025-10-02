@@ -14,6 +14,11 @@ import { Logo } from '@/components/logo';
 export function Header() {
   const pathname = usePathname();
   const [isMobileMenuOpen, setIsMobileMenuOpen] = React.useState(false);
+  const [isClient, setIsClient] = React.useState(false);
+
+  React.useEffect(() => {
+    setIsClient(true);
+  }, []);
 
   return (
     <header className="sticky top-0 z-50 w-full border-b border-border/40 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
@@ -21,7 +26,7 @@ export function Header() {
         <Logo />
         <div className="flex items-center gap-6">
           <nav className="hidden md:flex md:items-center md:gap-6 text-sm">
-            {NAV_LINKS.filter(link => link.label !== 'AI Augment').map((link) => (
+            {isClient && NAV_LINKS.map((link) => (
               <Link
                 key={link.href}
                 href={link.href}
@@ -68,7 +73,7 @@ export function Header() {
                   </div>
                   <div className="flex-grow mt-8 px-6">
                     <nav className="flex flex-col gap-4">
-                      {NAV_LINKS.filter(link => link.label !== 'AI Augment').map((link) => (
+                      {isClient && NAV_LINKS.map((link) => (
                         <Link
                           key={link.href}
                           href={link.href}
