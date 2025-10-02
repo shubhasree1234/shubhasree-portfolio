@@ -90,15 +90,15 @@ export default function ProjectPage() {
             <h2 className="text-3xl font-bold tracking-tighter">Project Overview</h2>
           </div>
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
-            <div className="lg:col-span-2 space-y-8">
-              <Card>
+            <div className="lg:col-span-2 space-y-8 flex flex-col">
+              <Card className="flex-1 flex flex-col">
                 <CardHeader>
                   <CardTitle className="flex items-center gap-2">
                     <BookOpen className="w-6 h-6 text-primary" />
                     Summary
                   </CardTitle>
                 </CardHeader>
-                <CardContent>
+                <CardContent className="flex-grow">
                   <ReactMarkdown className="text-sm text-muted-foreground whitespace-pre-line">{summary}</ReactMarkdown>
                 </CardContent>
               </Card>
@@ -116,7 +116,7 @@ export default function ProjectPage() {
                 </CardContent>
               </Card>
             </div>
-            <div className="space-y-8">
+            <div className="space-y-8 flex flex-col">
               <Card>
                 <CardHeader>
                   <CardTitle className="flex items-center gap-2">
