@@ -409,14 +409,14 @@ export default function ProjectPage() {
                   <CardHeader>
                     <CardTitle className="text-xl">{rec.title}</CardTitle>
                   </CardHeader>
-                  <CardContent className="flex-grow space-y-4">
+                  <CardContent className="flex-grow space-y-2">
                       <div>
                           <h4 className='font-semibold text-primary mb-2'>Current Problem</h4>
                           <p className='text-sm text-muted-foreground'>{rec.currentProblem}</p>
                       </div>
                       <div>
                           <h4 className='font-semibold text-primary mb-2'>Proposed Solution</h4>
-                           <ul className="list-disc list-inside text-sm text-muted-foreground space-y-1">
+                           <ul className="list-disc list-inside text-sm text-muted-foreground space-y-0">
                             {rec.proposedSolution?.split('\n').map((line, index) => (
                                 line.trim() && <li key={index}>{line.replace(/^- /, '')}</li>
                             ))}
@@ -424,7 +424,7 @@ export default function ProjectPage() {
                       </div>
                       <div>
                           <h4 className='font-semibold text-primary mb-2'>Implementation Approach</h4>
-                           <ul className="list-disc list-inside text-sm text-muted-foreground space-y-1">
+                           <ul className="list-disc list-inside text-sm text-muted-foreground space-y-0">
                             {rec.implementationApproach?.split('\n').map((line, index) => (
                                 line.trim() && <li key={index}>{line.replace(/^- /, '')}</li>
                             ))}
@@ -432,7 +432,7 @@ export default function ProjectPage() {
                       </div>
                       <div>
                           <h4 className='font-semibold text-primary mb-2'>Expected Impact</h4>
-                           <ul className="list-disc list-inside text-sm text-muted-foreground space-y-1">
+                           <ul className="list-disc list-inside text-sm text-muted-foreground space-y-0">
                             {rec.expectedImpact?.split('\n').map((line, index) => (
                                 line.trim() && <li key={index}>{line.replace(/^- /, '')}</li>
                             ))}
@@ -460,7 +460,7 @@ export default function ProjectPage() {
                               <CardTitle className="text-green-400">Strengths</CardTitle>
                           </CardHeader>
                           <CardContent>
-                              <ul className="list-disc list-inside text-muted-foreground space-y-2">
+                              <ul className="list-disc list-inside text-muted-foreground space-y-1">
                                 {swot.strengths.map(item => <li key={item}><ReactMarkdown components={{p: ({...props}) => <span className="text-sm" {...props} />}}>{item}</ReactMarkdown></li>)}
                               </ul>
                           </CardContent>
@@ -470,7 +470,7 @@ export default function ProjectPage() {
                               <CardTitle className="text-red-400">Weaknesses</CardTitle>
                           </CardHeader>
                           <CardContent>
-                            <ul className="list-disc list-inside text-muted-foreground space-y-2">
+                            <ul className="list-disc list-inside text-muted-foreground space-y-1">
                                 {swot.weaknesses.map(item => <li key={item}><ReactMarkdown components={{p: ({...props}) => <span className="text-sm" {...props} />}}>{item}</ReactMarkdown></li>)}
                               </ul>
                           </CardContent>
@@ -480,7 +480,7 @@ export default function ProjectPage() {
                               <CardTitle className="text-blue-400">Opportunities</CardTitle>
                           </CardHeader>
                           <CardContent>
-                              <ul className="list-disc list-inside text-muted-foreground space-y-2">
+                              <ul className="list-disc list-inside text-muted-foreground space-y-1">
                                 {swot.opportunities.map(item => <li key={item}><ReactMarkdown components={{p: ({...props}) => <span className="text-sm" {...props} />}}>{item}</ReactMarkdown></li>)}
                               </ul>
                           </CardContent>
@@ -490,7 +490,7 @@ export default function ProjectPage() {
                               <CardTitle className="text-yellow-400">Threats</CardTitle>
                           </CardHeader>
                           <CardContent>
-                               <ul className="list-disc list-inside text-muted-foreground space-y-2">
+                               <ul className="list-disc list-inside text-muted-foreground space-y-1">
                                 {swot.threats.map(item => <li key={item}><ReactMarkdown components={{p: ({...props}) => <span className="text-sm" {...props} />}}>{item}</ReactMarkdown></li>)}
                               </ul>
                           </CardContent>
@@ -567,37 +567,37 @@ export default function ProjectPage() {
                 </CardHeader>
                 <CardContent className="pt-6 grid grid-cols-1 md:grid-cols-3 gap-8">
                   <Card>
-                      <CardHeader><CardTitle className="text-lg">Comprehensive Product Roadmap</CardTitle></CardHeader>
-                      <CardContent>
-                          <ul className="list-disc list-inside text-sm text-muted-foreground space-y-1">
-                              <li>User-centric feature prioritization</li>
-                              <li>Phased implementation plan spanning 18 months</li>
-                              <li>Clear success metrics and measurement framework</li>
-                              <li>Resource requirements and team allocation</li>
-                          </ul>
-                      </CardContent>
+                    <CardHeader><CardTitle className="text-lg">Comprehensive Product Roadmap</CardTitle></CardHeader>
+                    <CardContent>
+                      <ul className="list-disc list-inside text-sm text-muted-foreground space-y-1">
+                        <li>User-centric feature prioritization</li>
+                        <li>Phased implementation plan spanning 18 months</li>
+                        <li>Clear success metrics and measurement framework</li>
+                        <li>Resource requirements and team allocation</li>
+                      </ul>
+                    </CardContent>
                   </Card>
                   <Card>
-                      <CardHeader><CardTitle className="text-lg">Feature Specifications</CardTitle></CardHeader>
-                      <CardContent>
-                          <ul className="list-disc list-inside text-sm text-muted-foreground space-y-1">
-                              <li>Detailed wireframes and user flows</li>
-                              <li>Technical requirements documentation</li>
-                              <li>Design system integration guidelines</li>
-                              <li>Implementation complexity assessment</li>
-                          </ul>
-                      </CardContent>
+                    <CardHeader><CardTitle className="text-lg">Feature Specifications</CardTitle></CardHeader>
+                    <CardContent>
+                      <ul className="list-disc list-inside text-sm text-muted-foreground space-y-1">
+                        <li>Detailed wireframes and user flows</li>
+                        <li>Technical requirements documentation</li>
+                        <li>Design system integration guidelines</li>
+                        <li>Implementation complexity assessment</li>
+                      </ul>
+                    </CardContent>
                   </Card>
                   <Card>
-                      <CardHeader><CardTitle className="text-lg">Go-to-Market Strategy</CardTitle></CardHeader>
-                      <CardContent>
-                          <ul className="list-disc list-inside text-sm text-muted-foreground space-y-1">
-                              <li>Phased rollout plan minimizing risk</li>
-                              <li>User education and communication strategy</li>
-                              <li>Creator partnership programs</li>
-                              <li>Marketing and PR timeline</li>
-                          </ul>
-                      </CardContent>
+                    <CardHeader><CardTitle className="text-lg">Go-to-Market Strategy</CardTitle></CardHeader>
+                    <CardContent>
+                      <ul className="list-disc list-inside text-sm text-muted-foreground space-y-1">
+                        <li>Phased rollout plan minimizing risk</li>
+                        <li>User education and communication strategy</li>
+                        <li>Creator partnership programs</li>
+                        <li>Marketing and PR timeline</li>
+                      </ul>
+                    </CardContent>
                   </Card>
                 </CardContent>
               </Card>
