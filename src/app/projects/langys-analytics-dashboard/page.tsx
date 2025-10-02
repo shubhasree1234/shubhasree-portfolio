@@ -6,7 +6,7 @@ import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
-import { ArrowLeft, ArrowUpRight, Lightbulb, Search, Target, Users, AlertTriangle, Rocket, DraftingCompass, BarChart3, TrendingUp, Info, MapIcon, Trophy, CheckCircle, FileText, BarChart2, Check, Circle, UserCheck, Video, Figma, Briefcase, BookOpen, Clock, Bot, BrainCircuit } from 'lucide-react';
+import { ArrowLeft, ArrowUpRight, Lightbulb, Search, Target, Users, AlertTriangle, Rocket, DraftingCompass, BarChart3, TrendingUp, Info, MapIcon, Trophy, CheckCircle, FileText, BarChart2, Check, Circle, UserCheck, Video, Figma, Briefcase, BookOpen, Clock, Bot, BrainCircuit, Building2, ListChecks } from 'lucide-react';
 import { CtaSection } from '@/components/cta-section';
 import type { AccordionItemData } from '@/lib/types';
 import { cn } from '@/lib/utils';
@@ -164,8 +164,8 @@ export default function ProjectPage() {
               <Lightbulb className="w-8 h-8 text-primary"/>
               <h2 className="text-3xl font-bold tracking-tighter">Project Challenge</h2>
           </div>
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mt-8">
-            <Card className="lg:col-span-3">
+          <div className="space-y-8">
+            <Card>
                 <CardHeader>
                       <CardTitle className="flex items-center gap-2">
                         <Lightbulb className="w-6 h-6 text-primary"/>
@@ -176,17 +176,26 @@ export default function ProjectPage() {
                     <p className="text-lg text-foreground font-semibold">{challenge}</p>
                 </CardContent>
             </Card>
-              <Card className="lg:col-span-3">
+              <Card>
                 <CardHeader>
-                      <CardTitle>Brief Description</CardTitle>
+                      <CardTitle className="flex items-center gap-2">
+                        <FileText className="w-6 h-6 text-primary"/>
+                        Brief Description
+                      </CardTitle>
                 </CardHeader>
                 <CardContent>
                     <ReactMarkdown className="text-sm text-muted-foreground whitespace-pre-line">{briefDescription}</ReactMarkdown>
                 </CardContent>
             </Card>
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
               {clientContext && (
                 <Card>
-                    <CardHeader><CardTitle>Client Context - Langy's</CardTitle></CardHeader>
+                    <CardHeader>
+                        <CardTitle className="flex items-center gap-2">
+                            <Building2 className="w-6 h-6 text-primary"/>
+                            Client Context - Langy's
+                        </CardTitle>
+                    </CardHeader>
                     <CardContent>
                         <ReactMarkdown className="text-sm text-muted-foreground whitespace-pre-line">{clientContext}</ReactMarkdown>
                     </CardContent>
@@ -194,7 +203,12 @@ export default function ProjectPage() {
             )}
             {productContext && (
                 <Card>
-                    <CardHeader><CardTitle>Product Context - Zomato Analytica</CardTitle></CardHeader>
+                    <CardHeader>
+                        <CardTitle className="flex items-center gap-2">
+                            <BarChart2 className="w-6 h-6 text-primary"/>
+                            Product Context - Zomato Analytica
+                        </CardTitle>
+                    </CardHeader>
                     <CardContent>
                         <ReactMarkdown className="text-sm text-muted-foreground whitespace-pre-line">{productContext}</ReactMarkdown>
                     </CardContent>
@@ -202,14 +216,20 @@ export default function ProjectPage() {
             )}
             {whenBrandsApproach && (
                 <Card>
-                    <CardHeader><CardTitle>Use Cases</CardTitle></CardHeader>
+                    <CardHeader>
+                        <CardTitle className="flex items-center gap-2">
+                            <ListChecks className="w-6 h-6 text-primary"/>
+                            Use Cases
+                        </CardTitle>
+                    </CardHeader>
                     <CardContent>
                           <ReactMarkdown className="text-sm text-muted-foreground whitespace-pre-line">{whenBrandsApproach}</ReactMarkdown>
                     </CardContent>
                 </Card>
             )}
+            </div>
               {projectDeliverables && (
-                <Card className="lg:col-span-3">
+                <Card>
                     <CardHeader><CardTitle>Deliverables</CardTitle></CardHeader>
                     <CardContent>
                         <p className="text-sm text-muted-foreground">{projectDeliverables}</p>
