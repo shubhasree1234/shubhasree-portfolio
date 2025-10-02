@@ -227,7 +227,7 @@ export default function ProjectPage() {
                 <CardHeader>
                     <CardTitle>User Insights</CardTitle>
                 </CardHeader>
-                <CardContent className="space-y-4">
+                <CardContent className="pt-6 space-y-4">
                     <div>
                         <h4 className="font-semibold text-foreground mb-2">Who's Using It</h4>
                         <ul className="list-disc list-inside text-sm text-muted-foreground space-y-1">
@@ -259,7 +259,7 @@ export default function ProjectPage() {
                 <CardHeader>
                     <CardTitle>Product Strengths</CardTitle>
                 </CardHeader>
-                <CardContent className="space-y-4">
+                <CardContent className="pt-6 space-y-4">
                     <div>
                         <h4 className="font-semibold text-foreground mb-2">What I Loved</h4>
                         <ul className="list-disc list-inside text-sm text-muted-foreground space-y-1">
@@ -290,7 +290,7 @@ export default function ProjectPage() {
                 <CardHeader>
                     <CardTitle>Growth Opportunities</CardTitle>
                 </CardHeader>
-                <CardContent className="space-y-4">
+                <CardContent className="pt-6 space-y-4">
                     <div>
                         <h4 className="font-semibold text-foreground mb-2">User Acquisition</h4>
                         <ul className="list-disc list-inside text-sm text-muted-foreground space-y-1">
@@ -436,7 +436,7 @@ export default function ProjectPage() {
                             <CardTitle>{metric.title}</CardTitle>
                         </CardHeader>
                         <CardContent className="space-y-4">
-                            <p className="text-2xl font-bold text-primary">{metric.value}</p>
+                            <p className="text-3xl font-bold text-primary">{metric.value}</p>
                             <p className="text-sm text-muted-foreground">{metric.details}</p>
                         </CardContent>
                     </Card>
@@ -630,6 +630,7 @@ export default function ProjectPage() {
     </>
   );
 }
+
 
 
 
