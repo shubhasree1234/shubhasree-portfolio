@@ -188,25 +188,25 @@ export const PROJECTS_DATA: Project[] = [
         { 
           title: 'User Insights', 
           points: [
-            { title: "Who's Using It", description: "Solopreneurs, freelancers, and consultants looking to scale personal brands. Micro SME founders seeking cost-effective lead generation. Content creators entering the LinkedIn professional space." },
-            { title: "Core Value Proposition", description: "Platform saves 80% of content creation time through AI-powered personalization. Generates posts aligned to user's industry, voice, and goals. Provides trending topic suggestions eliminating content ideation friction." },
-            { title: "Pain Points", description: "Learning curve for AI tool adoption. Uncertainty about AI-generated content quality. Price sensitivity among bootstrapped startups and solopreneurs. Need for quick wins to justify investment." },
+            { title: "Who's Using It", description: "- Solopreneurs, freelancers, and consultants looking to scale personal brands.\n- Micro SME founders seeking cost-effective lead generation.\n- Content creators entering the LinkedIn professional space." },
+            { title: "Core Value Proposition", description: "- Platform saves 80% of content creation time through AI-powered personalization.\n- Generates posts aligned to user's industry, voice, and goals.\n- Provides trending topic suggestions eliminating content ideation friction." },
+            { title: "Pain Points", description: "- Learning curve for AI tool adoption.\n- Uncertainty about AI-generated content quality.\n- Price sensitivity among bootstrapped startups and solopreneurs.\n- Need for quick wins to justify investment." },
           ] 
         },
         { 
           title: 'Product Strengths', 
           points: [
-            { title: "What I Loved", description: "Fast, intuitive onboarding process requiring minimal setup. Highly relevant AI content prompts demonstrating strong SME understanding. Proven early traction with 4,000+ users in just 3 months showing product-market fit." },
-            { title: "Competitive Advantages", description: "LinkedIn-first focus versus multi-platform generalist tools. Deep SME-specific content understanding and personalization. Community-driven template library providing immediate value." },
-            { title: "User Satisfaction Drivers", description: "Significant time savings on repetitive content tasks. Measurable improvements in LinkedIn engagement metrics. Professional-quality output matching personal voice and brand." },
+            { title: "What I Loved", description: "- Fast, intuitive onboarding process requiring minimal setup.\n- Highly relevant AI content prompts demonstrating strong SME understanding.\n- Proven early traction with 4,000+ users in just 3 months showing product-market fit." },
+            { title: "Competitive Advantages", description: "- LinkedIn-first focus versus multi-platform generalist tools.\n- Deep SME-specific content understanding and personalization.\n- Community-driven template library providing immediate value." },
+            { title: "User Satisfaction Drivers", description: "- Significant time savings on repetitive content tasks.\n- Measurable improvements in LinkedIn engagement metrics.\n- Professional-quality output matching personal voice and brand." },
           ] 
         },
         { 
           title: 'Growth Opportunities', 
           points: [
-            { title: "User Acquisition", description: "Untapped solopreneur market showing 22% YoY growth. Rising AI tool adoption creating favorable market conditions. LinkedIn's expanding creator economy providing distribution channel." },
-            { title: "Usage Optimization", description: "Increase DAU/MAU ratio through habit-forming features. Improve trial-to-paid conversion with tiered pricing. Enhance viral coefficient through referral programs and challenges." },
-            { title: "Revenue Enhancement", description: "Tiered pricing creating multiple entry points and upgrade paths. Optimized annual versus monthly billing for different user segments. Potential for add-on feature monetization and enterprise tier." },
+            { title: "User Acquisition", description: "- Untapped solopreneur market showing 22% YoY growth.\n- Rising AI tool adoption creating favorable market conditions.\n- LinkedIn's expanding creator economy providing distribution channel." },
+            { title: "Usage Optimization", description: "- Increase DAU/MAU ratio through habit-forming features.\n- Improve trial-to-paid conversion with tiered pricing.\n- Enhance viral coefficient through referral programs and challenges." },
+            { title: "Revenue Enhancement", description: "- Tiered pricing creating multiple entry points and upgrade paths.\n- Optimized annual versus monthly billing for different user segments.\n- Potential for add-on feature monetization and enterprise tier." },
           ]
         },
       ],
