@@ -90,7 +90,8 @@ export default function ProjectPage() {
               <Target className="w-8 h-8 text-primary"/>
               <h2 className="text-3xl font-bold tracking-tighter">Project Overview</h2>
           </div>
-          <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 mb-8">
+            {/* Left Column */}
             <div className="lg:col-span-2 space-y-8">
               <Card>
                 <CardHeader>
@@ -117,6 +118,8 @@ export default function ProjectPage() {
                 </CardContent>
               </Card>
             </div>
+
+            {/* Right Column */}
             <div className="space-y-8">
               <Card>
                 <CardHeader>
@@ -165,22 +168,20 @@ export default function ProjectPage() {
                 <Lightbulb className="w-8 h-8 text-primary"/>
                 <h2 className="text-3xl font-bold tracking-tighter">Project Challenge</h2>
             </div>
-             <div className="grid grid-cols-1 gap-8">
-                 <Card>
+             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <Card className="lg:col-span-3">
                     <CardHeader><CardTitle>Main Question</CardTitle></CardHeader>
                     <CardContent>
                         <p className="text-lg text-foreground italic">{challenge}</p>
                     </CardContent>
                 </Card>
-                <Card>
+                 <Card className="lg:col-span-3">
                     <CardHeader><CardTitle>Brief Description</CardTitle></CardHeader>
                     <CardContent>
                         <ReactMarkdown className="text-sm text-muted-foreground whitespace-pre-line">{briefDescription}</ReactMarkdown>
                     </CardContent>
                 </Card>
-             </div>
-             <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mt-8">
-                {platformContext && (
+                 {platformContext && (
                     <Card>
                         <CardHeader><CardTitle>Platform Context</CardTitle></CardHeader>
                         <CardContent>
@@ -202,20 +203,20 @@ export default function ProjectPage() {
                         </CardContent>
                     </Card>
                 )}
+                {strategicImportance && (
+                    <Card>
+                        <CardHeader><CardTitle>Strategic Importance</CardTitle></CardHeader>
+                        <CardContent>
+                          <ul className="list-disc list-inside text-sm text-muted-foreground space-y-1">
+                            <li>User satisfaction and platform stickiness</li>
+                            <li>Advertising revenue through increased ad impressions</li>
+                            <li>Creator ecosystem health through more views</li>
+                            <li>Competitive positioning against emerging platforms</li>
+                          </ul>
+                        </CardContent>
+                    </Card>
+                )}
              </div>
-             {strategicImportance && (
-                <Card className="mt-8">
-                    <CardHeader><CardTitle>Strategic Importance</CardTitle></CardHeader>
-                    <CardContent>
-                      <ul className="list-disc list-inside text-sm text-muted-foreground space-y-1">
-                        <li>User satisfaction and platform stickiness</li>
-                        <li>Advertising revenue through increased ad impressions</li>
-                        <li>Creator ecosystem health through more views</li>
-                        <li>Competitive positioning against emerging platforms</li>
-                      </ul>
-                    </CardContent>
-                </Card>
-            )}
         </div>
       </section>
       
@@ -374,25 +375,101 @@ export default function ProjectPage() {
             <h2 className="text-3xl font-bold tracking-tighter">What I Discovered</h2>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            {discoveries.map(discovery => (
-              <Card key={discovery.title} className="bg-card/50">
-                <CardHeader>
-                    <CardTitle>{discovery.title}</CardTitle>
-                </CardHeader>
-                <CardContent className="space-y-4">
-                  {discovery.points.map(point => (
-                    <div key={point.title}>
-                      <h4 className="font-semibold text-foreground mb-2">{point.title}</h4>
-                      <ul className="list-disc list-inside text-sm text-muted-foreground space-y-1">
-                        {point.description.split('. ').filter(item => item).map((item, index) => (
-                          <li key={index}>{item}</li>
-                        ))}
-                      </ul>
-                    </div>
-                  ))}
-                </CardContent>
-              </Card>
-            ))}
+            <Card className="bg-card/50">
+              <CardHeader>
+                  <CardTitle>User Behavior Insights</CardTitle>
+              </CardHeader>
+              <CardContent className="space-y-4">
+                <div>
+                  <h4 className="font-semibold text-foreground mb-2">Session Patterns</h4>
+                  <ul className="list-disc list-inside text-sm text-muted-foreground space-y-1">
+                    <li>Users arrive with intent but can be converted to exploratory browsing.</li>
+                    <li>Successful long sessions have smooth transitions.</li>
+                    <li>Drop-offs cluster at 15 and 40-minute marks.</li>
+                  </ul>
+                </div>
+                <div>
+                  <h4 className="font-semibold text-foreground mb-2">Decision Fatigue</h4>
+                  <ul className="list-disc list-inside text-sm text-muted-foreground space-y-1">
+                    <li>Occurs after 3-4 manual video selections.</li>
+                    <li>Automatic, trusted recommendations are essential for session extension.</li>
+                    <li>Paradox of choice is a real issue.</li>
+                  </ul>
+                </div>
+                <div>
+                  <h4 className="font-semibold text-foreground mb-2">Cross-Device Behavior</h4>
+                  <ul className="list-disc list-inside text-sm text-muted-foreground space-y-1">
+                    <li>43% of users switch devices during extended sessions.</li>
+                    <li>Lack of sync causes 67% to abandon session rather than re-find content.</li>
+                  </ul>
+                </div>
+              </CardContent>
+            </Card>
+            <Card className="bg-card/50">
+              <CardHeader>
+                  <CardTitle>Competitive Intelligence</CardTitle>
+              </CardHeader>
+              <CardContent className="space-y-4">
+                <div>
+                  <h4 className="font-semibold text-foreground mb-2">What Works Elsewhere</h4>
+                  <ul className="list-disc list-inside text-sm text-muted-foreground space-y-1">
+                    <li>Netflix's 'Continue Watching' reduces re-engagement friction by 40%.</li>
+                    <li>TikTok's seamless transitions achieve a 52-minute average session.</li>
+                    <li>Spotify's daily mixes create habit-forming playlists.</li>
+                  </ul>
+                </div>
+                <div>
+                  <h4 className="font-semibold text-foreground mb-2">YouTube Advantages</h4>
+                  <ul className="list-disc list-inside text-sm text-muted-foreground space-y-1">
+                    <li>Unmatched content diversity and volume.</li>
+                    <li>Strong creator ecosystem.</li>
+                    <li>Superior search and SEO.</li>
+                    <li>Established cross-demographic user base.</li>
+                  </ul>
+                </div>
+                <div>
+                  <h4 className="font-semibold text-foreground mb-2">Differentiation Opportunities</h4>
+                  <ul className="list-disc list-inside text-sm text-muted-foreground space-y-1">
+                    <li>Uniquely blend intentional and serendipitous discovery.</li>
+                    <li>Leverage educational content for natural series.</li>
+                    <li>Use community features as an engagement layer.</li>
+                  </ul>
+                </div>
+              </CardContent>
+            </Card>
+            <Card className="bg-card/50">
+              <CardHeader>
+                  <CardTitle>Product Opportunities</CardTitle>
+              </CardHeader>
+              <CardContent className="space-y-4">
+                <div>
+                  <h4 className="font-semibold text-foreground mb-2">Quick Wins (0-3 months)</h4>
+                  <ul className="list-disc list-inside text-sm text-muted-foreground space-y-1">
+                    <li>Enhanced 'Continue Watching'</li>
+                    <li>Optimized auto-play</li>
+                    <li>Mood-based filtering</li>
+                    <li>Cross-device sync</li>
+                  </ul>
+                </div>
+                <div>
+                  <h4 className="font-semibold text-foreground mb-2">Strategic Bets (3-9 months)</h4>
+                  <ul className="list-disc list-inside text-sm text-muted-foreground space-y-1">
+                    <li>Interactive playlists</li>
+                    <li>Series detection</li>
+                    <li>Transparent personalization</li>
+                    <li>Background mode optimization</li>
+                  </ul>
+                </div>
+                <div>
+                  <h4 className="font-semibold text-foreground mb-2">Transformative Features (9-18 months)</h4>
+                  <ul className="list-disc list-inside text-sm text-muted-foreground space-y-1">
+                    <li>AI-powered content curation</li>
+                    <li>Social co-watching</li>
+                    <li>Enhanced creator tools for series</li>
+                  </ul>
+                </div>
+              </CardContent>
+            </Card>
           </div>
         </div>
       </section>
@@ -411,30 +488,30 @@ export default function ProjectPage() {
                   <CardHeader>
                     <CardTitle className="text-xl">{rec.title}</CardTitle>
                   </CardHeader>
-                  <CardContent className="flex-grow space-y-4">
+                  <CardContent className="flex-grow space-y-2">
                       <div>
-                          <h4 className='font-semibold text-primary mb-2'>Current Problem</h4>
+                          <h4 className='font-semibold text-primary mb-1'>Current Problem</h4>
                           <p className='text-sm text-muted-foreground'>{rec.currentProblem}</p>
                       </div>
                       <div>
-                          <h4 className='font-semibold text-primary mb-2'>Proposed Solution</h4>
-                           <ul className="list-disc list-inside text-sm text-muted-foreground space-y-1">
+                          <h4 className='font-semibold text-primary mb-1'>Proposed Solution</h4>
+                           <ul className="list-disc list-inside text-sm text-muted-foreground space-y-0.5">
                             {rec.proposedSolution?.split('\n').map((line, index) => (
                                 line.trim() && <li key={index}>{line.replace(/^- /, '')}</li>
                             ))}
                            </ul>
                       </div>
                       <div>
-                          <h4 className='font-semibold text-primary mb-2'>Implementation Approach</h4>
-                           <ul className="list-disc list-inside text-sm text-muted-foreground space-y-1">
+                          <h4 className='font-semibold text-primary mb-1'>Implementation Approach</h4>
+                           <ul className="list-disc list-inside text-sm text-muted-foreground space-y-0.5">
                             {rec.implementationApproach?.split('\n').map((line, index) => (
                                 line.trim() && <li key={index}>{line.replace(/^- /, '')}</li>
                             ))}
                            </ul>
                       </div>
                       <div>
-                          <h4 className='font-semibold text-primary mb-2'>Expected Impact</h4>
-                           <ul className="list-disc list-inside text-sm text-muted-foreground space-y-1">
+                          <h4 className='font-semibold text-primary mb-1'>Expected Impact</h4>
+                           <ul className="list-disc list-inside text-sm text-muted-foreground space-y-0.5">
                             {rec.expectedImpact?.split('\n').map((line, index) => (
                                 line.trim() && <li key={index}>{line.replace(/^- /, '')}</li>
                             ))}
