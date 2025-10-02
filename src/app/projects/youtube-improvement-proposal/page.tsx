@@ -126,7 +126,7 @@ export default function ProjectPage() {
                   </CardTitle>
                 </CardHeader>
                 <CardContent>
-                  <Badge variant={category === 'Hackathon' ? 'default' : 'secondary'}>{category}</Badge>
+                  <Badge variant={project.category === 'Hackathon' ? 'default' : 'secondary'}>{category}</Badge>
                 </CardContent>
               </Card>
               <Card>
