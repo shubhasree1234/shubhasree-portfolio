@@ -1,3 +1,4 @@
+
 import { notFound } from 'next/navigation';
 import Link from 'next/link';
 import { PROJECTS_DATA } from '@/lib/constants';
@@ -208,13 +209,13 @@ export default function ProjectPage() {
                 <Card className="mt-8">
                     <CardHeader><CardTitle>Strategic Importance</CardTitle></CardHeader>
                     <CardContent>
-                        <p className="text-sm text-muted-foreground mb-2">Watch session duration directly impacts:</p>
-                        <ul className="list-disc list-inside text-sm text-muted-foreground space-y-1">
-                            <li>User satisfaction and platform stickiness</li>
-                            <li>Advertising revenue through increased ad impressions</li>
-                            <li>Creator ecosystem health through more views</li>
-                            <li>Competitive positioning against emerging platforms</li>
-                        </ul>
+                      <p className="text-sm text-muted-foreground mb-2">Watch session duration directly impacts:</p>
+                      <ul className="list-disc list-inside text-sm text-muted-foreground space-y-1">
+                          <li>User satisfaction and platform stickiness</li>
+                          <li>Advertising revenue through increased ad impressions</li>
+                          <li>Creator ecosystem health through more views</li>
+                          <li>Competitive positioning against emerging platforms</li>
+                      </ul>
                     </CardContent>
                 </Card>
             )}
@@ -322,7 +323,7 @@ export default function ProjectPage() {
                                     <p>Segmented YouTube users into three primary personas based on viewing behavior:</p>
                                     <ul className="list-disc list-inside space-y-1">
                                         <li>Casual Viewers (35%): Watch sporadically, high drop-off. Pain points: Decision fatigue, unclear next video.</li>
-                                        <li>Binge Watchers (40%): Consume multiple videos, frustrated by interruptions. Pain points: Losing place, irrelevant suggestions.</li>
+                                        <li className="whitespace-nowrap">Binge Watchers (40%): Consume multiple videos, frustrated by interruptions. Pain points: Losing place, irrelevant suggestions.</li>
                                         <li className="whitespace-nowrap">Niche Enthusiasts (25%): Deeply interested in specific topics, want more curation. Pain points: Limited curation tools, missing new content from favorite creators.</li>
                                     </ul>
                                 </div>
@@ -596,12 +597,34 @@ export default function ProjectPage() {
                 <CardHeader>
                   <CardTitle>Strategic Deliverables</CardTitle>
                 </CardHeader>
-                <CardContent>
-                  <ul className="list-disc list-inside space-y-2 text-muted-foreground">
-                    <li>Comprehensive Product Roadmap: User-centric feature prioritization. Phased implementation plan spanning 18 months. Clear success metrics and measurement framework. Resource requirements and team allocation.</li>
-                    <li>Feature Specifications: Detailed wireframes and user flows. Technical requirements documentation. Design system integration guidelines. Implementation complexity assessment.</li>
-                    <li>Go-to-Market Strategy: Phased rollout plan minimizing risk. User education and communication strategy. Creator partnership programs. Marketing and PR timeline.</li>
-                  </ul>
+                <CardContent className="space-y-4 text-sm text-muted-foreground">
+                  <div>
+                    <h4 className="font-bold text-foreground">Comprehensive Product Roadmap</h4>
+                    <ul className="list-disc list-inside pl-4">
+                      <li>User-centric feature prioritization</li>
+                      <li>Phased implementation plan spanning 18 months</li>
+                      <li>Clear success metrics and measurement framework</li>
+                      <li>Resource requirements and team allocation</li>
+                    </ul>
+                  </div>
+                  <div>
+                    <h4 className="font-bold text-foreground">Feature Specifications</h4>
+                    <ul className="list-disc list-inside pl-4">
+                      <li>Detailed wireframes and user flows</li>
+                      <li>Technical requirements documentation</li>
+                      <li>Design system integration guidelines</li>
+                      <li>Implementation complexity assessment</li>
+                    </ul>
+                  </div>
+                  <div>
+                    <h4 className="font-bold text-foreground">Go-to-Market Strategy</h4>
+                    <ul className="list-disc list-inside pl-4">
+                      <li>Phased rollout plan minimizing risk</li>
+                      <li>User education and communication strategy</li>
+                      <li>Creator partnership programs</li>
+                      <li>Marketing and PR timeline</li>
+                    </ul>
+                  </div>
                 </CardContent>
               </Card>
               <Card>
