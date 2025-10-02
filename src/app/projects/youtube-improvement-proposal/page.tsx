@@ -171,7 +171,7 @@ export default function ProjectPage() {
                  <Card>
                     <CardHeader><CardTitle>Main Question</CardTitle></CardHeader>
                     <CardContent>
-                        <p className="text-lg text-foreground">{challenge}</p>
+                        <p className="text-lg text-foreground italic">{challenge}</p>
                     </CardContent>
                 </Card>
                 <Card>
