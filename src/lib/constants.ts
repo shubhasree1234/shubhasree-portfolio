@@ -554,7 +554,7 @@ Prioritization Framework:
       summary: 'Created comprehensive growth strategy to boost Naukri.com\'s revenue using the AARRR framework. Analyzed the complete product journey from acquisition to monetization, identifying tactical improvements at each stage to increase total revenue both directly and indirectly.',
       skillsDemonstrated: ['AARRR framework', 'Customer Journey Map', 'Jobs To Be Done', 'Market Research', 'Personas', 'Problem Prioritisation Matrix', 'Problem Solving', 'Product Growth', 'Research Methodology', 'Solution Matrix', 'User Insights', 'User Interviews', 'User Problems', 'User Research', 'Wireframing'],
       toolsUsed: ['Pitch', 'Google Forms', 'Figma'],
-      context: "Naukri.com serves two distinct user segments with different needs and monetization opportunities:\n- Recruiters (Startups, SMEs, Enterprises) seeking quality candidates\n- Job Seekers (Freshers, Experienced, Freelancers) looking for opportunities\n\nChallenge was optimizing growth across both segments while maintaining platform quality and user satisfaction.",
+      context: "Naukri.com serves two distinct user segments with different needs and monetization opportunities:\n- **Recruiters (Startups, SMEs, Enterprises)** seeking quality candidates\n- **Job Seekers (Freshers, Experienced, Freelancers)** looking for opportunities\n\nChallenge was optimizing growth across both segments while maintaining platform quality and user satisfaction.",
       keyGrowthGoals: [
         'Increase conversion to paid plans for recruiters',
         'Boost job listings and resume database monetization',
@@ -572,7 +572,7 @@ Prioritization Framework:
           title: "User Segmentation Analysis",
           subtitle: "Deep dive into B2B and B2C personas",
           icon: 'Users',
-          content: "Segmented users into detailed personas across both sides of marketplace:\n\nB2B Segment - Recruiters:\n- Startup Recruiters: Small teams, budget-conscious, need quick hiring\n- SME Recruiters: Growing companies, moderate budgets, volume hiring\n- Enterprise Recruiters: Large organizations, complex needs, employer branding focus\n\nB2C Segment - Job Seekers:\n- Freshers: Recent graduates, entry-level positions, high volume applications\n- Experienced Professionals: 3-10 years experience, selective applications, quality focus\n- Freelancers/Consultants: Project-based work, portfolio showcase needs\n\nFor each persona, mapped specific pain points, workflows, device preferences, and monetization potential."
+          content: "Segmented users into detailed personas across both sides of marketplace:\n\n**B2B Segment - Recruiters:**\n- Startup Recruiters: Small teams, budget-conscious, need quick hiring\n- SME Recruiters: Growing companies, moderate budgets, volume hiring\n- Enterprise Recruiters: Large organizations, complex needs, employer branding focus\n\n**B2C Segment - Job Seekers:**\n- Freshers: Recent graduates, entry-level positions, high volume applications\n- Experienced Professionals: 3-10 years experience, selective applications, quality focus\n- Freelancers/Consultants: Project-based work, portfolio showcase needs\n\nFor each persona, mapped specific pain points, workflows, device preferences, and monetization potential."
         },
         {
           title: "Jobs To Be Done & Journey Mapping",
