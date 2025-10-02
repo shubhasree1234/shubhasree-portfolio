@@ -893,7 +893,7 @@ Prioritization Framework:
           title: "Understanding Langy's Expansion Goals",
           subtitle: "Client context and strategic objectives",
           icon: 'Search',
-          content: "Analyzed Langy's global expansion and strategic priorities, identifying India as a key market.\n\n**Key Questions:**\n- Which cities offer highest potential?\n- What's the optimal pricing strategy?\n- What menu items resonate locally?\n- Who are the target customer segments?"
+          content: "Analyzed Langy's global expansion and strategic priorities, identifying India as a key market.\n\n#### Key Questions:\n- Which cities offer highest potential?\n- What's the optimal pricing strategy?\n- What menu items resonate locally?\n- Who are the target customer segments?"
         },
         { title: 'Zomato Analytica Division Strategy', 
           subtitle: 'B2B analytics platform and capabilities', 
