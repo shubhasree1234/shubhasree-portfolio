@@ -135,8 +135,7 @@ export default function ProjectPage() {
                         <div>
                             <h3 className="font-semibold text-primary mb-2">Business Context</h3>
                             <ul className="list-disc list-inside text-sm text-muted-foreground space-y-1">
-                              <li>Recruiters (Startups, SMEs, Enterprises) seeking quality candidates</li>
-                              <li>Job Seekers (Freshers, Experienced, Freelancers) looking for opportunities</li>
+                              {context.split('\n').map((line, i) => <li key={i}>{line.replace(/^- /, '')}</li>)}
                             </ul>
                         </div>
                     )}
@@ -176,7 +175,7 @@ export default function ProjectPage() {
                         </AccordionTrigger>
                         <AccordionContent className="px-6 pb-6 pt-0">
                           <div className="border-l-2 border-primary pl-6 ml-3">
-                            <ReactMarkdown className="text-muted-foreground leading-normal" components={{ul: ({...props}) => <ul className="list-disc list-inside space-y-1" {...props} />, p: ({...props}) => <p className="mb-2" {...props} />, h4: ({...props}) => <h4 className="font-semibold text-primary" {...props} />}}>
+                            <ReactMarkdown className="text-muted-foreground leading-normal" components={{ul: ({...props}) => <ul className="list-disc list-inside space-y-1" {...props} />, p: ({...props}) => <p className="mb-2" {...props} />, h4: ({...props}) => <h4 className="font-semibold text-primary mt-4" {...props} />}}>
                                 {item.content}
                             </ReactMarkdown>
                           </div>
