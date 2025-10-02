@@ -1,3 +1,4 @@
+
 import { notFound } from 'next/navigation';
 import Link from 'next/link';
 import { PROJECTS_DATA } from '@/lib/constants';
@@ -172,7 +173,7 @@ export default function ProjectPage() {
                         </AccordionTrigger>
                         <AccordionContent className="px-6 pb-6 pt-0">
                           <div className="border-l-2 border-primary pl-6 ml-3">
-                            <ReactMarkdown className="text-muted-foreground leading-relaxed whitespace-pre-line">
+                            <ReactMarkdown className="text-muted-foreground leading-relaxed whitespace-pre-line" components={{ul: ({...props}) => <ul className="list-disc list-inside space-y-1" {...props} />, p: ({...props}) => <p className="mb-2" {...props} />}}>
                                 {item.content}
                             </ReactMarkdown>
                           </div>
