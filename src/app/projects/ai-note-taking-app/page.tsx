@@ -180,7 +180,7 @@ As Founding Product Manager, conducted end-to-end user research combining quanti
                         </AccordionTrigger>
                         <AccordionContent className="px-6 pb-6 pt-0">
                           <div className="border-l-2 border-primary pl-6 ml-3">
-                            <ReactMarkdown className="text-muted-foreground leading-normal" components={{ ul: ({...props}) => <ul className="list-disc list-inside space-y-1" {...props} /> }}>
+                            <ReactMarkdown className="text-muted-foreground leading-normal" components={{ ul: ({...props}) => <ul className="list-disc list-inside space-y-1" {...props} />, h4: ({...props}) => <h4 className="font-semibold text-primary mb-2" {...props} /> }}>
                                 {item.content}
                             </ReactMarkdown>
                           </div>
