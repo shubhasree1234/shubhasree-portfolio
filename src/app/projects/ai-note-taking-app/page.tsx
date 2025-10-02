@@ -1,3 +1,4 @@
+
 import { notFound } from 'next/navigation';
 import Link from 'next/link';
 import { PROJECTS_DATA } from '@/lib/constants';
@@ -83,69 +84,75 @@ export default function ProjectPage() {
 
       {/* Project Details & Challenge */}
       <section className="py-16">
-        <div className="container grid grid-cols-1 lg:grid-cols-2 gap-8">
-            <Card>
-                <CardHeader className='flex-row items-center gap-4'>
-                    <Target className="w-6 h-6 text-primary"/>
-                    <CardTitle>Project Details</CardTitle>
-                </CardHeader>
-                <CardContent className="pt-6 space-y-6">
-                    <div>
-                        <h3 className="font-semibold mb-2">Category</h3>
-                        <Badge variant={'secondary'}>{category}</Badge>
-                    </div>
-                    <div>
-                        <h3 className="font-semibold mb-2">Summary</h3>
-                        <ReactMarkdown className="text-sm text-muted-foreground whitespace-pre-line">{summary}</ReactMarkdown>
-                    </div>
-                     <div>
-                        <h3 className="font-semibold mb-2">Duration</h3>
-                        <p className="text-sm text-muted-foreground">{duration}</p>
-                    </div>
-                     <div>
-                        <h3 className="font-semibold mb-2">Skills Demonstrated</h3>
-                        <div className="flex flex-wrap gap-2">
-                            {skillsDemonstrated.map(skill => <Badge key={skill} variant="outline">{skill}</Badge>)}
-                        </div>
-                    </div>
-                     <div>
-                        <h3 className="font-semibold mb-2">Tools Used</h3>
-                        <div className="flex flex-wrap gap-2">
-                            {toolsUsed.map(tool => <Badge key={tool} variant="outline">{tool}</Badge>)}
-                        </div>
-                    </div>
-                </CardContent>
-            </Card>
-            <Card>
-                <CardHeader className='flex-row items-center gap-4'>
-                    <Lightbulb className="w-6 h-6 text-primary"/>
-                    <CardTitle>Project Challenge</CardTitle>
-                </CardHeader>
-                <CardContent className="pt-6 space-y-6">
-                     <div>
-                        <h3 className="font-semibold text-primary mb-2">Main Question</h3>
-                        <p className="text-sm text-foreground">{challenge}</p>
-                    </div>
-                    <div>
-                        <h3 className="font-semibold text-primary mb-2">Brief Description</h3>
-                        <p className="text-sm text-muted-foreground">{briefDescription}</p>
-                    </div>
-                    {researchContext && (
+        <div className="container grid grid-cols-1 lg:grid-cols-5 gap-12">
+            <div className="lg:col-span-3">
+                <div className="space-y-8">
+                    <Card>
+                        <CardHeader className='flex-row items-center gap-4'>
+                            <Target className="w-6 h-6 text-primary"/>
+                            <CardTitle>Project Details</CardTitle>
+                        </CardHeader>
+                        <CardContent className="pt-6 space-y-6">
+                            <div>
+                                <h3 className="font-semibold mb-2">Category</h3>
+                                <Badge variant={'secondary'}>{category}</Badge>
+                            </div>
+                            <div>
+                                <h3 className="font-semibold mb-2">Summary</h3>
+                                <ReactMarkdown className="text-sm text-muted-foreground whitespace-pre-line">{summary}</ReactMarkdown>
+                            </div>
+                            <div>
+                                <h3 className="font-semibold mb-2">Duration</h3>
+                                <p className="text-sm text-muted-foreground">{duration}</p>
+                            </div>
+                            <div>
+                                <h3 className="font-semibold mb-2">Skills Demonstrated</h3>
+                                <div className="flex flex-wrap gap-2">
+                                    {skillsDemonstrated.map(skill => <Badge key={skill} variant="outline">{skill}</Badge>)}
+                                </div>
+                            </div>
+                            <div>
+                                <h3 className="font-semibold mb-2">Tools Used</h3>
+                                <div className="flex flex-wrap gap-2">
+                                    {toolsUsed.map(tool => <Badge key={tool} variant="outline">{tool}</Badge>)}
+                                </div>
+                            </div>
+                        </CardContent>
+                    </Card>
+                </div>
+            </div>
+            <div className="lg:col-span-2">
+                <Card>
+                    <CardHeader className='flex-row items-center gap-4'>
+                        <Lightbulb className="w-6 h-6 text-primary"/>
+                        <CardTitle>Project Challenge</CardTitle>
+                    </CardHeader>
+                    <CardContent className="pt-6 space-y-6">
                         <div>
-                            <h3 className="font-semibold text-primary mb-2">Research Context</h3>
-                            <ReactMarkdown className="text-sm text-muted-foreground whitespace-pre-line">{researchContext}</ReactMarkdown>
+                            <h3 className="font-semibold text-primary mb-2">Main Question</h3>
+                            <p className="text-sm text-foreground">{challenge}</p>
                         </div>
-                    )}
-                    {coreJTBD && (
                         <div>
-                            <h3 className="font-semibold text-primary mb-2">Core JTBD (Job To Be Done)</h3>
-                            <blockquote className="border-l-2 pl-4 italic text-muted-foreground text-sm">
-                                <ReactMarkdown className="whitespace-pre-line">{coreJTBD}</ReactMarkdown>
-                            </blockquote>
+                            <h3 className="font-semibold text-primary mb-2">Brief Description</h3>
+                            <p className="text-sm text-muted-foreground">{briefDescription}</p>
                         </div>
-                    )}
-                </CardContent>
-            </Card>
+                        {researchContext && (
+                            <div>
+                                <h3 className="font-semibold text-primary mb-2">Research Context</h3>
+                                <ReactMarkdown className="text-sm text-muted-foreground whitespace-pre-line">{researchContext}</ReactMarkdown>
+                            </div>
+                        )}
+                        {coreJTBD && (
+                            <div>
+                                <h3 className="font-semibold text-primary mb-2">Core JTBD (Job To Be Done)</h3>
+                                <blockquote className="border-l-2 pl-4 italic text-muted-foreground text-sm">
+                                    <ReactMarkdown className="whitespace-pre-line">{coreJTBD}</ReactMarkdown>
+                                </blockquote>
+                            </div>
+                        )}
+                    </CardContent>
+                </Card>
+            </div>
         </div>
       </section>
 
