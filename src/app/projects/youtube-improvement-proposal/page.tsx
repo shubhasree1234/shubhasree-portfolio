@@ -193,21 +193,13 @@ export default function ProjectPage() {
                     <Card>
                         <CardHeader><CardTitle>Core Challenge</CardTitle></CardHeader>
                         <CardContent>
-                            <ul className="list-disc list-inside text-sm text-muted-foreground space-y-1">
-                                {coreChallenge.split('\n').map((line, index) => {
-                                    const cleanedLine = line.replace(/^- /, '').trim();
-                                    if (index === 0) {
-                                        return <p key={index} className="mb-2 -ml-4">{cleanedLine}</p>;
-                                    }
-                                    if (cleanedLine) {
-                                      if(cleanedLine.includes("binge-watching")) {
-                                        return <li key={index} className="whitespace-nowrap">{cleanedLine}</li>;
-                                      }
-                                      return <li key={index}>{cleanedLine}</li>;
-                                    }
-                                    return null;
-                                })}
-                            </ul>
+                          <p className="text-sm text-muted-foreground mb-2">Despite vast content library and sophisticated recommendation algorithms, YouTube faces challenges:</p>
+                          <ul className="list-disc list-inside text-sm text-muted-foreground space-y-1">
+                            <li>Retaining users for extended periods beyond initial intent</li>
+                            <li>Encouraging continuous content consumption across multiple videos</li>
+                            <li>Reducing drop-off rates between videos and maintaining momentum</li>
+                            <li className='whitespace-nowrap'>Competing with platforms like Netflix and TikTok that excel at binge-watching</li>
+                          </ul>
                         </CardContent>
                     </Card>
                 )}
@@ -240,9 +232,13 @@ export default function ProjectPage() {
             {accordion.map(item => {
                 const Icon = iconMap[item.icon];
                 if (item.title === "Understanding the Challenge & Platform") {
-                    const contentParts = item.content.split('\n\nCurrent State Assessment:\n');
+                    const contentParts = item.content.split('\n\nKey Insight:');
                     const mainContent = contentParts[0];
-                    const assessmentContent = contentParts.length > 1 ? contentParts[1] : '';
+                    const keyInsight = contentParts.length > 1 ? `Key Insight:${contentParts[1]}` : '';
+
+                    const mainContentParts = mainContent.split('Current State Assessment:');
+                    const initialContent = mainContentParts[0];
+                    const assessmentContent = mainContentParts.length > 1 ? mainContentParts[1] : '';
 
                     return (
                         <AccordionItem value={item.title} key={item.title} className="bg-background border-none rounded-lg">
@@ -258,14 +254,21 @@ export default function ProjectPage() {
                             <AccordionContent className="px-6 pb-6 pt-0">
                               <div className="border-l-2 border-primary pl-6 ml-3">
                                 <ReactMarkdown className="text-muted-foreground leading-relaxed whitespace-pre-line">
-                                    {mainContent}
+                                    {initialContent}
                                 </ReactMarkdown>
                                 <h5 className="font-semibold text-foreground mt-4 mb-2">Current State Assessment:</h5>
                                 <ul className="list-disc list-inside text-sm text-muted-foreground space-y-1">
-                                    {assessmentContent.split('\n').map((line, index) => (
-                                        line.trim() && <li key={index}>{line.replace(/^- /, '').trim()}</li>
-                                    ))}
+                                    {assessmentContent.split('\n').map((line, index) => {
+                                        const cleanedLine = line.replace(/^- /, '').trim();
+                                        if (cleanedLine) {
+                                            return <li key={index}>{cleanedLine}</li>;
+                                        }
+                                        return null;
+                                    })}
                                 </ul>
+                                {keyInsight && (
+                                  <p className="text-sm text-muted-foreground mt-4 font-semibold italic">{keyInsight}</p>
+                                )}
                               </div>
                             </AccordionContent>
                         </AccordionItem>
@@ -572,6 +575,7 @@ export default function ProjectPage() {
     </>
   );
 }
+
 
 
 
