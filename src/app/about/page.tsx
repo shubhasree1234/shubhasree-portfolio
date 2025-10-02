@@ -23,7 +23,7 @@ const approaches = [
 const interests = [
     { title: "Brand Analysis", description: "Success/failure analysis of brands and market dynamics", icon: TrendingUp },
     { title: "Market Movements", description: "Macroeconomics and market trend analysis", icon: Users },
-    { title: "Sports & Music", description: "Cricket, badminton, and guitar playing", icon: Heart },
+    { title: "Sports & Music", description: "Cricket, badminton, and playing guitar", icon: Heart },
     { title: "Adventure", description: "Travel and adventure sports enthusiast", icon: Backpack },
 ]
 
