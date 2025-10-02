@@ -553,7 +553,7 @@ export default function ProjectPage() {
                     <h4 className="font-semibold text-primary mb-2">Year 1 Projections</h4>
                     <ReactMarkdown className="text-sm text-muted-foreground whitespace-pre-line">{outcome.expectedImpact.projections}</ReactMarkdown>
                   </div>
-                   <div>
+                   <div className="space-y-2">
                     <h4 className="font-semibold text-primary mb-2">Long-term Strategic Value</h4>
                     <ul className="text-sm text-muted-foreground space-y-2">
                         {outcome.expectedImpact.longTermValue.split('\n').map((line, index) => (
