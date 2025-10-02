@@ -597,34 +597,40 @@ export default function ProjectPage() {
                 <CardHeader>
                   <CardTitle>Strategic Deliverables</CardTitle>
                 </CardHeader>
-                <CardContent className="space-y-4 text-sm text-muted-foreground">
-                  <div>
-                    <h4 className="font-bold text-foreground">Comprehensive Product Roadmap</h4>
-                    <ul className="list-disc list-inside pl-4">
-                      <li>User-centric feature prioritization</li>
-                      <li>Phased implementation plan spanning 18 months</li>
-                      <li>Clear success metrics and measurement framework</li>
-                      <li>Resource requirements and team allocation</li>
-                    </ul>
-                  </div>
-                  <div>
-                    <h4 className="font-bold text-foreground">Feature Specifications</h4>
-                    <ul className="list-disc list-inside pl-4">
-                      <li>Detailed wireframes and user flows</li>
-                      <li>Technical requirements documentation</li>
-                      <li>Design system integration guidelines</li>
-                      <li>Implementation complexity assessment</li>
-                    </ul>
-                  </div>
-                  <div>
-                    <h4 className="font-bold text-foreground">Go-to-Market Strategy</h4>
-                    <ul className="list-disc list-inside pl-4">
-                      <li>Phased rollout plan minimizing risk</li>
-                      <li>User education and communication strategy</li>
-                      <li>Creator partnership programs</li>
-                      <li>Marketing and PR timeline</li>
-                    </ul>
-                  </div>
+                <CardContent className="pt-6 grid grid-cols-1 md:grid-cols-2 gap-8">
+                  <Card>
+                      <CardHeader><CardTitle className="text-lg">Comprehensive Product Roadmap</CardTitle></CardHeader>
+                      <CardContent>
+                          <ul className="list-disc list-inside text-sm text-muted-foreground space-y-1">
+                              <li>User-centric feature prioritization</li>
+                              <li>Phased implementation plan spanning 18 months</li>
+                              <li>Clear success metrics and measurement framework</li>
+                              <li>Resource requirements and team allocation</li>
+                          </ul>
+                      </CardContent>
+                  </Card>
+                  <Card>
+                      <CardHeader><CardTitle className="text-lg">Feature Specifications</CardTitle></CardHeader>
+                      <CardContent>
+                          <ul className="list-disc list-inside text-sm text-muted-foreground space-y-1">
+                              <li>Detailed wireframes and user flows</li>
+                              <li>Technical requirements documentation</li>
+                              <li>Design system integration guidelines</li>
+                              <li>Implementation complexity assessment</li>
+                          </ul>
+                      </CardContent>
+                  </Card>
+                  <Card className="md:col-span-2">
+                      <CardHeader><CardTitle className="text-lg">Go-to-Market Strategy</CardTitle></CardHeader>
+                      <CardContent>
+                          <ul className="list-disc list-inside text-sm text-muted-foreground space-y-1">
+                              <li>Phased rollout plan minimizing risk</li>
+                              <li>User education and communication strategy</li>
+                              <li>Creator partnership programs</li>
+                              <li>Marketing and PR timeline</li>
+                          </ul>
+                      </CardContent>
+                  </Card>
                 </CardContent>
               </Card>
               <Card>
