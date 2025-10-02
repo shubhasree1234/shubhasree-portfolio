@@ -14,11 +14,34 @@ import { Logo } from '@/components/logo';
 export function Header() {
   const pathname = usePathname();
   const [isMobileMenuOpen, setIsMobileMenuOpen] = React.useState(false);
-  const [isClient, setIsClient] = React.useState(false);
 
-  React.useEffect(() => {
-    setIsClient(true);
-  }, []);
+  const NavContent = () => (
+    <>
+      {NAV_LINKS.map((link) => (
+        <Link
+          key={link.href}
+          href={link.href}
+          onClick={() => isMobileMenuOpen && setIsMobileMenuOpen(false)}
+          className={cn(
+            'transition-colors hover:text-primary',
+            'text-lg font-medium md:text-sm',
+            pathname === link.href ? 'text-primary' : 'text-muted-foreground'
+          )}
+        >
+          {link.label}
+        </Link>
+      ))}
+      <a
+        href="https://drive.google.com/file/d/1mmVPWqlDcpKV84SFTg4xGeGkTbIJXCCU/view?usp=drive_link"
+        target="_blank"
+        rel="noopener noreferrer"
+        onClick={() => isMobileMenuOpen && setIsMobileMenuOpen(false)}
+        className="text-lg font-medium transition-colors hover:text-primary text-muted-foreground md:text-sm"
+      >
+        Resume
+      </a>
+    </>
+  );
 
   return (
     <header className="sticky top-0 z-50 w-full border-b border-border/40 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
@@ -26,26 +49,7 @@ export function Header() {
         <Logo />
         <div className="flex items-center gap-6">
           <nav className="hidden md:flex md:items-center md:gap-6 text-sm">
-            {isClient && NAV_LINKS.map((link) => (
-              <Link
-                key={link.href}
-                href={link.href}
-                className={cn(
-                  'transition-colors hover:text-primary',
-                  pathname === link.href ? 'text-primary' : 'text-muted-foreground'
-                )}
-              >
-                {link.label}
-              </Link>
-            ))}
-            <a
-              href="https://drive.google.com/file/d/1mmVPWqlDcpKV84SFTg4xGeGkTbIJXCCU/view?usp=drive_link"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="transition-colors hover:text-primary text-muted-foreground"
-            >
-              Resume
-            </a>
+            <NavContent />
           </nav>
           <div className="flex items-center space-x-4">
             <div className="hidden md:flex">
@@ -73,27 +77,7 @@ export function Header() {
                   </div>
                   <div className="flex-grow mt-8 px-6">
                     <nav className="flex flex-col gap-4">
-                      {isClient && NAV_LINKS.map((link) => (
-                        <Link
-                          key={link.href}
-                          href={link.href}
-                          onClick={() => setIsMobileMenuOpen(false)}
-                          className={cn(
-                            'text-lg font-medium transition-colors hover:text-primary',
-                            pathname === link.href ? 'text-primary' : 'text-muted-foreground'
-                          )}
-                        >
-                          {link.label}
-                        </Link>
-                      ))}
-                      <a
-                          href="https://drive.google.com/file/d/1mmVPWqlDcpKV84SFTg4xGeGkTbIJXCCU/view?usp=drive_link"
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className="text-lg font-medium transition-colors hover:text-primary text-muted-foreground"
-                      >
-                          Resume
-                      </a>
+                      <NavContent />
                     </nav>
                   </div>
                   <div className="p-6 mt-auto">
