@@ -970,7 +970,7 @@ export const PROJECTS_DATA: Project[] = [
   {
     slug: 'youtube-improvement-proposal',
     title: 'Product Improvement of YouTube',
-    category: 'Hackathon',
+    category: 'Academic',
     duration: '3 Weeks',
     image: 'project-youtube',
     description: 'Session duration optimization through personalization and user experience enhancements.',
