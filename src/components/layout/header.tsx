@@ -15,11 +15,6 @@ import { Logo } from '@/components/logo';
 export function Header() {
   const pathname = usePathname();
   const [isMobileMenuOpen, setIsMobileMenuOpen] = React.useState(false);
-  const [isClient, setIsClient] = React.useState(false);
-
-  React.useEffect(() => {
-    setIsClient(true);
-  }, []);
 
   const NavContent = () => (
     <>
@@ -55,7 +50,7 @@ export function Header() {
         <Logo />
         <div className="flex items-center gap-6">
           <nav className="hidden md:flex md:items-center md:gap-6 text-sm">
-            {isClient && <NavContent />}
+            <NavContent />
           </nav>
           <div className="flex items-center space-x-4">
             <div className="hidden md:flex">
@@ -83,7 +78,7 @@ export function Header() {
                   </div>
                   <div className="flex-grow mt-8 px-6">
                     <nav className="flex flex-col gap-4">
-                      {isClient && <NavContent />}
+                      <NavContent />
                     </nav>
                   </div>
                   <div className="p-6 mt-auto">
