@@ -555,7 +555,11 @@ export default function ProjectPage() {
                   </div>
                    <div>
                     <h4 className="font-semibold text-primary mb-2">Long-term Strategic Value</h4>
-                    <ReactMarkdown className="text-sm text-muted-foreground whitespace-pre-line">{outcome.expectedImpact.longTermValue}</ReactMarkdown>
+                    <ul className="text-sm text-muted-foreground space-y-2">
+                        {outcome.expectedImpact.longTermValue.split('\n').map((line, index) => (
+                            <li key={index}>{line.replace(/^- /, '')}</li>
+                        ))}
+                    </ul>
                   </div>
                 </CardContent>
               </Card>
