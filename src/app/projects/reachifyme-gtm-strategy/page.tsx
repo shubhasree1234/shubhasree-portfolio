@@ -540,7 +540,7 @@ export default function ProjectPage() {
                            <div>
                               <h3 className="font-semibold text-primary mb-2">Key Deliverables</h3>
                               <ul className="list-disc list-inside text-sm text-muted-foreground space-y-1">
-                                  {outcome.deliverables.map(item => <li key={item}>{item}</li>)}
+                                  {outcome.deliverables.map(item => <li key={item as string}>{item}</li>)}
                               </ul>
                           </div>
                            <div>
@@ -630,6 +630,7 @@ export default function ProjectPage() {
     </>
   );
 }
+
 
 
 
