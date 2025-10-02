@@ -199,13 +199,23 @@ export default function ProjectPage() {
             </div>
             <div className="space-y-8">
                 <Card>
-                    <CardHeader><CardTitle>Main Question</CardTitle></CardHeader>
+                    <CardHeader>
+                        <CardTitle className="flex items-center gap-2">
+                          <Lightbulb className="w-6 h-6 text-primary"/>
+                          Main Question
+                        </CardTitle>
+                    </CardHeader>
                     <CardContent>
                         <p className="text-lg text-foreground italic">{challenge}</p>
                     </CardContent>
                 </Card>
                  <Card>
-                    <CardHeader><CardTitle>Brief Description</CardTitle></CardHeader>
+                    <CardHeader>
+                        <CardTitle className="flex items-center gap-2">
+                          <FileText className="w-6 h-6 text-primary"/>
+                          Brief Description
+                        </CardTitle>
+                    </CardHeader>
                     <CardContent>
                         <p className="text-sm text-muted-foreground">{briefDescription}</p>
                     </CardContent>
@@ -213,7 +223,12 @@ export default function ProjectPage() {
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
                     {context && (
                         <Card className="flex flex-col">
-                            <CardHeader><CardTitle>Context</CardTitle></CardHeader>
+                            <CardHeader>
+                                <CardTitle className="flex items-center gap-2">
+                                    <BookOpen className="w-6 h-6 text-primary"/>
+                                    Context
+                                </CardTitle>
+                            </CardHeader>
                             <CardContent className="flex-grow">
                                 <ReactMarkdown className="text-sm text-muted-foreground whitespace-pre-line">{context}</ReactMarkdown>
                             </CardContent>
@@ -221,7 +236,12 @@ export default function ProjectPage() {
                     )}
                     {marketLandscape && (
                         <Card className="flex flex-col">
-                            <CardHeader><CardTitle>Market Landscape</CardTitle></CardHeader>
+                            <CardHeader>
+                                <CardTitle className="flex items-center gap-2">
+                                    <TrendingUp className="w-6 h-6 text-primary"/>
+                                    Market Landscape
+                                </CardTitle>
+                            </CardHeader>
                             <CardContent className="flex-grow">
                                 <ReactMarkdown className="text-sm text-muted-foreground whitespace-pre-line">{marketLandscape}</ReactMarkdown>
                             </CardContent>
@@ -688,6 +708,7 @@ export default function ProjectPage() {
     </>
   );
 }
+
 
 
 
