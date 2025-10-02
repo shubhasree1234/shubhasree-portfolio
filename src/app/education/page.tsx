@@ -1,3 +1,4 @@
+
 import { CtaSection } from "@/components/cta-section";
 import { PageHeaderSection } from "@/components/page-header-section";
 import { Badge } from "@/components/ui/badge";
@@ -19,11 +20,11 @@ export default function EducationPage() {
             <section className="pb-16 md:pb-24">
                 <div className="container">
                     <h2 className="text-3xl md:text-4xl font-bold tracking-tighter mb-12 text-center">Formal Education</h2>
-                    <div className="space-y-8 max-w-4xl mx-auto">
+                    <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto">
                         {EDUCATION_DATA.map(edu => {
                             const [degree, specialization] = edu.degree.split(' in ');
                             return (
-                                <div key={edu.degree} className="border rounded-lg p-6 flex flex-col min-h-[280px]">
+                                <div key={edu.degree} className="border rounded-lg p-6 flex flex-col h-full">
                                     <div className="flex flex-col sm:flex-row justify-between sm:items-start gap-4 mb-6">
                                         <div>
                                             <h3 className="text-xl font-bold">{degree}</h3>
