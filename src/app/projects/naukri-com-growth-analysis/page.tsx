@@ -183,62 +183,6 @@ export default function ProjectPage() {
                     </AccordionItem>
                 )
             })}
-             <AccordionItem value="item-4" className="bg-background border-none rounded-lg">
-                <AccordionTrigger className="p-6 text-left hover:no-underline">
-                  <div className="flex items-center gap-4">
-                    <AlertTriangle className="w-6 h-6 text-primary" />
-                    <div>
-                      <h4 className="font-semibold text-lg text-card-foreground">Current AARRR Analysis &amp; Challenges</h4>
-                      <p className="text-sm text-muted-foreground font-normal">Identifying gaps in existing growth funnel</p>
-                    </div>
-                  </div>
-                </AccordionTrigger>
-                <AccordionContent className="px-6 pb-6 pt-0">
-                   <div className="border-l-2 border-primary pl-6 ml-3 space-y-4">
-                    <p className="text-muted-foreground">Analyzed current AARRR framework performance revealing several challenges:</p>
-                    <div>
-                        <h4 className="font-semibold text-primary">Acquisition Challenges:</h4>
-                        <ul className="list-disc list-inside text-sm text-muted-foreground space-y-1">
-                            <li>High organic traffic but low conversion to registration</li>
-                            <li>Paid acquisition costs increasing with competition</li>
-                            <li>Limited partnerships for co-marketing opportunities</li>
-                        </ul>
-                    </div>
-                    <div>
-                        <h4 className="font-semibold text-primary">Activation Challenges:</h4>
-                         <ul className="list-disc list-inside text-sm text-muted-foreground space-y-1">
-                            <li>Complex onboarding for recruiters causing drop-offs</li>
-                            <li>Job seekers not completing profiles reducing match quality</li>
-                            <li>Unclear value proposition in first experience</li>
-                        </ul>
-                    </div>
-                    <div>
-                        <h4 className="font-semibold text-primary">Retention Challenges:</h4>
-                         <ul className="list-disc list-inside text-sm text-muted-foreground space-y-1">
-                            <li>Low return visit rate after initial job application</li>
-                            <li>Recruiters posting once then abandoning platform</li>
-                            <li>No compelling reason to return daily or weekly</li>
-                        </ul>
-                    </div>
-                    <div>
-                        <h4 className="font-semibold text-primary">Referral Challenges:</h4>
-                         <ul className="list-disc list-inside text-sm text-muted-foreground space-y-1">
-                           <li>Minimal viral mechanisms built into product</li>
-                           <li>No incentives for users to share or refer others</li>
-                           <li>Limited social proof and community features</li>
-                        </ul>
-                    </div>
-                    <div>
-                        <h4 className="font-semibold text-primary">Revenue Challenges:</h4>
-                         <ul className="list-disc list-inside text-sm text-muted-foreground space-y-1">
-                           <li>Flat pricing limiting addressable market</li>
-                           <li>Under-monetization of job seeker segment</li>
-                           <li>Missed cross-sell and upsell opportunities</li>
-                        </ul>
-                    </div>
-                  </div>
-                </AccordionContent>
-              </AccordionItem>
           </Accordion>
         </div>
       </section>
