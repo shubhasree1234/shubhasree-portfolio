@@ -223,23 +223,100 @@ export default function ProjectPage() {
             <h2 className="text-3xl font-bold tracking-tighter">What I Discovered</h2>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            {discoveries.map(discovery => (
-              <Card key={discovery.title} className="bg-card/50">
+            <Card>
                 <CardHeader>
-                    <CardTitle>{discovery.title}</CardTitle>
+                    <CardTitle>User Insights</CardTitle>
                 </CardHeader>
                 <CardContent className="space-y-4">
-                  {discovery.points.map(point => (
-                    <div key={point.title}>
-                      <h4 className="font-semibold text-foreground mb-2">{point.title}</h4>
-                      <ul className="list-disc list-inside text-sm text-muted-foreground space-y-1">
-                        {point.description.split('\n').map((item, index) => item.trim() && <li key={index}>{item.replace(/^- /, '')}</li>)}
-                      </ul>
+                    <div>
+                        <h4 className="font-semibold text-foreground mb-2">Who's Using It</h4>
+                        <ul className="list-disc list-inside text-sm text-muted-foreground space-y-1">
+                            <li>Solopreneurs, freelancers, and consultants looking to scale personal brands.</li>
+                            <li>Micro SME founders seeking cost-effective lead generation.</li>
+                            <li>Content creators entering the LinkedIn professional space.</li>
+                        </ul>
                     </div>
-                  ))}
+                    <div>
+                        <h4 className="font-semibold text-foreground mb-2">Core Value Proposition</h4>
+                        <ul className="list-disc list-inside text-sm text-muted-foreground space-y-1">
+                            <li>Platform saves 80% of content creation time through AI-powered personalization.</li>
+                            <li>Generates posts aligned to user's industry, voice, and goals.</li>
+                            <li>Provides trending topic suggestions eliminating content ideation friction.</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 className="font-semibold text-foreground mb-2">Pain Points</h4>
+                        <ul className="list-disc list-inside text-sm text-muted-foreground space-y-1">
+                           <li>Learning curve for AI tool adoption.</li>
+                           <li>Uncertainty about AI-generated content quality.</li>
+                           <li>Price sensitivity among bootstrapped startups and solopreneurs.</li>
+                           <li>Need for quick wins to justify investment.</li>
+                        </ul>
+                    </div>
                 </CardContent>
-              </Card>
-            ))}
+            </Card>
+            <Card>
+                <CardHeader>
+                    <CardTitle>Product Strengths</CardTitle>
+                </CardHeader>
+                <CardContent className="space-y-4">
+                    <div>
+                        <h4 className="font-semibold text-foreground mb-2">What I Loved</h4>
+                        <ul className="list-disc list-inside text-sm text-muted-foreground space-y-1">
+                            <li>Fast, intuitive onboarding process requiring minimal setup.</li>
+                            <li>Highly relevant AI content prompts demonstrating strong SME understanding.</li>
+                            <li>Proven early traction with 4,000+ users in just 3 months showing product-market fit.</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 className="font-semibold text-foreground mb-2">Competitive Advantages</h4>
+                        <ul className="list-disc list-inside text-sm text-muted-foreground space-y-1">
+                            <li>LinkedIn-first focus versus multi-platform generalist tools.</li>
+                            <li>Deep SME-specific content understanding and personalization.</li>
+                            <li>Community-driven template library providing immediate value.</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 className="font-semibold text-foreground mb-2">User Satisfaction Drivers</h4>
+                        <ul className="list-disc list-inside text-sm text-muted-foreground space-y-1">
+                            <li>Significant time savings on repetitive content tasks.</li>
+                            <li>Measurable improvements in LinkedIn engagement metrics.</li>
+                            <li>Professional-quality output matching personal voice and brand.</li>
+                        </ul>
+                    </div>
+                </CardContent>
+            </Card>
+            <Card>
+                <CardHeader>
+                    <CardTitle>Growth Opportunities</CardTitle>
+                </CardHeader>
+                <CardContent className="space-y-4">
+                    <div>
+                        <h4 className="font-semibold text-foreground mb-2">User Acquisition</h4>
+                        <ul className="list-disc list-inside text-sm text-muted-foreground space-y-1">
+                            <li>Untapped solopreneur market showing 22% YoY growth.</li>
+                            <li>Rising AI tool adoption creating favorable market conditions.</li>
+                            <li>LinkedIn's expanding creator economy providing distribution channel.</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 className="font-semibold text-foreground mb-2">Usage Optimization</h4>
+                        <ul className="list-disc list-inside text-sm text-muted-foreground space-y-1">
+                            <li>Increase DAU/MAU ratio through habit-forming features.</li>
+                            <li>Improve trial-to-paid conversion with tiered pricing.</li>
+                            <li>Enhance viral coefficient through referral programs and challenges.</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 className="font-semibold text-foreground mb-2">Revenue Enhancement</h4>
+                        <ul className="list-disc list-inside text-sm text-muted-foreground space-y-1">
+                            <li>Tiered pricing creating multiple entry points and upgrade paths.</li>
+                            <li>Optimized annual versus monthly billing for different user segments.</li>
+                            <li>Potential for add-on feature monetization and enterprise tier.</li>
+                        </ul>
+                    </div>
+                </CardContent>
+            </Card>
           </div>
         </div>
       </section>
@@ -258,7 +335,7 @@ export default function ProjectPage() {
                                 <CardTitle className="text-green-400">Strengths</CardTitle>
                             </CardHeader>
                             <CardContent>
-                                <ul className="list-disc list-inside text-muted-foreground space-y-2">
+                                <ul className="list-disc list-inside text-muted-foreground space-y-1">
                                     {swot.strengths.map(item => <li key={item}>{item}</li>)}
                                 </ul>
                             </CardContent>
@@ -553,6 +630,7 @@ export default function ProjectPage() {
     </>
   );
 }
+
 
 
 
