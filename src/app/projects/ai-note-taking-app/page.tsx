@@ -94,25 +94,25 @@ export default function ProjectPage() {
                         </CardHeader>
                         <CardContent className="pt-6 space-y-6">
                             <div>
-                                <h3 className="font-semibold mb-2">Category</h3>
+                                <h3 className="font-semibold mb-2 text-primary">Category</h3>
                                 <Badge variant={'secondary'}>{category}</Badge>
                             </div>
                             <div>
-                                <h3 className="font-semibold mb-2">Summary</h3>
+                                <h3 className="font-semibold mb-2 text-primary">Summary</h3>
                                 <ReactMarkdown className="text-sm text-muted-foreground whitespace-pre-line">{summary}</ReactMarkdown>
                             </div>
                             <div>
-                                <h3 className="font-semibold mb-2">Duration</h3>
+                                <h3 className="font-semibold mb-2 text-primary">Duration</h3>
                                 <p className="text-sm text-muted-foreground">{duration}</p>
                             </div>
                             <div>
-                                <h3 className="font-semibold mb-2">Skills Demonstrated</h3>
+                                <h3 className="font-semibold mb-2 text-primary">Skills Demonstrated</h3>
                                 <div className="flex flex-wrap gap-2">
                                     {skillsDemonstrated.map(skill => <Badge key={skill} variant="outline">{skill}</Badge>)}
                                 </div>
                             </div>
                             <div>
-                                <h3 className="font-semibold mb-2">Tools Used</h3>
+                                <h3 className="font-semibold mb-2 text-primary">Tools Used</h3>
                                 <div className="flex flex-wrap gap-2">
                                     {toolsUsed.map(tool => <Badge key={tool} variant="outline">{tool}</Badge>)}
                                 </div>
