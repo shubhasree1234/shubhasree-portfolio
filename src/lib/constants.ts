@@ -1,4 +1,5 @@
 
+
 import type { NavLink, SocialLink, Stat, Project, Experience, EducationItem, Certification, Skill, ResearchPublication } from './types';
 import { Linkedin, Github, Instagram, LayoutGrid, User, Lightbulb, Briefcase, GraduationCap, Building2, Mail, Bot, BrainCircuit, Database, BarChart, Code, ShieldCheck, FileText } from 'lucide-react';
 
@@ -987,13 +988,13 @@ export const PROJECTS_DATA: Project[] = [
           title: "Understanding the Challenge & Platform",
           subtitle: "YouTube's position and engagement dynamics",
           icon: 'Search',
-          content: "Analyzed YouTube's unique position as world's largest video platform with diverse content spanning education, entertainment, music, and more. Unlike Netflix's curated catalog or TikTok's infinite scroll, YouTube balances intentional search behavior with discovery-driven consumption.\n\nCurrent State Assessment:\n- Average session: 40 minutes (industry benchmark)\n- Users often have specific intent when arriving (search-driven)\n- Drop-off occurs between videos when recommendation relevance declines\n- Interface complexity sometimes creates decision fatigue\n- Cross-device usage patterns fragmenting watch sessions\n\nKey Insight: YouTube's challenge differs from pure entertainment platforms - must balance intentional viewing with serendipitous discovery while maintaining content quality standards."
+          content: "Analyzed YouTube's unique position as world's largest video platform with diverse content spanning education, entertainment, music, and more. Unlike Netflix's curated catalog or TikTok's infinite scroll, YouTube balances intentional search behavior with discovery-driven consumption.\n\n**Current State Assessment:**\n- Average session: 40 minutes (industry benchmark)\n- Users often have specific intent when arriving (search-driven)\n- Drop-off occurs between videos when recommendation relevance declines\n- Interface complexity sometimes creates decision fatigue\n- Cross-device usage patterns fragmenting watch sessions\n\n*Key Insight: YouTube's challenge differs from pure entertainment platforms - must balance intentional viewing with serendipitous discovery while maintaining content quality standards.*"
         },
         {
           title: "Market Research & Competitive Analysis",
           subtitle: "Learning from competitors and market trends",
           icon: 'BarChart3',
-          content: "Conducted comprehensive competitive analysis studying engagement strategies from leading platforms:\n\nNetflix Insights:\n- Auto-play next episode creates seamless continuation\n- \"Continue Watching\" prominent placement reduces friction\n- Episode cliffhangers and series structure encourage binging\n\nTikTok Insights:\n- Infinite scroll eliminating decision points\n- Powerful personalization algorithm learning rapidly\n\nMarket Trends Identified:\n- Users increasingly prefer personalized, seamless experiences\n- Decision fatigue major cause of session abandonment\n- Cross-platform syncing expected as standard"
+          content: "Conducted comprehensive competitive analysis studying engagement strategies from leading platforms:\n\n**Netflix Insights:**\n- Auto-play next episode creates seamless continuation\n- \"Continue Watching\" prominent placement reduces friction\n- Episode cliffhangers and series structure encourage binging\n\n**TikTok Insights:**\n- Infinite scroll eliminating decision points\n- Powerful personalization algorithm learning rapidly\n\n**Market Trends Identified:**\n- Users increasingly prefer personalized, seamless experiences\n- Decision fatigue major cause of session abandonment\n- Cross-platform syncing expected as standard"
         },
         {
           title: "User Segmentation & Persona Development",
@@ -1011,7 +1012,7 @@ export const PROJECTS_DATA: Project[] = [
           title: "Problem Prioritization & Solution Development",
           subtitle: "Framework-based prioritization and solutions",
           icon: 'Rocket',
-          content: "Used problem prioritization matrix evaluating issues by impact on watch session, feasibility, user segment, and competitive differentiation.\n\nHigh Priority Problems:\n- Transition Friction: Solved with enhanced auto-play and transparent personalization.\n- Content Continuity: Addressed with 'Continue Watching' feature and playlist intelligence.\n- Discovery Overwhelming: Mitigated with mood-based content curation and simplified UI."
+          content: "Used problem prioritization matrix evaluating issues by impact on watch session, feasibility, user segment, and competitive differentiation.\n\n**High Priority Problems:**\n- Transition Friction: Solved with enhanced auto-play and transparent personalization.\n- Content Continuity: Addressed with 'Continue Watching' feature and playlist intelligence.\n- Discovery Overwhelming: Mitigated with mood-based content curation and simplified UI."
         }
       ],
       discoveries: [
