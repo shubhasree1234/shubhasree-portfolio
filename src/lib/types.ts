@@ -30,6 +30,15 @@ export type Project = {
   details?: ProjectDetails;
 };
 
+export type Contact = {
+  id?: string;
+  name: string;
+  email: string;
+  subject: string;
+  message: string;
+  createdAt: any;
+}
+
 export type AccordionItemData = {
   title: string;
   subtitle: string;

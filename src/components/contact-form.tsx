@@ -3,6 +3,7 @@
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import * as z from "zod";
+import { collection, serverTimestamp } from "firebase/firestore";
 
 import { Button } from "@/components/ui/button";
 import {
@@ -17,7 +18,7 @@ import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { useToast } from "@/hooks/use-toast";
 import { Send } from "lucide-react";
-import { CONTACT_INFO } from "@/lib/constants";
+import { useFirestore, addDocumentNonBlocking } from "@/firebase";
 
 const formSchema = z.object({
   name: z.string().min(2, {
@@ -36,30 +37,40 @@ const formSchema = z.object({
 
 export function ContactForm() {
     const { toast } = useToast();
+    const firestore = useFirestore();
 
     const form = useForm<z.infer<typeof formSchema>>({
         resolver: zodResolver(formSchema),
         defaultValues: {
-        name: "",
-        email: "",
-        subject: "",
-        message: "",
+            name: "",
+            email: "",
+            subject: "",
+            message: "",
         },
     });
 
-    function onSubmit(values: z.infer<typeof formSchema>) {
-        const mailtoLink = `mailto:${CONTACT_INFO.email}?subject=${encodeURIComponent(values.subject)}&body=${encodeURIComponent(
-      `Name: ${values.name}\nEmail: ${values.email}\n\nMessage:\n${values.message}`
-    )}`;
-    
-        if (typeof window !== "undefined") {
-            window.location.href = mailtoLink;
+    async function onSubmit(values: z.infer<typeof formSchema>) {
+        if (!firestore) {
+            toast({
+                variant: "destructive",
+                title: "Error",
+                description: "Could not connect to the database. Please try again later.",
+            });
+            return;
         }
 
-        toast({
-            title: "Ready to Send!",
-            description: "Your email client has been opened to send the message.",
+        const contactsCollection = collection(firestore, "contacts");
+        
+        addDocumentNonBlocking(contactsCollection, {
+            ...values,
+            createdAt: serverTimestamp(),
         });
+
+        toast({
+            title: "Message Sent!",
+            description: "Thank you for reaching out. I'll get back to you soon.",
+        });
+
         form.reset();
     }
 
