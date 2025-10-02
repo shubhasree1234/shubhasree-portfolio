@@ -409,22 +409,22 @@ export default function ProjectPage() {
                   <CardHeader>
                     <CardTitle className="text-xl">{rec.title}</CardTitle>
                   </CardHeader>
-                  <CardContent className="flex-grow space-y-4">
+                  <CardContent className="flex-grow space-y-2">
                       <div>
                           <h4 className='font-semibold text-primary'>Current Problem</h4>
-                          <p className='text-sm text-muted-foreground'>{rec.currentProblem}</p>
+                          <p className='text-sm text-muted-foreground leading-snug'>{rec.currentProblem}</p>
                       </div>
                       <div>
                           <h4 className='font-semibold text-primary'>Proposed Solution</h4>
-                           <ReactMarkdown className="text-sm text-muted-foreground whitespace-pre-line">{rec.proposedSolution}</ReactMarkdown>
+                           <ReactMarkdown className="text-sm text-muted-foreground leading-snug whitespace-pre-line" components={{p: ({...props}) => <p className="mb-1" {...props} />}}>{rec.proposedSolution}</ReactMarkdown>
                       </div>
                       <div>
                           <h4 className='font-semibold text-primary'>Implementation Approach</h4>
-                           <ReactMarkdown className="text-sm text-muted-foreground whitespace-pre-line">{rec.implementationApproach}</ReactMarkdown>
+                           <ReactMarkdown className="text-sm text-muted-foreground leading-snug whitespace-pre-line" components={{p: ({...props}) => <p className="mb-1" {...props} />}}>{rec.implementationApproach}</ReactMarkdown>
                       </div>
                       <div>
                           <h4 className='font-semibold text-primary'>Expected Impact</h4>
-                           <ReactMarkdown className="text-sm text-muted-foreground whitespace-pre-line">{rec.expectedImpact}</ReactMarkdown>
+                           <ReactMarkdown className="text-sm text-muted-foreground leading-snug whitespace-pre-line" components={{p: ({...props}) => <p className="mb-1" {...props} />}}>{rec.expectedImpact}</ReactMarkdown>
                       </div>
                   </CardContent>
                 </Card>
