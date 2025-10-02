@@ -5,7 +5,7 @@ import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
-import { ArrowLeft, ArrowUpRight, BarChart, CheckCircle, Lightbulb, Search, Target, Users, AlertTriangle, Rocket, DraftingCompass, BarChart3, TrendingUp, Info, MapIcon, Trophy, BrainCircuit, Bot, Clock, BookOpen } from 'lucide-react';
+import { ArrowLeft, ArrowUpRight, BarChart, CheckCircle, Lightbulb, Search, Target, Users, AlertTriangle, Rocket, DraftingCompass, BarChart3, TrendingUp, Info, MapIcon, Trophy, BrainCircuit, Bot, Clock, BookOpen, FileText } from 'lucide-react';
 import { CtaSection } from '@/components/cta-section';
 import type { AccordionItemData } from '@/lib/types';
 import { cn } from '@/lib/utils';
@@ -185,13 +185,23 @@ export default function ProjectPage({ params }: ProjectPageProps) {
             </div>
              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
                 <Card className="lg:col-span-3">
-                    <CardHeader><CardTitle>Main Question</CardTitle></CardHeader>
+                    <CardHeader>
+                      <CardTitle className="flex items-center gap-2">
+                        <Lightbulb className="w-6 h-6 text-primary"/>
+                        Main Question
+                      </CardTitle>
+                    </CardHeader>
                     <CardContent>
                         <p className="text-lg text-foreground italic">{challenge}</p>
                     </CardContent>
                 </Card>
                  <Card className="lg:col-span-3">
-                    <CardHeader><CardTitle>Brief Description</CardTitle></CardHeader>
+                    <CardHeader>
+                      <CardTitle className="flex items-center gap-2">
+                        <FileText className="w-6 h-6 text-primary"/>
+                        Brief Description
+                      </CardTitle>
+                    </CardHeader>
                     <CardContent>
                         <p className="text-sm text-muted-foreground">{briefDescription}</p>
                     </CardContent>
@@ -784,6 +794,7 @@ function OldProjectPage({ project }: { project: any }) {
     
 
     
+
 
 
 
