@@ -279,7 +279,8 @@ export default function ProjectPage() {
                             <ReactMarkdown className="text-muted-foreground leading-relaxed"
                               components={{ 
                                 p: ({...props}) => <p className="mb-2" {...props} />,
-                                ul: ({...props}) => <ul className="list-disc list-inside space-y-1" {...props} />
+                                ul: ({...props}) => <ul className="list-disc list-inside space-y-1" {...props} />,
+                                h4: ({...props}) => <h4 className="font-semibold text-primary" {...props} />,
                               }}
                             >
                                 {item.content}
@@ -708,6 +709,7 @@ export default function ProjectPage() {
     </>
   );
 }
+
 
 
 
