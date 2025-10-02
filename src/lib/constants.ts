@@ -22,7 +22,6 @@ export const NAV_LINKS: NavLink[] = [
   { href: '/skills', label: 'Skills' },
   { href: '/experience', label: 'Experience' },
   { href: '/education', label: 'Education' },
-  { href: '/augment', label: 'AI Augment'},
   { href: '/contact', label: 'Contact' },
 ];
 
@@ -501,7 +500,7 @@ As Founding Product Manager, conducted end-to-end user research combining quanti
             title: "Current AARRR Analysis & Challenges",
             subtitle: "Identifying gaps in existing growth funnel",
             icon: 'AlertTriangle',
-            content: "Analyzed current AARRR framework performance revealing several challenges:\n\nAcquisition Challenges:\n- High organic traffic but low conversion to registration\n- Paid acquisition costs increasing with competition\n- Limited partnerships for co-marketing opportunities\n\nActivation Challenges:\n- Complex onboarding for recruiters causing drop-offs\n- Job seekers not completing profiles reducing match quality\n- Unclear value proposition in first experience\n\nRetention Challenges:\n- Low return visit rate after initial job application\n- Recruiters posting once then abandoning platform\n- No compelling reason to return daily or weekly\n\nReferral Challenges:\n- Minimal viral mechanisms built into product\n- No incentives for users to share or refer others\n- Limited social proof and community features\n\nRevenue Challenges:\n- Flat pricing limiting addressable market\n- Under-monetization of job seeker segment\n- Missed cross-sell and upsell opportunities"
+            content: "Analyzed current AARRR framework performance revealing several challenges:\n\n#### Acquisition Challenges:\n- High organic traffic but low conversion to registration\n- Paid acquisition costs increasing with competition\n- Limited partnerships for co-marketing opportunities\n\n#### Activation Challenges:\n- Complex onboarding for recruiters causing drop-offs\n- Job seekers not completing profiles reducing match quality\n- Unclear value proposition in first experience\n\n#### Retention Challenges:\n- Low return visit rate after initial job application\n- Recruiters posting once then abandoning platform\n- No compelling reason to return daily or weekly\n\n#### Referral Challenges:\n- Minimal viral mechanisms built into product\n- No incentives for users to share or refer others\n- Limited social proof and community features\n\n#### Revenue Challenges:\n- Flat pricing limiting addressable market\n- Under-monetization of job seeker segment\n- Missed cross-sell and upsell opportunities"
         },
         {
           title: "Proposed AARRR Framework & Solutions",
@@ -1318,6 +1317,7 @@ export const SKILLS_DATA: { category: string; skills: Skill[] }[] = [
     
 
     
+
 
 
 

@@ -20,7 +20,7 @@ export function Footer() {
           <div>
             <h3 className="font-semibold mb-4">Quick Links</h3>
             <ul className="space-y-2">
-              {NAV_LINKS.filter(link => link.label !== 'AI Augment').map((link) => (
+              {NAV_LINKS.map((link) => (
                 <li key={link.href}>
                   <Link href={link.href} className="text-sm text-muted-foreground hover:text-primary transition-colors">
                     {link.label}

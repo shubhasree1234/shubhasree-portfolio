@@ -21,7 +21,7 @@ export function Header() {
         <Logo />
         <div className="flex items-center gap-6">
           <nav className="hidden md:flex md:items-center md:gap-6 text-sm">
-            {NAV_LINKS.map((link) => (
+            {NAV_LINKS.filter(link => link.label !== 'AI Augment').map((link) => (
               <Link
                 key={link.href}
                 href={link.href}
@@ -68,7 +68,7 @@ export function Header() {
                   </div>
                   <div className="flex-grow mt-8 px-6">
                     <nav className="flex flex-col gap-4">
-                      {NAV_LINKS.map((link) => (
+                      {NAV_LINKS.filter(link => link.label !== 'AI Augment').map((link) => (
                         <Link
                           key={link.href}
                           href={link.href}
