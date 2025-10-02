@@ -176,7 +176,7 @@ export default function ProjectPage() {
 
       {/* Accordion Details */}
       <section className="py-4">
-        <div className="container max-w-5xl mx-auto">
+        <div className="container mx-auto">
           <div className='flex items-center gap-3 mb-8'>
             <Rocket className="w-6 h-6 text-primary"/>
             <h2 className="text-3xl font-bold tracking-tighter">My strategic GTM framework</h2>
@@ -546,4 +546,5 @@ export default function ProjectPage() {
     </>
   );
 }
+
 
