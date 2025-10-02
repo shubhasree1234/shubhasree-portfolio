@@ -1233,7 +1233,7 @@ export const EXPERIENCE_DATA: Experience[] = [
 export const EDUCATION_DATA: EducationItem[] = [
     { 
         degree: 'MBA in Finance, Marketing', 
-        institution: 'KIIT School of Management (KSOM), Bhubaneswar', 
+        institution: 'KIIT School of Management (KSOM),\nBhubaneswar', 
         period: 'Jun, 2016 → May, 2018', 
         description: 'Portfolio Management | Marketing | Accounting | Business Development | Management | Financial Services', 
         url: 'https://drive.google.com/file/d/1z_xXgB3LqNRU9ZhYlOMWt_LS6JiZ14Mn/view' 
@@ -1317,6 +1317,7 @@ export const SKILLS_DATA: { category: string; skills: Skill[] }[] = [
     
 
     
+
 
 
 
