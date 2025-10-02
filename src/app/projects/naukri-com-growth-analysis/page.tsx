@@ -174,7 +174,17 @@ export default function ProjectPage() {
                         <AccordionContent className="px-6 pb-6 pt-0">
                           <div className="border-l-2 border-primary pl-6 ml-3">
                             <ReactMarkdown className="text-muted-foreground leading-normal" components={{ul: ({...props}) => <ul className="list-disc list-inside space-y-1" {...props} />, p: ({...props}) => <p className="mb-2" {...props} />, h4: ({...props}) => <h4 className="font-semibold text-primary mb-2" {...props} />}}>
-                                {item.title === 'User Segmentation Analysis' ? `Segmented users into detailed personas across both sides of marketplace:\n\n<h4 class="font-semibold text-primary mb-2">B2B Segment - Recruiters:</h4>\n\n- Startup Recruiters: Small teams, budget-conscious, need quick hiring\n- SME Recruiters: Growing companies, moderate budgets, volume hiring\n- Enterprise Recruiters: Large organizations, complex needs, employer branding focus\n\n<h4 class="font-semibold text-primary mb-2">B2C Segment - Job Seekers:</h4>\n\n- Freshers: Recent graduates, entry-level positions, high volume applications\n- Experienced Professionals: 3-10 years experience, selective applications, quality focus\n- Freelancers/Consultants: Project-based work, portfolio showcase needs\n\nFor each persona, mapped specific pain points, workflows, device preferences, and monetization potential.` : item.content}
+                                {item.title === 'User Segmentation Analysis' ? `Segmented users into detailed personas across both sides of marketplace:
+<h4 class="font-semibold text-primary my-2">B2B Segment - Recruiters:</h4>
+- Startup Recruiters: Small teams, budget-conscious, need quick hiring
+- SME Recruiters: Growing companies, moderate budgets, volume hiring
+- Enterprise Recruiters: Large organizations, complex needs, employer branding focus
+<h4 class="font-semibold text-primary my-2">B2C Segment - Job Seekers:</h4>
+- Freshers: Recent graduates, entry-level positions, high volume applications
+- Experienced Professionals: 3-10 years experience, selective applications, quality focus
+- Freelancers/Consultants: Project-based work, portfolio showcase needs
+
+For each persona, mapped specific pain points, workflows, device preferences, and monetization potential.` : item.content}
                             </ReactMarkdown>
                           </div>
                         </AccordionContent>
@@ -195,37 +205,26 @@ export default function ProjectPage() {
                   <div className="border-l-2 border-primary pl-6 ml-3">
                     <ReactMarkdown className="text-muted-foreground leading-normal" components={{ul: ({...props}) => <ul className="list-disc list-inside space-y-1" {...props} />, p: ({...props}) => <p className="mb-2" {...props} />, h4: ({...props}) => <h4 className="font-semibold text-primary mb-2" {...props} />}}>
                         {`Analyzed current AARRR framework performance revealing several challenges:
-
-<h4 class="font-semibold text-primary mb-2">Acquisition Challenges:</h4>
-
+<h4 class="font-semibold text-primary my-2">Acquisition Challenges:</h4>
 - High organic traffic but low conversion to registration
 - Paid acquisition costs increasing with competition
 - Limited partnerships for co-marketing opportunities
-
-<h4 class="font-semibold text-primary mb-2">Activation Challenges:</h4>
-
+<h4 class="font-semibold text-primary my-2">Activation Challenges:</h4>
 - Complex onboarding for recruiters causing drop-offs
 - Job seekers not completing profiles reducing match quality
 - Unclear value proposition in first experience
-
-<h4 class="font-semibold text-primary mb-2">Retention Challenges:</h4>
-
+<h4 class="font-semibold text-primary my-2">Retention Challenges:</h4>
 - Low return visit rate after initial job application
 - Recruiters posting once then abandoning platform
 - No compelling reason to return daily or weekly
-
-<h4 class="font-semibold text-primary mb-2">Referral Challenges:</h4>
-
+<h4 class="font-semibold text-primary my-2">Referral Challenges:</h4>
 - Minimal viral mechanisms built into product
 - No incentives for users to share or refer others
 - Limited social proof and community features
-
-<h4 class="font-semibold text-primary mb-2">Revenue Challenges:</h4>
-
+<h4 class="font-semibold text-primary my-2">Revenue Challenges:</h4>
 - Flat pricing limiting addressable market
 - Under-monetization of job seeker segment
-- Missed cross-sell and upsell opportunities
-`}
+- Missed cross-sell and upsell opportunities`}
                     </ReactMarkdown>
                   </div>
                 </AccordionContent>
@@ -405,7 +404,7 @@ export default function ProjectPage() {
               </Card>
               <Card className="lg:col-span-2">
                 <CardHeader><CardTitle>Estimated Business Impact</CardTitle></CardHeader>
-                <CardContent className="grid md:grid-cols-2 gap-6">
+                <CardContent className="grid md:grid-cols-2 gap-6 pt-6">
                   <div>
                     <h4 className="font-semibold text-primary mb-2">Revenue Growth</h4>
                     <ReactMarkdown className="text-sm text-muted-foreground whitespace-pre-line">{growthStrategySnapshot.businessImpact.revenue}</ReactMarkdown>
