@@ -323,7 +323,7 @@ export default function ProjectPage() {
                                     <ul className="list-disc list-inside space-y-1">
                                         <li>Casual Viewers (35%): Watch sporadically, high drop-off. Pain points: Decision fatigue, unclear next video.</li>
                                         <li>Binge Watchers (40%): Consume multiple videos, frustrated by interruptions. Pain points: Losing place, irrelevant suggestions.</li>
-                                        <li>Niche Enthusiasts (25%): Deeply interested in specific topics, want more curation. Pain points: Limited curation tools, missing new content from favorite creators.</li>
+                                        <li className="whitespace-nowrap">Niche Enthusiasts (25%): Deeply interested in specific topics, want more curation. Pain points: Limited curation tools, missing new content from favorite creators.</li>
                                     </ul>
                                 </div>
                             </AccordionContent>
