@@ -193,7 +193,15 @@ export default function ProjectPage() {
                     <Card>
                         <CardHeader><CardTitle>Core Challenge</CardTitle></CardHeader>
                         <CardContent>
-                            <ReactMarkdown className="text-sm text-muted-foreground whitespace-pre-line">{coreChallenge}</ReactMarkdown>
+                            <ul className="list-disc list-inside text-sm text-muted-foreground space-y-1">
+                                {coreChallenge.split('\n').map((line, index) => {
+                                    const cleanedLine = line.replace(/^- /, '').trim();
+                                    if (index === 0) {
+                                        return <p key={index} className="mb-2">{cleanedLine}</p>;
+                                    }
+                                    return cleanedLine ? <li key={index}>{cleanedLine}</li> : null;
+                                })}
+                            </ul>
                         </CardContent>
                     </Card>
                 )}
@@ -520,6 +528,7 @@ export default function ProjectPage() {
     </>
   );
 }
+
 
 
 
