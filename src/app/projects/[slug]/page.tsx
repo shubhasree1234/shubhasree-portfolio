@@ -166,7 +166,7 @@ export default function ProjectPage({ params }: ProjectPageProps) {
             <Rocket className="w-6 h-6 text-primary"/>
             <h2 className="text-3xl font-bold tracking-tighter">My Approach</h2>
           </div>
-          <Accordion type="single" collapsible className="w-full" defaultValue="item-0">
+          <Accordion type="single" collapsible className="w-full">
             {accordion.map((item, index) => {
               const Icon = iconMap[item.icon];
               return (
@@ -694,4 +694,6 @@ function OldProjectPage({ project }: { project: any }) {
     </>
     )
 }
+    
+
     
