@@ -188,7 +188,7 @@ export default function ProjectPage({ params }: ProjectPageProps) {
                 <Card className="lg:col-span-3">
                     <CardHeader><CardTitle>Main Question</CardTitle></CardHeader>
                     <CardContent>
-                        <p className="text-lg text-foreground font-semibold">{challenge}</p>
+                        <p className="text-lg text-foreground italic">{challenge}</p>
                     </CardContent>
                 </Card>
                  <Card className="lg:col-span-3">
@@ -785,6 +785,7 @@ function OldProjectPage({ project }: { project: any }) {
     
 
     
+
 
 
 
