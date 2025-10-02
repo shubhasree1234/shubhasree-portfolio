@@ -195,7 +195,7 @@ export default function ProjectPage() {
                 <Lightbulb className="w-8 h-8 text-primary"/>
                 <h2 className="text-3xl font-bold tracking-tighter">Project Challenge</h2>
             </div>
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div className="grid grid-cols-1 gap-8">
                 <Card className="lg:col-span-3">
                     <CardHeader><CardTitle>Main Question</CardTitle></CardHeader>
                     <CardContent>
@@ -208,22 +208,24 @@ export default function ProjectPage() {
                         <p className="text-sm text-muted-foreground">{briefDescription}</p>
                     </CardContent>
                 </Card>
-                {context && (
-                    <Card>
-                        <CardHeader><CardTitle>Context</CardTitle></CardHeader>
-                        <CardContent>
-                            <ReactMarkdown className="text-sm text-muted-foreground whitespace-pre-line">{context}</ReactMarkdown>
-                        </CardContent>
-                    </Card>
-                )}
-                {marketLandscape && (
-                    <Card>
-                        <CardHeader><CardTitle>Market Landscape</CardTitle></CardHeader>
-                        <CardContent>
-                            <ReactMarkdown className="text-sm text-muted-foreground whitespace-pre-line">{marketLandscape}</ReactMarkdown>
-                        </CardContent>
-                    </Card>
-                )}
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    {context && (
+                        <Card>
+                            <CardHeader><CardTitle>Context</CardTitle></CardHeader>
+                            <CardContent>
+                                <ReactMarkdown className="text-sm text-muted-foreground whitespace-pre-line">{context}</ReactMarkdown>
+                            </CardContent>
+                        </Card>
+                    )}
+                    {marketLandscape && (
+                        <Card>
+                            <CardHeader><CardTitle>Market Landscape</CardTitle></CardHeader>
+                            <CardContent>
+                                <ReactMarkdown className="text-sm text-muted-foreground whitespace-pre-line">{marketLandscape}</ReactMarkdown>
+                            </CardContent>
+                        </Card>
+                    )}
+                </div>
              </div>
         </div>
       </section>
@@ -684,6 +686,7 @@ export default function ProjectPage() {
     </>
   );
 }
+
 
 
 
