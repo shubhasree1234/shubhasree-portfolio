@@ -230,7 +230,12 @@ export default function ProjectPage() {
             </div>
               {projectDeliverables && (
                 <Card>
-                    <CardHeader><CardTitle>Deliverables</CardTitle></CardHeader>
+                    <CardHeader>
+                        <CardTitle className="flex items-center gap-2">
+                            <Briefcase className="w-6 h-6 text-primary"/>
+                            Deliverables
+                        </CardTitle>
+                    </CardHeader>
                     <CardContent>
                         <p className="text-sm text-muted-foreground">{projectDeliverables}</p>
                     </CardContent>
