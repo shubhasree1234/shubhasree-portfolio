@@ -232,14 +232,6 @@ export default function ProjectPage() {
             {accordion.map(item => {
                 const Icon = iconMap[item.icon];
                 if (item.title === "Understanding the Challenge & Platform") {
-                    const contentParts = item.content.split('\n\nKey Insight:');
-                    const mainContent = contentParts[0];
-                    const keyInsight = contentParts.length > 1 ? `Key Insight:${contentParts[1]}` : '';
-
-                    const mainContentParts = mainContent.split('Current State Assessment:');
-                    const initialContent = mainContentParts[0];
-                    const assessmentContent = mainContentParts.length > 1 ? mainContentParts[1] : '';
-
                     return (
                         <AccordionItem value={item.title} key={item.title} className="bg-background border-none rounded-lg">
                             <AccordionTrigger className="p-6 text-left hover:no-underline">
@@ -253,9 +245,9 @@ export default function ProjectPage() {
                             </AccordionTrigger>
                             <AccordionContent className="px-6 pb-6 pt-0">
                               <div className="border-l-2 border-primary pl-6 ml-3">
-                                <ReactMarkdown className="text-muted-foreground leading-relaxed whitespace-pre-line">
-                                    {initialContent}
-                                </ReactMarkdown>
+                                <p className="text-muted-foreground leading-relaxed whitespace-pre-line">
+                                    Analyzed YouTube's unique position as world's largest video platform with diverse content spanning education, entertainment, music, and more. Unlike Netflix's curated catalog or TikTok's infinite scroll, YouTube balances intentional search behavior with discovery-driven consumption.
+                                </p>
                                 <h5 className="font-semibold text-foreground mt-4 mb-2">Current State Assessment:</h5>
                                 <ul className="list-disc list-inside text-sm text-muted-foreground space-y-1">
                                     <li>Average session: 40 minutes (industry benchmark)</li>
@@ -264,9 +256,7 @@ export default function ProjectPage() {
                                     <li>Interface complexity sometimes creates decision fatigue</li>
                                     <li>Cross-device usage patterns fragmenting watch sessions</li>
                                 </ul>
-                                {keyInsight && (
-                                  <p className="text-sm text-muted-foreground mt-4 font-semibold italic">{keyInsight.replace("Key Insight:", "Key Insight: ")}</p>
-                                )}
+                                <p className="text-sm text-muted-foreground mt-4 font-semibold italic">Key Insight: YouTube's challenge differs from pure entertainment platforms - must balance intentional viewing with serendipitous discovery while maintaining content quality standards.</p>
                               </div>
                             </AccordionContent>
                         </AccordionItem>
@@ -310,6 +300,31 @@ export default function ProjectPage() {
                                             <li>Cross-platform syncing expected as standard</li>
                                         </ul>
                                     </div>
+                                </div>
+                            </AccordionContent>
+                        </AccordionItem>
+                    )
+                }
+                if (item.title === "User Segmentation & Persona Development") {
+                    return (
+                        <AccordionItem value={item.title} key={item.title} className="bg-background border-none rounded-lg">
+                            <AccordionTrigger className="p-6 text-left hover:no-underline">
+                                <div className="flex items-center gap-4">
+                                    {Icon && <Icon className="w-6 h-6 text-primary" />}
+                                    <div>
+                                        <h4 className="font-semibold text-lg text-card-foreground">{item.title}</h4>
+                                        <p className="text-sm text-muted-foreground font-normal">{item.subtitle}</p>
+                                    </div>
+                                </div>
+                            </AccordionTrigger>
+                            <AccordionContent className="px-6 pb-6 pt-0">
+                                <div className="border-l-2 border-primary pl-6 ml-3 text-muted-foreground space-y-2">
+                                    <p>Segmented YouTube users into three primary personas based on viewing behavior:</p>
+                                    <ul className="list-disc list-inside space-y-1">
+                                        <li>Casual Viewers (35%): Watch sporadically, high drop-off. Pain points: Decision fatigue, unclear next video.</li>
+                                        <li>Binge Watchers (40%): Consume multiple videos, frustrated by interruptions. Pain points: Losing place, irrelevant suggestions.</li>
+                                        <li>Niche Enthusiasts (25%): Deeply interested in specific topics, want more curation. Pain points: Limited curation tools, missing new content from favorite creators.</li>
+                                    </ul>
                                 </div>
                             </AccordionContent>
                         </AccordionItem>
@@ -616,18 +631,3 @@ export default function ProjectPage() {
     </>
   );
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
