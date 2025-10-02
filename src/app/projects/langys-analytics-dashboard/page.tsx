@@ -154,10 +154,20 @@ export default function ProjectPage() {
               </Card>
             </div>
           </div>
+        </div>
+      </section>
+
+      {/* Project Challenge */}
+      <section className="pb-16">
+        <div className="container">
+          <div className='flex items-center gap-3 mb-8'>
+              <Lightbulb className="w-8 h-8 text-primary"/>
+              <h2 className="text-3xl font-bold tracking-tighter">Project Challenge</h2>
+          </div>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mt-8">
             <Card className="lg:col-span-3">
                 <CardHeader>
-                     <CardTitle className="flex items-center gap-2">
+                      <CardTitle className="flex items-center gap-2">
                         <Lightbulb className="w-6 h-6 text-primary"/>
                         Main Question
                     </CardTitle>
@@ -166,15 +176,15 @@ export default function ProjectPage() {
                     <p className="text-lg text-foreground font-semibold">{challenge}</p>
                 </CardContent>
             </Card>
-             <Card className="lg:col-span-3">
+              <Card className="lg:col-span-3">
                 <CardHeader>
-                     <CardTitle>Brief Description</CardTitle>
+                      <CardTitle>Brief Description</CardTitle>
                 </CardHeader>
                 <CardContent>
                     <ReactMarkdown className="text-sm text-muted-foreground whitespace-pre-line">{briefDescription}</ReactMarkdown>
                 </CardContent>
             </Card>
-             {clientContext && (
+              {clientContext && (
                 <Card>
                     <CardHeader><CardTitle>Client Context - Langy's</CardTitle></CardHeader>
                     <CardContent>
@@ -194,11 +204,11 @@ export default function ProjectPage() {
                 <Card>
                     <CardHeader><CardTitle>Use Cases</CardTitle></CardHeader>
                     <CardContent>
-                         <ReactMarkdown className="text-sm text-muted-foreground whitespace-pre-line">{whenBrandsApproach}</ReactMarkdown>
+                          <ReactMarkdown className="text-sm text-muted-foreground whitespace-pre-line">{whenBrandsApproach}</ReactMarkdown>
                     </CardContent>
                 </Card>
             )}
-             {projectDeliverables && (
+              {projectDeliverables && (
                 <Card className="lg:col-span-3">
                     <CardHeader><CardTitle>Deliverables</CardTitle></CardHeader>
                     <CardContent>
