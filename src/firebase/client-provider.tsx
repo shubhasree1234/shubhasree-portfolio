@@ -19,13 +19,18 @@ export function FirebaseClientProvider({ children }: { children: ReactNode }) {
 
   useEffect(() => {
     // Initialize Firebase on the client
-    const firebaseServices = initializeFirebase();
-    setFirebase(firebaseServices);
+    try {
+        const firebaseServices = initializeFirebase();
+        setFirebase(firebaseServices);
+    } catch (e) {
+        console.error("Failed to initialize Firebase", e);
+    }
   }, []);
 
   if (!firebase) {
     // You can render a loading state here if needed
-    return null;
+    // For now, just render children to not block the UI
+    return <>{children}</>;
   }
 
   return (

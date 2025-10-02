@@ -9,6 +9,9 @@ export function initializeFirebase(): {
   auth: Auth;
   firestore: Firestore;
 } {
+  if (!firebaseConfig) {
+    throw new Error("Firebase config is not available. Please check your environment variables.");
+  }
   const firebaseApp = !getApps().length ? initializeApp(firebaseConfig) : getApp();
   const auth = getAuth(firebaseApp);
   const firestore = getFirestore(firebaseApp);
