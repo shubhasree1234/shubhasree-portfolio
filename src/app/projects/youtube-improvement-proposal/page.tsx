@@ -193,16 +193,16 @@ export default function ProjectPage() {
                     <Card>
                         <CardHeader><CardTitle>Core Challenge</CardTitle></CardHeader>
                         <CardContent>
-                            <ul className="list-disc list-inside text-sm text-muted-foreground">
+                            <ul className="list-disc list-inside text-sm text-muted-foreground space-y-1">
                                 {coreChallenge.split('\n').map((line, index) => {
                                     const cleanedLine = line.replace(/^- /, '').trim();
                                     if (index === 0) {
-                                        return <p key={index} className="mb-2">{cleanedLine}</p>;
+                                        return <p key={index} className="mb-2 -ml-4">{cleanedLine}</p>;
                                     }
-                                    if (cleanedLine.includes('binge-watching')) {
-                                      return cleanedLine ? <li key={index} className="whitespace-nowrap">{cleanedLine}</li> : null;
+                                    if (cleanedLine) {
+                                      return <li key={index}>{cleanedLine}</li>;
                                     }
-                                    return cleanedLine ? <li key={index}>{cleanedLine}</li> : null;
+                                    return null;
                                 })}
                             </ul>
                         </CardContent>
@@ -213,7 +213,13 @@ export default function ProjectPage() {
                 <Card className="mt-8">
                     <CardHeader><CardTitle>Strategic Importance</CardTitle></CardHeader>
                     <CardContent>
-                         <ReactMarkdown className="text-sm text-muted-foreground whitespace-pre-line">{strategicImportance}</ReactMarkdown>
+                        <p className="text-sm text-muted-foreground mb-2">Watch session duration directly impacts:</p>
+                        <ul className="list-disc list-inside text-sm text-muted-foreground space-y-1">
+                            <li>User satisfaction and platform stickiness</li>
+                            <li>Advertising revenue through increased ad impressions</li>
+                            <li>Creator ecosystem health through more views</li>
+                            <li>Competitive positioning against emerging platforms</li>
+                        </ul>
                     </CardContent>
                 </Card>
             )}
@@ -531,6 +537,7 @@ export default function ProjectPage() {
     </>
   );
 }
+
 
 
 
