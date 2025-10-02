@@ -551,11 +551,15 @@ export default function ProjectPage() {
                 <CardContent className="grid md:grid-cols-2 gap-6 pt-6">
                   <div>
                     <h4 className="font-semibold text-primary mb-2">Year 1 Projections</h4>
-                    <ReactMarkdown className="text-sm text-muted-foreground whitespace-pre-line">{outcome.expectedImpact.projections}</ReactMarkdown>
+                    <ul className="text-sm text-muted-foreground space-y-1">
+                      {outcome.expectedImpact.projections.replace(/^- /gm, '').split('\n').map((line, index) => (
+                        <li key={index}>{line}</li>
+                      ))}
+                    </ul>
                   </div>
-                   <div className="space-y-2">
+                   <div className="space-y-1">
                     <h4 className="font-semibold text-primary mb-2">Long-term Strategic Value</h4>
-                    <ul className="text-sm text-muted-foreground space-y-2">
+                    <ul className="text-sm text-muted-foreground space-y-1">
                         {outcome.expectedImpact.longTermValue.split('\n').map((line, index) => (
                             <li key={index}>{line.replace(/^- /, '')}</li>
                         ))}
