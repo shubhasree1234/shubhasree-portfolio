@@ -210,7 +210,7 @@ export default function ProjectPage() {
       
       {/* Accordion Details */}
       <section className="py-16 bg-card/50">
-        <div className="container max-w-5xl mx-auto">
+        <div className="container">
           <div className='flex items-center gap-3 mb-8'>
             <Rocket className="w-6 h-6 text-primary"/>
             <h2 className="text-3xl font-bold tracking-tighter">My Approach</h2>
