@@ -339,7 +339,7 @@ export default function ProjectPage() {
                                 )}
                                 <div className="pt-4">
                                   <h4 className="font-semibold mb-2">Expected Impact</h4>
-                                  <ul className="text-sm text-muted-foreground list-disc list-inside">
+                                  <ul className="text-sm text-muted-foreground list-disc list-inside space-y-0.5">
                                       {stage.expectedImpact.split('\n').map((line: string, index: number) => line.trim() && <li key={index}>{line.replace(/^- /, '')}</li>)}
                                   </ul>
                                 </div>
