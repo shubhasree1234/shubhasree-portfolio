@@ -160,29 +160,152 @@ export default function ProjectPage() {
             <h2 className="text-3xl font-bold tracking-tighter">My Approach</h2>
           </div>
           <Accordion type="single" collapsible className="w-full space-y-4">
-            {accordion.map(item => {
-                const Icon = iconMap[item.icon];
-                return (
-                    <AccordionItem value={item.title} key={item.title} className="bg-background border-none rounded-lg">
-                        <AccordionTrigger className="p-6 text-left hover:no-underline">
-                          <div className="flex items-center gap-4">
-                            {Icon && <Icon className="w-6 h-6 text-primary" />}
-                            <div>
-                                <h4 className="font-semibold text-lg text-card-foreground">{item.title}</h4>
-                                <p className="text-sm text-muted-foreground font-normal">{item.subtitle}</p>
-                            </div>
-                          </div>
-                        </AccordionTrigger>
-                        <AccordionContent className="px-6 pb-6 pt-0">
-                          <div className="border-l-2 border-primary pl-6 ml-3">
-                            <ReactMarkdown className="text-muted-foreground leading-normal" components={{ul: ({...props}) => <ul className="list-disc list-inside space-y-1" {...props} />, p: ({...props}) => <p className="mb-2" {...props} />, h4: ({...props}) => <h4 className="font-semibold text-primary mt-4" {...props} />}}>
-                                {item.content}
-                            </ReactMarkdown>
-                          </div>
-                        </AccordionContent>
-                    </AccordionItem>
-                )
-            })}
+            <AccordionItem value="item-1" className="bg-background border-none rounded-lg">
+                <AccordionTrigger className="p-6 text-left hover:no-underline">
+                  <div className="flex items-center gap-4">
+                    <Search className="w-6 h-6 text-primary" />
+                    <div>
+                      <h4 className="font-semibold text-lg text-card-foreground">Understanding Naukri & Market Position</h4>
+                      <p className="text-sm text-muted-foreground font-normal">Platform analysis and competitive landscape</p>
+                    </div>
+                  </div>
+                </AccordionTrigger>
+                <AccordionContent className="px-6 pb-6 pt-0">
+                  <div className="border-l-2 border-primary pl-6 ml-3">
+                    <ReactMarkdown className="text-muted-foreground leading-normal" components={{ul: ({...props}) => <ul className="list-disc list-inside space-y-1" {...props} />, p: ({...props}) => <p className="mb-2" {...props} />, h4: ({...props}) => <h4 className="font-semibold text-primary mt-4" {...props} />}}>
+                        {`Conducted comprehensive analysis of Naukri.com's market position as India's leading job portal. Examined demographics of both recruiter and job seeker segments. Analyzed competitive landscape including LinkedIn, Indeed, Monster, and emerging players.
+
+Identified Naukri's key strengths: extensive resume database, strong brand recognition in India, established recruiter relationships. Recognized challenges: increasing competition, evolving user expectations, need for better conversion optimization.
+
+Understanding revealed dual-sided marketplace dynamics requiring balanced growth strategy serving both supply (job seekers) and demand (recruiters) sides effectively.`}
+                    </ReactMarkdown>
+                  </div>
+                </AccordionContent>
+              </AccordionItem>
+              <AccordionItem value="item-2" className="bg-background border-none rounded-lg">
+                <AccordionTrigger className="p-6 text-left hover:no-underline">
+                  <div className="flex items-center gap-4">
+                    <Users className="w-6 h-6 text-primary" />
+                    <div>
+                      <h4 className="font-semibold text-lg text-card-foreground">User Segmentation Analysis</h4>
+                      <p className="text-sm text-muted-foreground font-normal">Deep dive into B2B and B2C personas</p>
+                    </div>
+                  </div>
+                </AccordionTrigger>
+                <AccordionContent className="px-6 pb-6 pt-0">
+                  <div className="border-l-2 border-primary pl-6 ml-3">
+                  <ReactMarkdown className="text-muted-foreground leading-normal" components={{ul: ({...props}) => <ul className="list-disc list-inside space-y-1" {...props} />, p: ({...props}) => <p className="mb-2" {...props} />, h4: ({...props}) => <h4 className="font-semibold text-primary mt-4" {...props} />}}>
+                        {`Segmented users into detailed personas across both sides of marketplace:
+
+#### B2B Segment - Recruiters:
+- Startup Recruiters: Small teams, budget-conscious, need quick hiring
+- SME Recruiters: Growing companies, moderate budgets, volume hiring
+- Enterprise Recruiters: Large organizations, complex needs, employer branding focus
+
+#### B2C Segment - Job Seekers:
+- Freshers: Recent graduates, entry-level positions, high volume applications
+- Experienced Professionals: 3-10 years experience, selective applications, quality focus
+- Freelancers/Consultants: Project-based work, portfolio showcase needs
+
+For each persona, mapped specific pain points, workflows, device preferences, and monetization potential.`}
+                    </ReactMarkdown>
+                  </div>
+                </AccordionContent>
+              </AccordionItem>
+              <AccordionItem value="item-3" className="bg-background border-none rounded-lg">
+                <AccordionTrigger className="p-6 text-left hover:no-underline">
+                  <div className="flex items-center gap-4">
+                    <MapIcon className="w-6 h-6 text-primary" />
+                    <div>
+                      <h4 className="font-semibold text-lg text-card-foreground">Jobs To Be Done & Journey Mapping</h4>
+                      <p className="text-sm text-muted-foreground font-normal">Understanding core user needs and journey friction</p>
+                    </div>
+                  </div>
+                </AccordionTrigger>
+                <AccordionContent className="px-6 pb-6 pt-0">
+                  <div className="border-l-2 border-primary pl-6 ml-3">
+                    <ReactMarkdown className="text-muted-foreground leading-normal" components={{ul: ({...props}) => <ul className="list-disc list-inside space-y-1" {...props} />, p: ({...props}) => <p className="mb-2" {...props} />, h4: ({...props}) => <h4 className="font-semibold text-primary mt-4" {...props} />}}>
+                        {`Identified core JTBD for each segment:
+
+#### Recruiters' JTBD:
+"When I need to hire quality candidates quickly, I want to access relevant resumes and post visible job listings, so I can fill positions efficiently without wasting time or budget."
+
+#### Job Seekers' JTBD:
+"When I'm looking for career opportunities, I want to discover relevant jobs and showcase my profile effectively, so I can land interviews and advance my career."
+
+Mapped complete user journey for both segments identifying friction points:
+- Acquisition: Discovery and first visit challenges
+- Activation: Onboarding and first value perception
+- Retention: Reasons users return or abandon platform
+- Referral: What drives word-of-mouth and sharing
+- Revenue: Payment friction and perceived value gaps`}
+                    </ReactMarkdown>
+                  </div>
+                </AccordionContent>
+              </AccordionItem>
+              <AccordionItem value="item-4" className="bg-background border-none rounded-lg">
+                <AccordionTrigger className="p-6 text-left hover:no-underline">
+                  <div className="flex items-center gap-4">
+                    <AlertTriangle className="w-6 h-6 text-primary" />
+                    <div>
+                      <h4 className="font-semibold text-lg text-card-foreground">Current AARRR Analysis & Challenges</h4>
+                      <p className="text-sm text-muted-foreground font-normal">Identifying gaps in existing growth funnel</p>
+                    </div>
+                  </div>
+                </AccordionTrigger>
+                <AccordionContent className="px-6 pb-6 pt-0">
+                  <div className="border-l-2 border-primary pl-6 ml-3">
+                    <ReactMarkdown className="text-muted-foreground leading-normal" components={{ul: ({...props}) => <ul className="list-disc list-inside space-y-1" {...props} />, p: ({...props}) => <p className="mb-2" {...props} />, h4: ({...props}) => <h4 className="font-semibold text-primary mt-4" {...props} />}}>
+                        {`Analyzed current AARRR framework performance revealing several challenges:
+
+#### Acquisition Challenges:
+- High organic traffic but low conversion to registration
+- Paid acquisition costs increasing with competition
+- Limited partnerships for co-marketing opportunities
+
+#### Activation Challenges:
+- Complex onboarding for recruiters causing drop-offs
+- Job seekers not completing profiles reducing match quality
+- Unclear value proposition in first experience
+
+#### Retention Challenges:
+- Low return visit rate after initial job application
+- Recruiters posting once then abandoning platform
+- No compelling reason to return daily or weekly
+
+#### Referral Challenges:
+- Minimal viral mechanisms built into product
+- No incentives for users to share or refer others
+- Limited social proof and community features
+
+#### Revenue Challenges:
+- Flat pricing limiting addressable market
+- Under-monetization of job seeker segment
+- Missed cross-sell and upsell opportunities`}
+                    </ReactMarkdown>
+                  </div>
+                </AccordionContent>
+              </AccordionItem>
+              <AccordionItem value="item-5" className="bg-background border-none rounded-lg">
+                <AccordionTrigger className="p-6 text-left hover:no-underline">
+                  <div className="flex items-center gap-4">
+                    <Rocket className="w-6 h-6 text-primary" />
+                    <div>
+                      <h4 className="font-semibold text-lg text-card-foreground">Proposed AARRR Framework & Solutions</h4>
+                      <p className="text-sm text-muted-foreground font-normal">Comprehensive growth strategy across funnel</p>
+                    </div>
+                  </div>
+                </AccordionTrigger>
+                <AccordionContent className="px-6 pb-6 pt-0">
+                  <div className="border-l-2 border-primary pl-6 ml-3">
+                    <ReactMarkdown className="text-muted-foreground leading-normal" components={{ul: ({...props}) => <ul className="list-disc list-inside space-y-1" {...props} />, p: ({...props}) => <p className="mb-2" {...props} />, h4: ({...props}) => <h4 className="font-semibold text-primary mt-4" {...props} />}}>
+                        {`Developed enhanced AARRR framework with specific tactics for each stage, detailed in subsequent sections. Prioritized solutions using problem prioritization matrix based on impact vs effort analysis.
+
+Created wireframes for key improvements including redesigned onboarding, notification systems, referral mechanisms, and new revenue features. Estimated revenue impact and implementation timeline for each initiative.`}
+                    </ReactMarkdown>
+                  </div>
+                </AccordionContent>
+              </AccordionItem>
           </Accordion>
         </div>
       </section>
@@ -195,21 +318,63 @@ export default function ProjectPage() {
             <h2 className="text-3xl font-bold tracking-tighter">What I Discovered</h2>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            {discoveries.map(discovery => (
-              <Card key={discovery.title} className="bg-card/50">
-                <CardHeader>
-                    <CardTitle>{discovery.title}</CardTitle>
-                </CardHeader>
-                <CardContent className="space-y-4">
-                  {discovery.points.map(point => (
-                    <div key={point.title}>
-                      <h4 className="font-semibold text-foreground mb-1">{point.title}</h4>
-                      <p className="text-sm text-muted-foreground whitespace-pre-line">{point.description}</p>
-                    </div>
-                  ))}
-                </CardContent>
-              </Card>
-            ))}
+            <Card className="bg-card/50">
+              <CardHeader>
+                  <CardTitle>User Insights</CardTitle>
+              </CardHeader>
+              <CardContent className="space-y-4">
+                <div>
+                  <h4 className="font-semibold text-foreground mb-1">Recruiter Behaviors</h4>
+                  <p className="text-sm text-muted-foreground whitespace-pre-line">Most recruiters judge platform quality by first 10 resumes viewed. They abandon if candidates don't match requirements. Pricing decisions based on cost-per-hire calculations, not absolute price. Urgent hiring needs create willingness to pay premium for visibility.</p>
+                </div>
+                <div>
+                  <h4 className="font-semibold text-foreground mb-1">Job Seeker Behaviors</h4>
+                  <p className="text-sm text-muted-foreground whitespace-pre-line">Active job seekers visit multiple times daily during search phase. Once employed, engagement drops dramatically until next job search. Profile completion strongly correlates with interview success. Users trust platform more when seeing recruiter views and interest signals.</p>
+                </div>
+                <div>
+                  <h4 className="font-semibold text-foreground mb-1">Pain Point Patterns</h4>
+                  <p className="text-sm text-muted-foreground whitespace-pre-line">Both segments frustrated by poor matching quality. Recruiters overwhelmed by unqualified applications. Job seekers annoyed by irrelevant job recommendations. Privacy concerns around profile visibility. Trust issues around job posting legitimacy.</p>
+                </div>
+              </CardContent>
+            </Card>
+            <Card className="bg-card/50">
+              <CardHeader>
+                  <CardTitle>Competitive Insights</CardTitle>
+              </CardHeader>
+              <CardContent className="space-y-4">
+                <div>
+                  <h4 className="font-semibold text-foreground mb-1">LinkedIn Strengths</h4>
+                  <p className="text-sm text-muted-foreground whitespace-pre-line">Professional network effects creating engagement beyond job search. Strong employer branding capabilities. Premium features well-monetized. Weakness: expensive for SMEs, focused on experienced professionals.</p>
+                </div>
+                <div>
+                  <h4 className="font-semibold text-foreground mb-1">Indeed/Monster Approach</h4>
+                  <p className="text-sm text-muted-foreground whitespace-pre-line">Aggregation model with broad coverage. Strong SEO and traffic. Weakness: quality and relevance issues, commoditized platform.</p>
+                </div>
+                <div>
+                  <h4 className="font-semibold text-foreground mb-1">Naukri's Unique Position</h4>
+                  <p className="text-sm text-muted-foreground whitespace-pre-line">Deep India market penetration and brand trust. Extensive resume database built over decades. Strong relationships with Indian enterprises. Weakness: traditional UI/UX, limited social features, under-monetized job seeker segment.</p>
+                </div>
+              </CardContent>
+            </Card>
+            <Card className="bg-card/50">
+              <CardHeader>
+                  <CardTitle>Growth Opportunities</CardTitle>
+              </CardHeader>
+              <CardContent className="space-y-4">
+                <div>
+                  <h4 className="font-semibold text-foreground mb-1">Product-Led Growth Potential</h4>
+                  <p className="text-sm text-muted-foreground whitespace-pre-line">Freemium model for SME recruiters reducing friction. Self-serve onboarding eliminating sales dependency. Viral features driving organic acquisition. Data network effects improving match quality.</p>
+                </div>
+                <div>
+                  <h4 className="font-semibold text-foreground mb-1">Revenue Expansion</h4>
+                  <p className="text-sm text-muted-foreground whitespace-pre-line">Job seeker segment largely un-monetized presenting huge opportunity. Resume services and career coaching natural adjacencies. Skill assessments and certifications adding value. Enterprise pricing not capturing full value provided.</p>
+                </div>
+                <div>
+                  <h4 className="font-semibold text-foreground mb-1">Market Expansion</h4>
+                  <p className="text-sm text-muted-foreground whitespace-pre-line">Remote work enabling pan-India job market growth. Gig economy creating freelancer segment opportunity. Tier 2/3 cities under-penetrated with growing demand. International hiring for Indian talent emerging trend.</p>
+                </div>
+              </CardContent>
+            </Card>
           </div>
         </div>
       </section>
