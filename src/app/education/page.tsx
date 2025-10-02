@@ -29,7 +29,7 @@ export default function EducationPage() {
                                         <div>
                                             <h3 className="text-xl font-bold">{degree}</h3>
                                             {specialization && <p className="text-primary font-semibold">{specialization}</p>}
-                                            <p className="text-muted-foreground mt-1">{edu.institution}</p>
+                                            <p className="text-muted-foreground mt-1 whitespace-nowrap">{edu.institution}</p>
                                         </div>
                                         <Badge variant="outline" className="whitespace-nowrap">{edu.period}</Badge>
                                     </div>
