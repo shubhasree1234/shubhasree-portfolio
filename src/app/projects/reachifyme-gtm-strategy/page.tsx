@@ -119,7 +119,7 @@ export default function ProjectPage() {
               <h2 className="text-3xl font-bold tracking-tighter">Project Overview</h2>
           </div>
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 items-start">
-            <div className="lg:col-span-2 space-y-8 flex flex-col">
+            <div className="lg:col-span-2 space-y-8 flex flex-col h-full">
               <Card className="flex-1">
                 <CardHeader>
                   <CardTitle className="flex items-center gap-2">
@@ -146,7 +146,7 @@ export default function ProjectPage() {
               </Card>
             </div>
 
-            <div className="space-y-8">
+            <div className="space-y-8 h-full flex flex-col">
               <Card>
                 <CardHeader>
                   <CardTitle className="flex items-center gap-2">
@@ -687,6 +687,7 @@ export default function ProjectPage() {
     </>
   );
 }
+
 
 
 
