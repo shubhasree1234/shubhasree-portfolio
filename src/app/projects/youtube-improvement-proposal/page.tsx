@@ -245,7 +245,7 @@ export default function ProjectPage() {
                             </AccordionTrigger>
                             <AccordionContent className="px-6 pb-6 pt-0">
                               <div className="border-l-2 border-primary pl-6 ml-3">
-                                <p className="text-muted-foreground leading-relaxed whitespace-pre-line">
+                                <p className="text-muted-foreground leading-relaxed">
                                     Analyzed YouTube's unique position as world's largest video platform with diverse content spanning education, entertainment, music, and more. Unlike Netflix's curated catalog or TikTok's infinite scroll, YouTube balances intentional search behavior with discovery-driven consumption.
                                 </p>
                                 <h5 className="font-semibold text-foreground mt-4 mb-2">Current State Assessment:</h5>
@@ -326,6 +326,34 @@ export default function ProjectPage() {
                                         <li className="whitespace-nowrap">Niche Enthusiasts (25%): Deeply interested in specific topics, want more curation. Pain points: Limited curation tools, missing new content from favorite creators.</li>
                                     </ul>
                                 </div>
+                            </AccordionContent>
+                        </AccordionItem>
+                    )
+                }
+                if (item.title === "Jobs To Be Done & Journey Mapping") {
+                    return (
+                        <AccordionItem value={item.title} key={item.title} className="bg-background border-none rounded-lg">
+                            <AccordionTrigger className="p-6 text-left hover:no-underline">
+                              <div className="flex items-center gap-4">
+                                {Icon && <Icon className="w-6 h-6 text-primary" />}
+                                <div>
+                                    <h4 className="font-semibold text-lg text-card-foreground">{item.title}</h4>
+                                    <p className="text-sm text-muted-foreground font-normal">{item.subtitle}</p>
+                                </div>
+                              </div>
+                            </AccordionTrigger>
+                            <AccordionContent className="px-6 pb-6 pt-0">
+                              <div className="border-l-2 border-primary pl-6 ml-3 text-muted-foreground space-y-4">
+                                <div>
+                                  <h5 className="font-semibold text-foreground mb-2">Identified core JTBD for different contexts:</h5>
+                                  <ul className="list-disc list-inside space-y-1">
+                                    <li>Entertainment: Discover engaging content without constant decision-making.</li>
+                                    <li>Education: Find comprehensive content in logical sequence.</li>
+                                    <li>Background Content: Enjoy passive consumption without constant interaction.</li>
+                                  </ul>
+                                </div>
+                                <p>Mapped journey stages (Discovery → Engagement → Transition → Retention/Exit) and identified critical pain points, especially in the transition phase where recommendation relevance drops and friction increases.</p>
+                              </div>
                             </AccordionContent>
                         </AccordionItem>
                     )
