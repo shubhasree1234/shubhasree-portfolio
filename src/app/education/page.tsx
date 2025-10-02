@@ -23,7 +23,7 @@ export default function EducationPage() {
                         {EDUCATION_DATA.map(edu => {
                             const [degree, specialization] = edu.degree.split(' in ');
                             return (
-                                <div key={edu.degree} className="border rounded-lg p-6">
+                                <div key={edu.degree} className="border rounded-lg p-6 flex flex-col min-h-[280px]">
                                     <div className="flex flex-col sm:flex-row justify-between sm:items-start gap-4 mb-6">
                                         <div>
                                             <h3 className="text-xl font-bold">{degree}</h3>
@@ -32,7 +32,7 @@ export default function EducationPage() {
                                         </div>
                                         <Badge variant="outline" className="whitespace-nowrap">{edu.period}</Badge>
                                     </div>
-                                    <div className="mb-6">
+                                    <div className="mb-6 flex-grow">
                                         <h4 className="font-semibold text-sm mb-3">Topics Covered:</h4>
                                         <div className="flex flex-wrap gap-2">
                                             {edu.description.split(' | ').filter(topic => topic).map(topic => (
