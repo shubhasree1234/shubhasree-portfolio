@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useMemo, type ReactNode, useEffect } from 'react';
+import React, { type ReactNode, useEffect, useMemo } from 'react';
 import { FirebaseProvider, useAuth } from '@/firebase/provider';
 import { initializeFirebase } from '@/firebase';
 import { useUser } from './auth/use-user';
