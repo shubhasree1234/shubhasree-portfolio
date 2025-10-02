@@ -436,7 +436,7 @@ export default function ProjectPage() {
                             <CardTitle>{metric.title}</CardTitle>
                         </CardHeader>
                         <CardContent className="space-y-4">
-                            <p className="text-3xl font-bold text-primary">{metric.value}</p>
+                            <p className="text-2xl font-bold text-primary">{metric.value}</p>
                             <p className="text-sm text-muted-foreground">{metric.details}</p>
                         </CardContent>
                     </Card>
@@ -630,6 +630,7 @@ export default function ProjectPage() {
     </>
   );
 }
+
 
 
 
