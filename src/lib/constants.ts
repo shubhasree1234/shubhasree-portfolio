@@ -1,3 +1,4 @@
+
 import type { NavLink, SocialLink, Stat, Project, Experience, EducationItem, Certification, Skill, ResearchPublication } from './types';
 import { Linkedin, Github, Instagram, LayoutGrid, User, Lightbulb, Briefcase, GraduationCap, Building2, Mail, Bot, BrainCircuit, Database, BarChart, Code, ShieldCheck, FileText } from 'lucide-react';
 
@@ -760,8 +761,8 @@ export const PROJECTS_DATA: Project[] = [
         ],
         expectedImpact: {
           title: "Expected Cumulative Impact",
-          projections: "Year 1 Projections:\n- Revenue growth: +40-50% (₹2,000Cr+ incremental)\n- User growth: +35% active users\n- Retention improvement: +25%\n- Paid conversion: +60%\n- CAC reduction: -30%",
-          longTermValue: "Stronger two-sided marketplace with better liquidity\nMultiple revenue streams reducing dependency\nProduct-led growth reducing sales costs\nData network effects creating moat\nPlatform stickiness through integrated workflows"
+          projections: "- Revenue growth: +40-50% (₹2,000Cr+ incremental)\n- User growth: +35% active users\n- Retention improvement: +25%\n- Paid conversion: +60%\n- CAC reduction: -30%",
+          longTermValue: "- Stronger two-sided marketplace with better liquidity\n- Multiple revenue streams reducing dependency\n- Product-led growth reducing sales costs\n- Data network effects creating moat\n- Platform stickiness through integrated workflows"
         }
       },
       externalLinks: {
@@ -972,14 +973,14 @@ export const PROJECTS_DATA: Project[] = [
     duration: '3 Weeks',
     image: 'project-youtube',
     description: 'Session duration optimization through personalization and user experience enhancements.',
-    tags: ['Product Improvement', 'Personalization'],
+    tags: ['Product Improvement', 'Personalization', 'GTM Strategy', 'User Segmentation'],
     tools: 'Figma, Notion, Pitch, Google Forms',
     details: {
       subtitle: 'Enhancing Watch Session Duration Through Strategic Product Interventions',
       challenge: 'How can YouTube increase average watch session duration to boost user engagement and platform retention through strategic product interventions?',
       briefDescription: 'Developed product-led strategy to enhance YouTube\'s watch session time by focusing on three core pillars: advanced personalization algorithms, seamless content discovery mechanisms, and improved content continuity features. Created comprehensive roadmap addressing user pain points while leveraging competitive insights from Netflix and TikTok\'s binge-watching success.',
       summary: 'Boost user engagement on YouTube by increasing average watch session time through a product-led strategy focused on personalization, seamless content discovery, and improved content continuity.\n\nAs Product Strategist, devised comprehensive strategy combining feature enhancements, user research insights, and competitive analysis to increase watch session duration, thereby boosting user engagement and platform retention while driving higher ad revenues.',
-      skillsDemonstrated: ['Competitor Analysis', 'Customer Journey Map', 'GTM Strategies', 'Jobs To Be Done', 'Market Analysis', 'Market Research', 'Personas', 'Problem Prioritisation Matrix', 'Product Launch', 'Product Roadmap', 'SWOT Analysis', 'Solution Matrix', 'Success Metrics', 'User Segmentation', 'Wireframing'],
+      skillsDemonstrated: ['Competitor Analysis', 'Customer Journey Map', 'GTM Strategies', 'Jobs To Be Done', 'Market Analysis', 'MarketResearch', 'Personas', 'Problem Prioritisation Matrix', 'Product Launch', 'Product Roadmap', 'SWOT Analysis', 'Solution Matrix', 'Success Metrics', 'User Segmentation', 'Wireframing'],
       toolsUsed: ['Figma', 'Notion', 'Pitch', 'Google Forms'],
       accordion: [
         {
@@ -1308,5 +1309,7 @@ export const SKILLS_DATA: { category: string; skills: Skill[] }[] = [
     ],
   },
 ];
+
+    
 
     
