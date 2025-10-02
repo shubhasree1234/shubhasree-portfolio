@@ -161,7 +161,7 @@ export default function ProjectPage({ params }: ProjectPageProps) {
 
       {/* My Approach Section */}
       <section className="py-4">
-        <div className="container max-w-5xl mx-auto">
+        <div className="container mx-auto">
           <div className='flex items-center gap-3 mb-8'>
             <Rocket className="w-6 h-6 text-primary"/>
             <h2 className="text-3xl font-bold tracking-tighter">My Approach</h2>
@@ -485,12 +485,12 @@ function OldProjectPage({ project }: { project: any }) {
 
       {/* Accordion Details */}
       <section className="py-4">
-        <div className="container max-w-5xl mx-auto">
+        <div className="container mx-auto">
           <div className='flex items-center gap-3 mb-8'>
             <Rocket className="w-6 h-6 text-primary"/>
             <h2 className="text-3xl font-bold tracking-tighter">My Approach</h2>
           </div>
-          <Accordion type="single" collapsible className="w-full space-y-4" defaultValue={accordion[0].title}>
+          <Accordion type="single" collapsible className="w-full space-y-4">
             {accordion.map((item: AccordionItemData) => {
                 const Icon = iconMap[item.icon];
                 return (
