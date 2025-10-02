@@ -209,12 +209,11 @@ export default function ProjectPage() {
                 <Card className="mt-8">
                     <CardHeader><CardTitle>Strategic Importance</CardTitle></CardHeader>
                     <CardContent>
-                      <p className="text-sm text-muted-foreground mb-2">Watch session duration directly impacts:</p>
                       <ul className="list-disc list-inside text-sm text-muted-foreground space-y-1">
-                          <li>User satisfaction and platform stickiness</li>
-                          <li>Advertising revenue through increased ad impressions</li>
-                          <li>Creator ecosystem health through more views</li>
-                          <li>Competitive positioning against emerging platforms</li>
+                        <li>User satisfaction and platform stickiness</li>
+                        <li>Advertising revenue through increased ad impressions</li>
+                        <li>Creator ecosystem health through more views</li>
+                        <li>Competitive positioning against emerging platforms</li>
                       </ul>
                     </CardContent>
                 </Card>
@@ -222,193 +221,150 @@ export default function ProjectPage() {
         </div>
       </section>
       
-      {/* Accordion Details */}
+      {/* My Approach */}
       <section className="py-16 bg-card/50">
         <div className="container">
-          <div className='flex items-center gap-3 mb-8'>
-            <Rocket className="w-6 h-6 text-primary"/>
-            <h2 className="text-3xl font-bold tracking-tighter">My Approach</h2>
-          </div>
-          <Accordion type="single" collapsible className="w-full space-y-4">
-            {accordion.map(item => {
-                const Icon = iconMap[item.icon];
-                if (item.title === "Understanding the Challenge & Platform") {
-                    return (
-                        <AccordionItem value={item.title} key={item.title} className="bg-background border-none rounded-lg">
-                            <AccordionTrigger className="p-6 text-left hover:no-underline">
-                              <div className="flex items-center gap-4">
-                                {Icon && <Icon className="w-6 h-6 text-primary" />}
-                                <div>
-                                    <h4 className="font-semibold text-lg text-card-foreground">{item.title}</h4>
-                                    <p className="text-sm text-muted-foreground font-normal">{item.subtitle}</p>
-                                </div>
-                              </div>
-                            </AccordionTrigger>
-                            <AccordionContent className="px-6 pb-6 pt-0">
-                              <div className="border-l-2 border-primary pl-6 ml-3 space-y-4">
-                                <p className="text-muted-foreground leading-relaxed">
-                                    Analyzed YouTube's unique position as world's largest video platform with diverse content spanning education, entertainment, music, and more. Unlike Netflix's curated catalog or TikTok's infinite scroll, YouTube balances intentional search behavior with discovery-driven consumption.
-                                </p>
-                                <h5 className="font-semibold text-foreground mt-4 mb-2">Current State Assessment:</h5>
-                                <ul className="list-disc list-inside text-sm text-muted-foreground space-y-1">
-                                    <li>Average session: 40 minutes (industry benchmark)</li>
-                                    <li>Users often have specific intent when arriving (search-driven)</li>
-                                    <li>Drop-off occurs between videos when recommendation relevance declines</li>
-                                    <li>Interface complexity sometimes creates decision fatigue</li>
-                                    <li>Cross-device usage patterns fragmenting watch sessions</li>
-                                </ul>
-                                <p className="text-sm text-muted-foreground mt-4 font-semibold italic">Key Insight: YouTube's challenge differs from pure entertainment platforms - must balance intentional viewing with serendipitous discovery while maintaining content quality standards.</p>
-                              </div>
-                            </AccordionContent>
-                        </AccordionItem>
-                    )
-                }
-                if (item.title === "Market Research & Competitive Analysis") {
-                    return (
-                        <AccordionItem value={item.title} key={item.title} className="bg-background border-none rounded-lg">
-                            <AccordionTrigger className="p-6 text-left hover:no-underline">
-                              <div className="flex items-center gap-4">
-                                {Icon && <Icon className="w-6 h-6 text-primary" />}
-                                <div>
-                                    <h4 className="font-semibold text-lg text-card-foreground">{item.title}</h4>
-                                    <p className="text-sm text-muted-foreground font-normal">{item.subtitle}</p>
-                                </div>
-                              </div>
-                            </AccordionTrigger>
-                            <AccordionContent className="px-6 pb-6 pt-0">
-                                <div className="border-l-2 border-primary pl-6 ml-3 text-muted-foreground space-y-4">
-                                    <p>Conducted comprehensive competitive analysis studying engagement strategies from leading platforms:</p>
-                                    <div>
-                                        <h5 className="font-semibold text-foreground mb-2">Netflix Insights:</h5>
-                                        <ul className="list-disc list-inside space-y-1">
-                                            <li>Auto-play next episode creates seamless continuation</li>
-                                            <li>"Continue Watching" prominent placement reduces friction</li>
-                                            <li>Episode cliffhangers and series structure encourage binging</li>
-                                        </ul>
-                                    </div>
-                                    <div>
-                                        <h5 className="font-semibold text-foreground mb-2">TikTok Insights:</h5>
-                                        <ul className="list-disc list-inside space-y-1">
-                                            <li>Infinite scroll eliminating decision points</li>
-                                            <li>Powerful personalization algorithm learning rapidly</li>
-                                        </ul>
-                                    </div>
-                                    <div>
-                                        <h5 className="font-semibold text-foreground mb-2">Market Trends Identified:</h5>
-                                        <ul className="list-disc list-inside space-y-1">
-                                            <li>Users increasingly prefer personalized, seamless experiences</li>
-                                            <li>Decision fatigue major cause of session abandonment</li>
-                                            <li>Cross-platform syncing expected as standard</li>
-                                        </ul>
-                                    </div>
-                                </div>
-                            </AccordionContent>
-                        </AccordionItem>
-                    )
-                }
-                if (item.title === "User Segmentation & Persona Development") {
-                    return (
-                        <AccordionItem value={item.title} key={item.title} className="bg-background border-none rounded-lg">
-                            <AccordionTrigger className="p-6 text-left hover:no-underline">
-                                <div className="flex items-center gap-4">
-                                    {Icon && <Icon className="w-6 h-6 text-primary" />}
-                                    <div>
-                                        <h4 className="font-semibold text-lg text-card-foreground">{item.title}</h4>
-                                        <p className="text-sm text-muted-foreground font-normal">{item.subtitle}</p>
-                                    </div>
-                                </div>
-                            </AccordionTrigger>
-                            <AccordionContent className="px-6 pb-6 pt-0">
-                                <div className="border-l-2 border-primary pl-6 ml-3 text-muted-foreground space-y-2">
-                                    <p>Segmented YouTube users into three primary personas based on viewing behavior:</p>
-                                    <ul className="list-disc list-inside space-y-1">
-                                        <li>Casual Viewers (35%): Watch sporadically, high drop-off. Pain points: Decision fatigue, unclear next video.</li>
-                                        <li className="whitespace-nowrap">Binge Watchers (40%): Consume multiple videos, frustrated by interruptions. Pain points: Losing place, irrelevant suggestions.</li>
-                                        <li className="whitespace-nowrap">Niche Enthusiasts (25%): Deeply interested in specific topics, want more curation. Pain points: Limited curation tools, missing new content from favorite creators.</li>
-                                    </ul>
-                                </div>
-                            </AccordionContent>
-                        </AccordionItem>
-                    )
-                }
-                if (item.title === "Jobs To Be Done & Journey Mapping") {
-                    return (
-                        <AccordionItem value={item.title} key={item.title} className="bg-background border-none rounded-lg">
-                            <AccordionTrigger className="p-6 text-left hover:no-underline">
-                              <div className="flex items-center gap-4">
-                                {Icon && <Icon className="w-6 h-6 text-primary" />}
-                                <div>
-                                    <h4 className="font-semibold text-lg text-card-foreground">{item.title}</h4>
-                                    <p className="text-sm text-muted-foreground font-normal">{item.subtitle}</p>
-                                </div>
-                              </div>
-                            </AccordionTrigger>
-                            <AccordionContent className="px-6 pb-6 pt-0">
-                              <div className="border-l-2 border-primary pl-6 ml-3 text-muted-foreground space-y-4">
-                                <div>
-                                  <h5 className="font-semibold text-foreground mb-2">Identified core JTBD for different contexts:</h5>
-                                  <ul className="list-disc list-inside space-y-1">
-                                    <li>Entertainment: Discover engaging content without constant decision-making.</li>
-                                    <li>Education: Find comprehensive content in logical sequence.</li>
-                                    <li>Background Content: Enjoy passive consumption without constant interaction.</li>
-                                  </ul>
-                                </div>
-                                <p>Mapped journey stages (Discovery → Engagement → Transition → Retention/Exit) and identified critical pain points, especially in the transition phase where recommendation relevance drops and friction increases.</p>
-                              </div>
-                            </AccordionContent>
-                        </AccordionItem>
-                    )
-                }
-                 if (item.title === "Problem Prioritization & Solution Development") {
-                    return (
-                        <AccordionItem value={item.title} key={item.title} className="bg-background border-none rounded-lg">
-                            <AccordionTrigger className="p-6 text-left hover:no-underline">
-                              <div className="flex items-center gap-4">
-                                {Icon && <Icon className="w-6 h-6 text-primary" />}
-                                <div>
-                                    <h4 className="font-semibold text-lg text-card-foreground">{item.title}</h4>
-                                    <p className="text-sm text-muted-foreground font-normal">{item.subtitle}</p>
-                                </div>
-                              </div>
-                            </AccordionTrigger>
-                            <AccordionContent className="px-6 pb-6 pt-0">
-                              <div className="border-l-2 border-primary pl-6 ml-3 text-muted-foreground space-y-4">
-                                <p>Used problem prioritization matrix evaluating issues by impact on watch session, feasibility, user segment, and competitive differentiation.</p>
-                                <div>
-                                  <h5 className="font-semibold text-foreground mb-2">High Priority Problems:</h5>
-                                  <ul className="list-disc list-inside space-y-1">
-                                    <li>Transition Friction: Solved with enhanced auto-play and transparent personalization.</li>
-                                    <li>Content Continuity: Addressed with 'Continue Watching' feature and playlist intelligence.</li>
-                                    <li>Discovery Overwhelming: Mitigated with mood-based content curation and simplified UI.</li>
-                                  </ul>
-                                </div>
-                              </div>
-                            </AccordionContent>
-                        </AccordionItem>
-                    )
-                }
-                return (
-                    <AccordionItem value={item.title} key={item.title} className="bg-background border-none rounded-lg">
-                        <AccordionTrigger className="p-6 text-left hover:no-underline">
-                          <div className="flex items-center gap-4">
-                            {Icon && <Icon className="w-6 h-6 text-primary" />}
-                            <div>
-                                <h4 className="font-semibold text-lg text-card-foreground">{item.title}</h4>
-                                <p className="text-sm text-muted-foreground font-normal">{item.subtitle}</p>
-                            </div>
-                          </div>
-                        </AccordionTrigger>
-                        <AccordionContent className="px-6 pb-6 pt-0">
-                          <div className="border-l-2 border-primary pl-6 ml-3">
-                            <ReactMarkdown className="text-muted-foreground leading-relaxed whitespace-pre-line">
-                                {item.content}
-                            </ReactMarkdown>
-                          </div>
-                        </AccordionContent>
-                    </AccordionItem>
-                )
-            })}
-          </Accordion>
+            <div className='flex items-center gap-3 mb-8'>
+              <Rocket className="w-6 h-6 text-primary"/>
+              <h2 className="text-3xl font-bold tracking-tighter">My Approach</h2>
+            </div>
+            <Accordion type="single" collapsible className="w-full space-y-4">
+              <AccordionItem value="item-1" className="bg-background border-none rounded-lg">
+                <AccordionTrigger className="p-6 text-left hover:no-underline">
+                  <div className="flex items-center gap-4">
+                    <Search className="w-6 h-6 text-primary" />
+                    <div>
+                      <h4 className="font-semibold text-lg text-card-foreground">Understanding the Challenge & Platform</h4>
+                      <p className="text-sm text-muted-foreground font-normal">YouTube's position and engagement dynamics</p>
+                    </div>
+                  </div>
+                </AccordionTrigger>
+                <AccordionContent className="px-6 pb-6 pt-0">
+                  <div className="border-l-2 border-primary pl-6 ml-3 space-y-4">
+                    <p className="text-muted-foreground leading-relaxed">
+                        Analyzed YouTube's unique position as world's largest video platform with diverse content spanning education, entertainment, music, and more. Unlike Netflix's curated catalog or TikTok's infinite scroll, YouTube balances intentional search behavior with discovery-driven consumption.
+                    </p>
+                    <h5 className="font-semibold text-foreground mt-4 mb-2">Current State Assessment:</h5>
+                    <ul className="list-disc list-inside text-sm text-muted-foreground space-y-1">
+                      <li>Average session: 40 minutes (industry benchmark)</li>
+                      <li>Users often have specific intent when arriving (search-driven)</li>
+                      <li>Drop-off occurs between videos when recommendation relevance declines</li>
+                      <li>Interface complexity sometimes creates decision fatigue</li>
+                      <li>Cross-device usage patterns fragmenting watch sessions</li>
+                    </ul>
+                    <p className="text-sm text-muted-foreground mt-4 font-semibold italic">Key Insight: YouTube's challenge differs from pure entertainment platforms - must balance intentional viewing with serendipitous discovery while maintaining content quality standards.</p>
+                  </div>
+                </AccordionContent>
+              </AccordionItem>
+              <AccordionItem value="item-2" className="bg-background border-none rounded-lg">
+                <AccordionTrigger className="p-6 text-left hover:no-underline">
+                  <div className="flex items-center gap-4">
+                    <BarChart3 className="w-6 h-6 text-primary" />
+                    <div>
+                      <h4 className="font-semibold text-lg text-card-foreground">Market Research & Competitive Analysis</h4>
+                      <p className="text-sm text-muted-foreground font-normal">Learning from competitors and market trends</p>
+                    </div>
+                  </div>
+                </AccordionTrigger>
+                <AccordionContent className="px-6 pb-6 pt-0">
+                    <div className="border-l-2 border-primary pl-6 ml-3 text-muted-foreground space-y-4">
+                        <p>Conducted comprehensive competitive analysis studying engagement strategies from leading platforms:</p>
+                        <div>
+                            <h5 className="font-semibold text-foreground mb-2">Netflix Insights:</h5>
+                            <ul className="list-disc list-inside space-y-1">
+                                <li>Auto-play next episode creates seamless continuation</li>
+                                <li>"Continue Watching" prominent placement reduces friction</li>
+                                <li>Episode cliffhangers and series structure encourage binging</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h5 className="font-semibold text-foreground mb-2">TikTok Insights:</h5>
+                            <ul className="list-disc list-inside space-y-1">
+                                <li>Infinite scroll eliminating decision points</li>
+                                <li>Powerful personalization algorithm learning rapidly</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h5 className="font-semibold text-foreground mb-2">Market Trends Identified:</h5>
+                            <ul className="list-disc list-inside space-y-1">
+                                <li>Users increasingly prefer personalized, seamless experiences</li>
+                                <li>Decision fatigue major cause of session abandonment</li>
+                                <li>Cross-platform syncing expected as standard</li>
+                            </ul>
+                        </div>
+                    </div>
+                </AccordionContent>
+              </AccordionItem>
+              <AccordionItem value="item-3" className="bg-background border-none rounded-lg">
+                <AccordionTrigger className="p-6 text-left hover:no-underline">
+                    <div className="flex items-center gap-4">
+                        <Users className="w-6 h-6 text-primary" />
+                        <div>
+                            <h4 className="font-semibold text-lg text-card-foreground">User Segmentation & Persona Development</h4>
+                            <p className="text-sm text-muted-foreground font-normal">Understanding different viewer behaviors</p>
+                        </div>
+                    </div>
+                </AccordionTrigger>
+                <AccordionContent className="px-6 pb-6 pt-0">
+                    <div className="border-l-2 border-primary pl-6 ml-3 text-muted-foreground space-y-2">
+                        <p>Segmented YouTube users into three primary personas based on viewing behavior:</p>
+                        <ul className="list-disc list-inside space-y-1">
+                            <li>Casual Viewers (35%): Watch sporadically, high drop-off. Pain points: Decision fatigue, unclear next video.</li>
+                            <li className="whitespace-nowrap">Binge Watchers (40%): Consume multiple videos, frustrated by interruptions. Pain points: Losing place, irrelevant suggestions.</li>
+                            <li className="whitespace-nowrap">Niche Enthusiasts (25%): Deeply interested in specific topics, want more curation. Pain points: Limited curation tools, missing new content from favorite creators.</li>
+                        </ul>
+                    </div>
+                </AccordionContent>
+              </AccordionItem>
+              <AccordionItem value="item-4" className="bg-background border-none rounded-lg">
+                <AccordionTrigger className="p-6 text-left hover:no-underline">
+                  <div className="flex items-center gap-4">
+                    <MapIcon className="w-6 h-6 text-primary" />
+                    <div>
+                      <h4 className="font-semibold text-lg text-card-foreground">Jobs To Be Done & Journey Mapping</h4>
+                      <p className="text-sm text-muted-foreground font-normal">Understanding user motivations and experience</p>
+                    </div>
+                  </div>
+                </AccordionTrigger>
+                <AccordionContent className="px-6 pb-6 pt-0">
+                  <div className="border-l-2 border-primary pl-6 ml-3 text-muted-foreground space-y-4">
+                    <div>
+                      <h5 className="font-semibold text-foreground mb-2">Identified core JTBD for different contexts:</h5>
+                      <ul className="list-disc list-inside space-y-1">
+                        <li>Entertainment: Discover engaging content without constant decision-making.</li>
+                        <li>Education: Find comprehensive content in logical sequence.</li>
+                        <li>Background Content: Enjoy passive consumption without constant interaction.</li>
+                      </ul>
+                    </div>
+                    <p>Mapped journey stages (Discovery → Engagement → Transition → Retention/Exit) and identified critical pain points, especially in the transition phase where recommendation relevance drops and friction increases.</p>
+                  </div>
+                </AccordionContent>
+              </AccordionItem>
+              <AccordionItem value="item-5" className="bg-background border-none rounded-lg">
+                <AccordionTrigger className="p-6 text-left hover:no-underline">
+                  <div className="flex items-center gap-4">
+                    <Rocket className="w-6 h-6 text-primary" />
+                    <div>
+                      <h4 className="font-semibold text-lg text-card-foreground">Problem Prioritization & Solution Development</h4>
+                      <p className="text-sm text-muted-foreground font-normal">Framework-based prioritization and solutions</p>
+                    </div>
+                  </div>
+                </AccordionTrigger>
+                <AccordionContent className="px-6 pb-6 pt-0">
+                  <div className="border-l-2 border-primary pl-6 ml-3 text-muted-foreground space-y-4">
+                    <p>Used problem prioritization matrix evaluating issues by impact on watch session, feasibility, user segment, and competitive differentiation.</p>
+                    <div>
+                      <h5 className="font-semibold text-foreground mb-2">High Priority Problems:</h5>
+                      <ul className="list-disc list-inside space-y-1">
+                        <li>Transition Friction: Solved with enhanced auto-play and transparent personalization.</li>
+                        <li>Content Continuity: Addressed with 'Continue Watching' feature and playlist intelligence.</li>
+                        <li>Discovery Overwhelming: Mitigated with mood-based content curation and simplified UI.</li>
+                      </ul>
+                    </div>
+                  </div>
+                </AccordionContent>
+              </AccordionItem>
+            </Accordion>
         </div>
       </section>
 
@@ -597,7 +553,7 @@ export default function ProjectPage() {
                 <CardHeader>
                   <CardTitle>Strategic Deliverables</CardTitle>
                 </CardHeader>
-                <CardContent className="pt-6 grid grid-cols-1 md:grid-cols-2 gap-8">
+                <CardContent className="pt-6 grid grid-cols-1 md:grid-cols-3 gap-8">
                   <Card>
                       <CardHeader><CardTitle className="text-lg">Comprehensive Product Roadmap</CardTitle></CardHeader>
                       <CardContent>
@@ -620,7 +576,7 @@ export default function ProjectPage() {
                           </ul>
                       </CardContent>
                   </Card>
-                  <Card className="md:col-span-2">
+                  <Card>
                       <CardHeader><CardTitle className="text-lg">Go-to-Market Strategy</CardTitle></CardHeader>
                       <CardContent>
                           <ul className="list-disc list-inside text-sm text-muted-foreground space-y-1">
