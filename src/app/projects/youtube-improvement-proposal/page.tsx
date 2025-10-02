@@ -244,7 +244,7 @@ export default function ProjectPage() {
                               </div>
                             </AccordionTrigger>
                             <AccordionContent className="px-6 pb-6 pt-0">
-                              <div className="border-l-2 border-primary pl-6 ml-3">
+                              <div className="border-l-2 border-primary pl-6 ml-3 space-y-4">
                                 <p className="text-muted-foreground leading-relaxed">
                                     Analyzed YouTube's unique position as world's largest video platform with diverse content spanning education, entertainment, music, and more. Unlike Netflix's curated catalog or TikTok's infinite scroll, YouTube balances intentional search behavior with discovery-driven consumption.
                                 </p>
@@ -353,6 +353,34 @@ export default function ProjectPage() {
                                   </ul>
                                 </div>
                                 <p>Mapped journey stages (Discovery → Engagement → Transition → Retention/Exit) and identified critical pain points, especially in the transition phase where recommendation relevance drops and friction increases.</p>
+                              </div>
+                            </AccordionContent>
+                        </AccordionItem>
+                    )
+                }
+                 if (item.title === "Problem Prioritization & Solution Development") {
+                    return (
+                        <AccordionItem value={item.title} key={item.title} className="bg-background border-none rounded-lg">
+                            <AccordionTrigger className="p-6 text-left hover:no-underline">
+                              <div className="flex items-center gap-4">
+                                {Icon && <Icon className="w-6 h-6 text-primary" />}
+                                <div>
+                                    <h4 className="font-semibold text-lg text-card-foreground">{item.title}</h4>
+                                    <p className="text-sm text-muted-foreground font-normal">{item.subtitle}</p>
+                                </div>
+                              </div>
+                            </AccordionTrigger>
+                            <AccordionContent className="px-6 pb-6 pt-0">
+                              <div className="border-l-2 border-primary pl-6 ml-3 text-muted-foreground space-y-4">
+                                <p>Used problem prioritization matrix evaluating issues by impact on watch session, feasibility, user segment, and competitive differentiation.</p>
+                                <div>
+                                  <h5 className="font-semibold text-foreground mb-2">High Priority Problems:</h5>
+                                  <ul className="list-disc list-inside space-y-1">
+                                    <li>Transition Friction: Solved with enhanced auto-play and transparent personalization.</li>
+                                    <li>Content Continuity: Addressed with 'Continue Watching' feature and playlist intelligence.</li>
+                                    <li>Discovery Overwhelming: Mitigated with mood-based content curation and simplified UI.</li>
+                                  </ul>
+                                </div>
                               </div>
                             </AccordionContent>
                         </AccordionItem>
