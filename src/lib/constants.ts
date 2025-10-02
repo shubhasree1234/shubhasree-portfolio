@@ -335,17 +335,103 @@ export const PROJECTS_DATA: Project[] = [
       subtitle: 'User Research & Product Discovery - Automated AI Note-taking app',
       challenge: "How can we build an AI-powered notetaker that users actually trust and adopt, when most still fall back on manual note-taking despite a decade of AI solutions?",
       briefDescription: "Despite AI notetakers existing for over a decade, most users still resort to manual note-taking - typing or writing during meetings, losing focus and missing key takeaways. There's a clear gap between automation capability and user trust, usability, and relevance. This research aimed to uncover why and identify opportunities for the next generation of AI note-taking tools.",
-      summary: "Comprehensive user research study for building a next-generation AI-powered notetaker competing with Otter.ai and Fireflies.ai. Two primary research focus areas:\n1. To understand what users do for note-taking and what kind of major users actually takes notes\n2. To understand what problems users are facing while using AI Note-taking tools\nAs Founding Product Manager, conducted end-to-end user research combining quantitative surveys and qualitative interviews to uncover functional and emotional user needs.",
+      summary: `Comprehensive user research study for building a next-generation AI-powered notetaker competing with Otter.ai and Fireflies.ai. Two primary research focus areas:
+- To understand what users do for note-taking and what kind of major users actually takes notes
+- To understand what problems users are facing while using AI Note-taking tools
+As Founding Product Manager, conducted end-to-end user research combining quantitative surveys and qualitative interviews to uncover functional and emotional user needs.`,
       skillsDemonstrated: ['Customer Journey Map', 'Customer Voice & Analytics', 'Data Analysis & Interpretation', 'Jobs To Be Done', 'Market Research', 'Personas', 'Problem Solving', 'Product Thinking', 'Research Methodology', 'User Insights', 'User Interviews', 'User Problems', 'User Research', 'User Surveys'],
       toolsUsed: ['Pitch', 'Google Forms'],
       researchContext: "Role: Founding Product Manager for new AI-powered notetaker\nMarket: Competing with established players like Otter.ai and Fireflies.ai\nOpportunity: Gap between automation potential and actual user adoption",
       coreJTBD: "“When I'm in a meeting, I want to capture important details effortlessly, so I can stay focused and never miss a critical point.”\n\nMapped core JTBD with situational, emotional, and social triggers to understand complete user motivation.",
       accordion: [
-        { title: "Understanding the Problem & Requirements", subtitle: "Defining research scope and objectives", icon: 'Search', content: "Identified fundamental disconnect: AI notetaking tools exist but aren't being adopted widely. Users continue manual note-taking despite obvious inefficiency. Research needed to uncover why this gap persists and what factors drive or hinder adoption.\nCategorized research into two parallel tracks:\n\n- User Research I: Quantitative surveys to understand broad patterns\n- User Research II: Qualitative interviews for deep emotional insights\n\nBoth tracks designed to complement each other, providing both breadth and depth of understanding." },
-        { title: "Target User Segmentation", subtitle: "Identifying who takes notes and why", icon: 'Users', content: "Segmented users into four primary personas:\n\n- Educators: Create lecture content and track student progress. Need reliable transcription during teaching. Struggle with real-time note organization.\n- Corporate Professionals: Document meetings and action items. Balance participation with capturing details. Pain point: Missing context while focused on transcribing.\n- Podcast Hosts & Content Creators: Record conversations for later editing. Need accurate timestamps and speaker identification. Challenge: Finding specific moments in long recordings.\n- Students & Researchers: Capture lecture content and study material. Balance listening comprehension with note-taking. Pain: Cognitive overload during fast-paced lectures.\n\nFor each persona, identified specific pain points, workflows, device preferences, and note-taking habits to inform product strategy." },
-        { title: "User Research Plan - Quantitative Track", subtitle: "Survey-based research to quantify patterns", icon: 'BarChart3', content: "Developed comprehensive survey methodology:\n\nObjectives Definition:\n- Understand current note-taking behaviors and tools\n- Quantify pain points with existing AI solutions\n- Measure feature gaps and unmet needs\n- Identify adoption barriers and pricing sensitivity\n\nHypothesis Building:\n- Users distrust AI accuracy for important meetings\n- Post-meeting organization is bigger problem than real-time capture\n- Privacy concerns limit AI tool adoption\n- Existing tools generate too much irrelevant information\n\nSurvey Design:\n- Mixed question types (multiple choice, rating scales, open-ended)\n- Distributed via Google Forms for easy participation\n- Target: 100+ responses across user segments\n\nAnalysis Approach:\n- Quantitative data analysis for patterns\n- Segmentation by user type and use case\n- Statistical validation of hypotheses\n- Identification of feature priority rankings" },
-        { title: "User Research Plan - Qualitative Track", subtitle: "In-depth interviews following MOM's test principles", icon: 'Lightbulb', content: "Designed qualitative research methodology focused on uncovering emotional friction:\n\nIdentifying Right Users:\n- Recruited from each persona segment\n- Mix of current AI tool users and non-users\n- Balanced between tech-savvy and traditional note-takers\n\nBuilding Interview Questions (MOM's Test Framework):\n- Focused on past behaviors rather than hypotheticals\n- Asked about specific instances, not generalizations\n- Avoided leading questions or solution validation\n- Probed emotional responses and decision-making\n\nResearch Methods Matched to Objectives:\n- User Interviews → Discover emotional friction points and trust issues\n- Contextual Inquiry → Observe real note-taking behavior in natural settings\n- Usability Tests → Test MVP flows with actual meeting scenarios\n\nProcess:\n- 15-20 in-depth interviews per persona segment\n- 45-60 minute sessions with recording and transcription\n- Real-time observation of note-taking during sample meetings\n- Post-interview analysis identifying themes and patterns" },
-        { title: "Problem Prioritization & Insights", subtitle: "Synthesizing research into actionable insights", icon: 'Rocket', content: "Bucketed identified problems into four key themes:\n\nSpeech-to-Text Accuracy\n- Accents and technical jargon poorly recognized\n- Background noise causing transcription errors\n- Multiple speakers creating confusion\n\nContextual Relevance\n- AI generates everything, not what matters\n- Lack of intelligent filtering and summarization\n- Missing ability to highlight action items automatically\n\nCognitive Load Reduction\n- Too much information to process post-meeting\n- Unclear organization making retrieval difficult\n- No smart categorization or tagging\n\nSeamless Post-Meeting Workflows\n- Poor integration with existing tools (Notion, Slack, etc.)\n- Manual export and organization required\n- Lack of searchability and cross-referencing\n\nPrioritization Framework:\n- Used Impact vs Effort matrix for quick wins identification\n- Applied RICE framework (Reach, Impact, Confidence, Effort) for strategic prioritization\n- Created compelling narrative: \"From note overload → to focus-first meetings → to intelligent, contextualized summaries\"" }
+        { title: "Understanding the Problem & Requirements", subtitle: "Defining research scope and objectives", icon: 'Search', content: `Identified fundamental disconnect: AI notetaking tools exist but aren't being adopted widely. Users continue manual note-taking despite obvious inefficiency. Research needed to uncover why this gap persists and what factors drive or hinder adoption.
+Categorized research into two parallel tracks:
+
+- User Research I: Quantitative surveys to understand broad patterns
+- User Research II: Qualitative interviews for deep emotional insights
+
+Both tracks designed to complement each other, providing both breadth and depth of understanding.` },
+        { title: "Target User Segmentation", subtitle: "Identifying who takes notes and why", icon: 'Users', content: `Segmented users into four primary personas:
+
+- Educators: Create lecture content and track student progress. Need reliable transcription during teaching. Struggle with real-time note organization.
+- Corporate Professionals: Document meetings and action items. Balance participation with capturing details. Pain point: Missing context while focused on transcribing.
+- Podcast Hosts & Content Creators: Record conversations for later editing. Need accurate timestamps and speaker identification. Challenge: Finding specific moments in long recordings.
+- Students & Researchers: Capture lecture content and study material. Balance listening comprehension with note-taking. Pain: Cognitive overload during fast-paced lectures.
+
+For each persona, identified specific pain points, workflows, device preferences, and note-taking habits to inform product strategy.` },
+        { title: "User Research Plan - Quantitative Track", subtitle: "Survey-based research to quantify patterns", icon: 'BarChart3', content: `Developed comprehensive survey methodology:
+
+Objectives Definition:
+- Understand current note-taking behaviors and tools
+- Quantify pain points with existing AI solutions
+- Measure feature gaps and unmet needs
+- Identify adoption barriers and pricing sensitivity
+
+Hypothesis Building:
+- Users distrust AI accuracy for important meetings
+- Post-meeting organization is bigger problem than real-time capture
+- Privacy concerns limit AI tool adoption
+- Existing tools generate too much irrelevant information
+
+Survey Design:
+- Mixed question types (multiple choice, rating scales, open-ended)
+- Distributed via Google Forms for easy participation
+- Target: 100+ responses across user segments
+
+Analysis Approach:
+- Quantitative data analysis for patterns
+- Segmentation by user type and use case
+- Statistical validation of hypotheses
+- Identification of feature priority rankings` },
+        { title: "User Research Plan - Qualitative Track", subtitle: "In-depth interviews following MOM's test principles", icon: 'Lightbulb', content: `Designed qualitative research methodology focused on uncovering emotional friction:
+
+Identifying Right Users:
+- Recruited from each persona segment
+- Mix of current AI tool users and non-users
+- Balanced between tech-savvy and traditional note-takers
+
+Building Interview Questions (MOM's Test Framework):
+- Focused on past behaviors rather than hypotheticals
+- Asked about specific instances, not generalizations
+- Avoided leading questions or solution validation
+- Probed emotional responses and decision-making
+
+Research Methods Matched to Objectives:
+- User Interviews → Discover emotional friction points and trust issues
+- Contextual Inquiry → Observe real note-taking behavior in natural settings
+- Usability Tests → Test MVP flows with actual meeting scenarios
+
+Process:
+- 15-20 in-depth interviews per persona segment
+- 45-60 minute sessions with recording and transcription
+- Real-time observation of note-taking during sample meetings
+- Post-interview analysis identifying themes and patterns` },
+        { title: "Problem Prioritization & Insights", subtitle: "Synthesizing research into actionable insights", icon: 'Rocket', content: `Bucketed identified problems into four key themes:
+
+Speech-to-Text Accuracy
+- Accents and technical jargon poorly recognized
+- Background noise causing transcription errors
+- Multiple speakers creating confusion
+
+Contextual Relevance
+- AI generates everything, not what matters
+- Lack of intelligent filtering and summarization
+- Missing ability to highlight action items automatically
+
+Cognitive Load Reduction
+- Too much information to process post-meeting
+- Unclear organization making retrieval difficult
+- No smart categorization or tagging
+
+Seamless Post-Meeting Workflows
+- Poor integration with existing tools (Notion, Slack, etc.)
+- Manual export and organization required
+- Lack of searchability and cross-referencing
+
+Prioritization Framework:
+- Used Impact vs Effort matrix for quick wins identification
+- Applied RICE framework (Reach, Impact, Confidence, Effort) for strategic prioritization
+- Created compelling narrative: "From note overload → to focus-first meetings → to intelligent, contextualized summaries"` }
       ],
       discoveries: [
         { title: 'User Behaviors & Patterns', points: [

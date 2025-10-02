@@ -98,7 +98,10 @@ export default function ProjectPage() {
                         </div>
                         <div>
                             <h3 className="font-semibold mb-2 text-primary">Summary</h3>
-                            <ReactMarkdown className="text-sm text-muted-foreground whitespace-pre-line">{summary}</ReactMarkdown>
+                            <ReactMarkdown className="text-sm text-muted-foreground whitespace-pre-line">{`Comprehensive user research study for building a next-generation AI-powered notetaker competing with Otter.ai and Fireflies.ai. Two primary research focus areas:
+- To understand what users do for note-taking and what kind of major users actually takes notes
+- To understand what problems users are facing while using AI Note-taking tools
+As Founding Product Manager, conducted end-to-end user research combining quantitative surveys and qualitative interviews to uncover functional and emotional user needs.`}</ReactMarkdown>
                         </div>
                         <div>
                             <h3 className="font-semibold mb-2 text-primary">Duration</h3>
@@ -177,7 +180,7 @@ export default function ProjectPage() {
                         </AccordionTrigger>
                         <AccordionContent className="px-6 pb-6 pt-0">
                           <div className="border-l-2 border-primary pl-6 ml-3">
-                            <ReactMarkdown className="text-muted-foreground leading-normal whitespace-pre-line">
+                            <ReactMarkdown className="text-muted-foreground leading-normal" components={{ ul: ({...props}) => <ul className="list-disc list-inside space-y-1" {...props} /> }}>
                                 {item.content}
                             </ReactMarkdown>
                           </div>
