@@ -170,20 +170,29 @@ export default function ProjectPage() {
             </div>
              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
                 <Card className="lg:col-span-3">
-                    <CardHeader><CardTitle>Main Question</CardTitle></CardHeader>
+                    <CardHeader className="flex-row items-center gap-4">
+                        <Lightbulb className="w-6 h-6 text-primary" />
+                        <CardTitle>Main Question</CardTitle>
+                    </CardHeader>
                     <CardContent>
                         <p className="text-lg text-foreground italic">{challenge}</p>
                     </CardContent>
                 </Card>
                  <Card className="lg:col-span-3">
-                    <CardHeader><CardTitle>Brief Description</CardTitle></CardHeader>
+                    <CardHeader className="flex-row items-center gap-4">
+                        <FileText className="w-6 h-6 text-primary" />
+                        <CardTitle>Brief Description</CardTitle>
+                    </CardHeader>
                     <CardContent>
                         <ReactMarkdown className="text-sm text-muted-foreground whitespace-pre-line">{briefDescription}</ReactMarkdown>
                     </CardContent>
                 </Card>
                  {platformContext && (
                     <Card>
-                        <CardHeader><CardTitle>Platform Context</CardTitle></CardHeader>
+                        <CardHeader className="flex-row items-center gap-4">
+                            <Info className="w-6 h-6 text-primary" />
+                            <CardTitle>Platform Context</CardTitle>
+                        </CardHeader>
                         <CardContent>
                             <ReactMarkdown className="text-sm text-muted-foreground whitespace-pre-line">{platformContext}</ReactMarkdown>
                         </CardContent>
@@ -191,7 +200,10 @@ export default function ProjectPage() {
                 )}
                 {coreChallenge && (
                     <Card>
-                        <CardHeader><CardTitle>Core Challenge</CardTitle></CardHeader>
+                        <CardHeader className="flex-row items-center gap-4">
+                            <AlertTriangle className="w-6 h-6 text-primary" />
+                            <CardTitle>Core Challenge</CardTitle>
+                        </CardHeader>
                         <CardContent>
                           <p className="text-sm text-muted-foreground mb-2">Despite vast content library and sophisticated recommendation algorithms, YouTube faces challenges:</p>
                           <ul className="list-disc list-inside text-sm text-muted-foreground space-y-1">
@@ -205,7 +217,10 @@ export default function ProjectPage() {
                 )}
                 {strategicImportance && (
                     <Card>
-                        <CardHeader><CardTitle>Strategic Importance</CardTitle></CardHeader>
+                        <CardHeader className="flex-row items-center gap-4">
+                            <TrendingUp className="w-6 h-6 text-primary" />
+                            <CardTitle>Strategic Importance</CardTitle>
+                        </CardHeader>
                         <CardContent>
                           <ul className="list-disc list-inside text-sm text-muted-foreground space-y-1">
                             <li>User satisfaction and platform stickiness</li>
