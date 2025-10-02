@@ -384,8 +384,12 @@ export default function ProjectPage() {
                 <CardContent className="space-y-4">
                   {discovery.points.map(point => (
                     <div key={point.title}>
-                      <h4 className="font-semibold text-foreground mb-1">{point.title}</h4>
-                      <p className="text-sm text-muted-foreground whitespace-pre-line">{point.description}</p>
+                      <h4 className="font-semibold text-foreground mb-2">{point.title}</h4>
+                      <ul className="list-disc list-inside text-sm text-muted-foreground space-y-1">
+                        {point.description.split('. ').filter(item => item).map((item, index) => (
+                          <li key={index}>{item}</li>
+                        ))}
+                      </ul>
                     </div>
                   ))}
                 </CardContent>
