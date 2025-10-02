@@ -193,11 +193,14 @@ export default function ProjectPage() {
                     <Card>
                         <CardHeader><CardTitle>Core Challenge</CardTitle></CardHeader>
                         <CardContent>
-                            <ul className="list-disc list-inside text-sm text-muted-foreground space-y-1">
+                            <ul className="list-disc list-inside text-sm text-muted-foreground">
                                 {coreChallenge.split('\n').map((line, index) => {
                                     const cleanedLine = line.replace(/^- /, '').trim();
                                     if (index === 0) {
                                         return <p key={index} className="mb-2">{cleanedLine}</p>;
+                                    }
+                                    if (cleanedLine.includes('binge-watching')) {
+                                      return cleanedLine ? <li key={index} className="whitespace-nowrap">{cleanedLine}</li> : null;
                                     }
                                     return cleanedLine ? <li key={index}>{cleanedLine}</li> : null;
                                 })}
@@ -528,6 +531,7 @@ export default function ProjectPage() {
     </>
   );
 }
+
 
 
 
