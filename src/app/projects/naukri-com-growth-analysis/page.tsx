@@ -173,18 +173,8 @@ export default function ProjectPage() {
                         </AccordionTrigger>
                         <AccordionContent className="px-6 pb-6 pt-0">
                           <div className="border-l-2 border-primary pl-6 ml-3">
-                            <ReactMarkdown className="text-muted-foreground leading-normal" components={{ul: ({...props}) => <ul className="list-disc list-inside space-y-1" {...props} />, p: ({...props}) => <p className="mb-2" {...props} />, h4: ({...props}) => <h4 className="font-semibold text-primary mb-2" {...props} />}}>
-                                {item.title === 'User Segmentation Analysis' ? `Segmented users into detailed personas across both sides of marketplace:
-<h4 class="font-semibold text-primary my-2">B2B Segment - Recruiters:</h4>
-- Startup Recruiters: Small teams, budget-conscious, need quick hiring
-- SME Recruiters: Growing companies, moderate budgets, volume hiring
-- Enterprise Recruiters: Large organizations, complex needs, employer branding focus
-<h4 class="font-semibold text-primary my-2">B2C Segment - Job Seekers:</h4>
-- Freshers: Recent graduates, entry-level positions, high volume applications
-- Experienced Professionals: 3-10 years experience, selective applications, quality focus
-- Freelancers/Consultants: Project-based work, portfolio showcase needs
-
-For each persona, mapped specific pain points, workflows, device preferences, and monetization potential.` : item.content}
+                            <ReactMarkdown className="text-muted-foreground leading-normal" components={{ul: ({...props}) => <ul className="list-disc list-inside space-y-1" {...props} />, p: ({...props}) => <p className="mb-2" {...props} />, h4: ({...props}) => <h4 className="font-semibold text-primary" {...props} />}}>
+                                {item.content}
                             </ReactMarkdown>
                           </div>
                         </AccordionContent>
@@ -203,25 +193,25 @@ For each persona, mapped specific pain points, workflows, device preferences, an
                 </AccordionTrigger>
                 <AccordionContent className="px-6 pb-6 pt-0">
                   <div className="border-l-2 border-primary pl-6 ml-3">
-                    <ReactMarkdown className="text-muted-foreground leading-normal" components={{ul: ({...props}) => <ul className="list-disc list-inside space-y-1" {...props} />, p: ({...props}) => <p className="mb-2" {...props} />, h4: ({...props}) => <h4 className="font-semibold text-primary mb-2" {...props} />}}>
+                    <ReactMarkdown className="text-muted-foreground leading-normal" components={{ul: ({...props}) => <ul className="list-disc list-inside space-y-1" {...props} />, p: ({...props}) => <p className="mb-2" {...props} />, h4: ({...props}) => <h4 className="font-semibold text-primary" {...props} />}}>
                         {`Analyzed current AARRR framework performance revealing several challenges:
-<h4 class="font-semibold text-primary my-2">Acquisition Challenges:</h4>
+<h4 class="font-semibold text-primary">Acquisition Challenges:</h4>
 - High organic traffic but low conversion to registration
 - Paid acquisition costs increasing with competition
 - Limited partnerships for co-marketing opportunities
-<h4 class="font-semibold text-primary my-2">Activation Challenges:</h4>
+<h4 class="font-semibold text-primary">Activation Challenges:</h4>
 - Complex onboarding for recruiters causing drop-offs
 - Job seekers not completing profiles reducing match quality
 - Unclear value proposition in first experience
-<h4 class="font-semibold text-primary my-2">Retention Challenges:</h4>
+<h4 class="font-semibold text-primary">Retention Challenges:</h4>
 - Low return visit rate after initial job application
 - Recruiters posting once then abandoning platform
 - No compelling reason to return daily or weekly
-<h4 class="font-semibold text-primary my-2">Referral Challenges:</h4>
+<h4 class="font-semibold text-primary">Referral Challenges:</h4>
 - Minimal viral mechanisms built into product
 - No incentives for users to share or refer others
 - Limited social proof and community features
-<h4 class="font-semibold text-primary my-2">Revenue Challenges:</h4>
+<h4 class="font-semibold text-primary">Revenue Challenges:</h4>
 - Flat pricing limiting addressable market
 - Under-monetization of job seeker segment
 - Missed cross-sell and upsell opportunities`}
@@ -272,7 +262,7 @@ For each persona, mapped specific pain points, workflows, device preferences, an
                     {Object.values(aarrrFramework).map((stage: any) => (
                         <Card key={stage.title}>
                             <CardHeader><CardTitle>{stage.title}</CardTitle></CardHeader>
-                            <CardContent className="space-y-6">
+                            <CardContent className="space-y-4">
                                 {stage.tactics && stage.tactics.map((tactic: any) => (
                                     <div key={tactic.title}>
                                         <h4 className="font-semibold text-primary mb-2">{tactic.title}</h4>
@@ -349,7 +339,9 @@ For each persona, mapped specific pain points, workflows, device preferences, an
                                 )}
                                 <div className="pt-4">
                                   <h4 className="font-semibold mb-2">Expected Impact</h4>
-                                  <ReactMarkdown className="text-sm text-muted-foreground whitespace-pre-line">{stage.expectedImpact}</ReactMarkdown>
+                                  <ul className="text-sm text-muted-foreground list-disc list-inside">
+                                      {stage.expectedImpact.split('\n').map((line: string, index: number) => line.trim() && <li key={index}>{line.replace(/^- /, '')}</li>)}
+                                  </ul>
                                 </div>
                             </CardContent>
                         </Card>
