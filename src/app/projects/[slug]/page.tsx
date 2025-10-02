@@ -110,9 +110,8 @@ export default function ProjectPage({ params }: ProjectPageProps) {
               <Target className="w-8 h-8 text-primary"/>
               <h2 className="text-3xl font-bold tracking-tighter">Project Overview</h2>
           </div>
-          <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 mb-8">
-            <div className="lg:col-span-2 space-y-8">
-              <Card>
+          <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
+            <Card className="lg:col-span-2">
                 <CardHeader>
                   <CardTitle className="flex items-center gap-2">
                     <BookOpen className="w-6 h-6 text-primary" />
@@ -122,8 +121,6 @@ export default function ProjectPage({ params }: ProjectPageProps) {
                 <CardContent>
                   <p className="text-sm text-muted-foreground">{summary}</p>
                 </CardContent>
-              </Card>
-              <Card>
                 <CardHeader>
                   <CardTitle className="flex items-center gap-2">
                     <BrainCircuit className="w-6 h-6 text-primary" />
@@ -136,7 +133,6 @@ export default function ProjectPage({ params }: ProjectPageProps) {
                   </div>
                 </CardContent>
               </Card>
-            </div>
 
             <div className="space-y-8">
               <Card>
@@ -789,5 +785,6 @@ function OldProjectPage({ project }: { project: any }) {
     
 
     
+
 
 
