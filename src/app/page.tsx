@@ -14,8 +14,8 @@ export default function Home() {
     <>
       {/* Hero Section */}
       <section className="py-20 md:py-32">
-        <div className="container grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
-          <div className="flex flex-col items-center md:items-start text-center md:text-left">
+        <div className="container grid grid-cols-1 items-center">
+          <div className="flex flex-col items-center text-center">
             <h1 className="text-4xl sm:text-5xl md:text-6xl font-bold tracking-tighter">
               Hi, I'm <span className="text-primary">Shubhasree</span>
             </h1>
@@ -37,19 +37,6 @@ export default function Home() {
                 </a>
               </Button>
             </div>
-          </div>
-          <div className="flex justify-center">
-            {profileImage && (
-              <Image
-                src={profileImage.imageUrl}
-                alt={profileImage.description}
-                data-ai-hint={profileImage.imageHint}
-                width={400}
-                height={400}
-                className="rounded-full border-8 border-primary/20 shadow-lg object-cover"
-                priority
-              />
-            )}
           </div>
         </div>
       </section>
