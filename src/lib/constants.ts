@@ -1247,7 +1247,7 @@ export const EDUCATION_DATA: EducationItem[] = [
     },
     { 
         degree: 'B.Sc. in Geology', 
-        institution: 'University of Calcutta,\nKolkata', 
+        institution: 'University of Calcutta, Kolkata', 
         period: 'Jun, 2009 → May, 2012', 
         description: 'Mineral Exploration | Geological Mapping | Structural Geology | Economic Geology | Petroleum Geology | Crystallography', 
         url: 'https://drive.google.com/file/d/15HVXW1NXBLA5klytHOUGiqvEK4sGHGMw/view' 
@@ -1318,6 +1318,7 @@ export const SKILLS_DATA: { category: string; skills: Skill[] }[] = [
     
 
     
+
 
 
 
