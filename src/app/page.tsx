@@ -1,14 +1,11 @@
-import Image from 'next/image';
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { HOME_STATS, PORTFOLIO_NAV } from '@/lib/constants';
-import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { ArrowRight, Download } from 'lucide-react';
 import { CtaSection } from '@/components/cta-section';
 
 export default function Home() {
-  const profileImage = PlaceHolderImages.find(p => p.id === 'profile-image');
 
   return (
     <>
@@ -17,7 +14,7 @@ export default function Home() {
         <div className="container grid grid-cols-1 items-center">
           <div className="flex flex-col items-center text-center">
             <h1 className="text-4xl sm:text-5xl md:text-6xl font-bold tracking-tighter">
-              Hi, I'm <span className="text-primary">Shubhasree</span>
+              Hi, I'm <span className="text-primary">Shubhasree sarkar</span>
             </h1>
             <p className="mt-4 text-lg text-muted-foreground">
               A Decision Scientist & Product Enthusiast
