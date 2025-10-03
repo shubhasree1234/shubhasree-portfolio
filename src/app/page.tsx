@@ -14,7 +14,7 @@ export default function Home() {
         <div className="container grid grid-cols-1 items-center">
           <div className="flex flex-col items-center text-center">
             <h1 className="text-4xl sm:text-5xl md:text-6xl font-bold tracking-tighter">
-              Hi, I'm <span className="text-primary">Shubhasree sarkar</span>
+              Hi, I'm <span className="text-primary">Shubhasree Sarkar</span>
             </h1>
             <p className="mt-4 text-lg text-muted-foreground">
               A Decision Scientist & Product Enthusiast
