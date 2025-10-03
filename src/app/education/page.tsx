@@ -29,7 +29,7 @@ export default function EducationPage() {
                                     <div className="flex flex-col sm:flex-row justify-between sm:items-start gap-4 mb-6">
                                         <div>
                                             <h3 className="text-xl font-bold">{degree}</h3>
-                                            {specialization && <p className="text-primary font-semibold">{specialization}</p>}
+                                            {specialization && <p className="text-primary font-semibold whitespace-nowrap">{specialization}</p>}
                                             <p className="text-muted-foreground mt-1 whitespace-pre-wrap">{edu.institution}</p>
                                         </div>
                                         <Badge variant="outline" className="whitespace-nowrap">{edu.period}</Badge>
