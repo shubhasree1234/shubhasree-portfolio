@@ -1240,16 +1240,17 @@ export const EDUCATION_DATA: EducationItem[] = [
     },
     { 
         degree: 'M.Sc. in Applied Geology', 
-        institution: 'University of Calcutta', 
+        institution: 'University of Calcutta,\nKolkata', 
         period: 'Jun, 2012 → May, 2014', 
         description: 'Geological Mapping | Structural Geology | ArcGIS | Petroleum Geology | AutoCAD | Geology | Geophysics | Geochemistry', 
         url: 'https://drive.google.com/file/d/1YPjy9Y3TI5MkxEaWOSQ0U9o9ub1FUwXM/view' 
     },
     { 
         degree: 'B.Sc. in Geology', 
-        institution: 'University of Calcutta', 
+        institution: 'University of Calcutta,\nKolkata', 
         period: 'Jun, 2009 → May, 2012', 
-        description: 'Mineral Exploration | Geological Mapping | Structural Geology | Economic Geology | Petroleum Geology | Crystallography', _url: 'https://drive.google.com/file/d/15HVXW1NXBLA5klytHOUGiqvEK4sGHGMw/view' 
+        description: 'Mineral Exploration | Geological Mapping | Structural Geology | Economic Geology | Petroleum Geology | Crystallography', 
+        url: 'https://drive.google.com/file/d/15HVXW1NXBLA5klytHOUGiqvEK4sGHGMw/view' 
     },
 ];
 
@@ -1317,6 +1318,7 @@ export const SKILLS_DATA: { category: string; skills: Skill[] }[] = [
     
 
     
+
 
 
 
